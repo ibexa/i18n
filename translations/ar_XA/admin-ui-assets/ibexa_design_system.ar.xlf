@@ -1,0 +1,78 @@
+<xliff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ibexa_design_system" datatype="plaintext" source-language="en" target-language="ar-XA">
+    <body>
+      <trans-unit id="ids.clear_btn.label" resname="ids.clear_btn.label">
+        <source>Clear</source>
+        <target state="translated">مسح</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.placeholder" resname="ids.dropdown.placeholder">
+        <source>Select an item</source>
+        <target state="translated">اختر عنصراً</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.placeholder.all" resname="ids.dropdown.placeholder.all">
+        <source>All</source>
+        <target state="translated">الكل</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.search.placeholder" resname="ids.dropdown.search.placeholder">
+        <source>Search...</source>
+        <target state="translated">ابحث...</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.search.no_results" resname="ids.dropdown.search.no_results">
+        <source>No results found</source>
+        <target state="translated">لم يتم العثور على نتائج</target>
+      </trans-unit>
+      <trans-unit id="ids.toggle.label.on" resname="ids.toggle.label.on">
+        <source>On</source>
+        <target state="translated">تشغيل</target>
+      </trans-unit>
+      <trans-unit id="ids.toggle.label.off" resname="ids.toggle.label.off">
+        <source>Off</source>
+        <target state="translated">إيقاف</target>
+      </trans-unit>
+      <trans-unit id="ids.search-button.label" resname="ids.search-button.label">
+        <source>Search</source>
+        <target state="translated">ابحث</target>
+      </trans-unit>
+      <trans-unit id="ids.show-password.label" resname="ids.show-password.label">
+        <source>Toggle password visibility</source>
+        <target state="translated">إظهار أو إخفاء كلمة المرور</target>
+      </trans-unit>
+      <trans-unit id="ids.filter_dropdown.clear.label" resname="ids.filter_dropdown.clear.label">
+        <source>Clear</source>
+        <target state="translated">مسح</target>
+      </trans-unit>
+      <trans-unit id="ibexa.chip.delete-btn.label" resname="ibexa.chip.delete-btn.label">
+        <source>Delete</source>
+        <target state="translated">حذف/إزالة/إلغاء</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_off.message" resname="content_edit.autosave.status_off.message">
+        <source>Autosave is off, draft not created</source>
+        <target state="translated">الحفظ التلقائي متوقف، لم يتم إنشاء المسودة</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_on.message" resname="content_edit.autosave.status_on.message">
+        <source>Autosave is on, draft created</source>
+        <target state="translated">الحفظ التلقائي مفعل، تم إنشاء المسودة</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_saving.message" resname="content_edit.autosave.status_saving.message">
+        <source>Saving</source>
+        <target state="translated">جارٍ الحفظ</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_saved.message.full" resname="content_edit.autosave.status_saved.message.full">
+        <source>Autosave is on, draft saved %time%</source>
+        <target state="translated">الحفظ التلقائي مفعل، تم حفظ المسودة %time%</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_error.message" resname="content_edit.autosave.status_error.message">
+        <source>Saving error</source>
+        <target state="translated">خطأ في الحفظ</target>
+      </trans-unit>
+      <trans-unit id="ibexa.expander.label.collapse" resname="ibexa.expander.label.collapse">
+        <source>Hide</source>
+        <target state="translated">إخفاء</target>
+      </trans-unit>
+      <trans-unit id="ibexa.expander.label.expand" resname="ibexa.expander.label.expand">
+        <source>Show</source>
+        <target state="translated">إظهار</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

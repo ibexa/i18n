@@ -32,69 +32,74 @@
         <note>key: authentication.credentials_expired.reset_password</note>
       </trans-unit>
       <trans-unit id="d2293b387ecddbc6173fd579abd37873fcbc5e97" resname="authentication.forgot_password">
+        <source>Forgot password</source>
+        <target state="translated">نسيت كلمة المرور</target>
+        <note>key: authentication.forgot_password</note>
+      </trans-unit>
+      <trans-unit id="0184b30db1ab5b6cede6e1122d470e7a49e2d826" resname="authentication.forgot_password.instructions">
+        <source>Enter your email. We’ll email instructions on how to reset your password.</source>
+        <target state="translated">أدخل بريدك الإلكتروني. سنرسل إليك تعليمات حول كيفية إعادة تعيين كلمة المرور الخاصة بك.</target>
+        <note>key: authentication.forgot_password.instructions</note>
+      </trans-unit>
+      <trans-unit id="4d1ff50d394507d604a81017415b26d8d290e116" resname="authentication.forgot_your_password">
         <source>Forgot your password?</source>
         <target state="translated">هل نسيت كلمة المرور؟</target>
-        <note>key: authentication.forgot_password</note>
+        <note>key: authentication.forgot_your_password</note>
       </trans-unit>
       <trans-unit id="a56a6630cc335b8a63f8632263aef6625f731929" resname="authentication.login">
         <source>Login</source>
         <target state="translated">تسجيل الدخول</target>
         <note>key: authentication.login</note>
       </trans-unit>
+      <trans-unit id="3bb0777089e202078ba8b41005ebe92a47b435b6" resname="authentication.login_or">
+        <source>or</source>
+        <target state="translated">أو</target>
+        <note>key: authentication.login_or</note>
+      </trans-unit>
       <trans-unit id="da44d8915172b0c8a874e26956f44aa5501c7e6b" resname="authentication.password">
         <source>Password</source>
         <target state="translated">كلمة المرور</target>
         <note>key: authentication.password</note>
       </trans-unit>
-      <trans-unit id="7a3631c8f70b8b52f902530ad052c71609eb7177" resname="authentication.reset_your_password">
-        <source>Reset your password</source>
-        <target state="translated">إعادة تعيين كلمة المرور الخاصة بك</target>
-        <note>key: authentication.reset_your_password</note>
-      </trans-unit>
-      <trans-unit id="f7771b5d011f529e37d3b4c94319f52e709256c3" resname="authentication.reset_your_password.back">
-        <source>Back</source>
-        <target state="translated">رجوع</target>
-        <note>key: authentication.reset_your_password.back</note>
-      </trans-unit>
       <trans-unit id="930de05604c9de549497278656b63f7721e65ce5" resname="authentication.reset_your_password.back_to_sign_in">
-        <source>Go back to Sign in</source>
-        <target state="translated">العودة إلى تسجيل الدخول</target>
+        <source>Back to sign in page</source>
+        <target state="translated">رجوع إلى صفحة تسجيل الدخول</target>
         <note>key: authentication.reset_your_password.back_to_sign_in</note>
       </trans-unit>
-      <trans-unit id="9143793289ea0e20c3dc9f752d43cc727f2dba01" resname="authentication.username">
-        <source>Username</source>
-        <target state="translated">اسم المستخدم</target>
-        <note>key: authentication.username</note>
+      <trans-unit id="daab336a9cb12d2d04146c55228268227cf1017a" resname="authentication.sign_in">
+        <source>Sign in</source>
+        <target state="translated">تسجيل الدخول</target>
+        <note>key: authentication.sign_in</note>
+      </trans-unit>
+      <trans-unit id="f9df7877227a2ccf91924ca73897935e89ca5877" resname="authentication.sso">
+        <source>Sign in with SSO</source>
+        <target state="translated">تسجيل الدخول عبر SSO</target>
+        <note>key: authentication.sso</note>
       </trans-unit>
       <trans-unit id="b84cc93e7b7f2a9eb0be3e95db4ffde11a97a520" resname="back.to.top">
         <source>Go to top</source>
         <target state="translated">انتقل إلى الأعلى</target>
         <note>key: back.to.top</note>
       </trans-unit>
-      <trans-unit id="4daaec218376e009b83ec7f46efed4f0db0bc776" resname="base.get_started">
-        <source>Get started</source>
-        <target state="translated">ابدأ الآن</target>
-        <note>key: base.get_started</note>
-      </trans-unit>
-      <trans-unit id="c82a33e6a2272aab44ff7b78c90817c0fc8768cb" resname="base.need_assistance">
-        <source>Get to know Ibexa DXP</source>
-        <target state="translated">تعرّف على Ibexa DXP</target>
-        <note>key: base.need_assistance</note>
+      <trans-unit id="db18bf896c4960a418c58ab3f74d69d3408f8f5c" resname="base.documentation">
+        <source>Documentation</source>
+        <target state="translated">دليل الاستخدام</target>
+        <note>key: base.documentation</note>
       </trans-unit>
       <trans-unit id="2db35ee6d4dcf83edd936a8a8a6baabd1e4ffd76" resname="base.registration">
         <source>Registration</source>
         <target state="translated">التسجيل</target>
         <note>key: base.registration</note>
       </trans-unit>
-      <trans-unit id="34e898c4a61c4925b523416b0c7ecd9574d8e48b" resname="base.visit_support">
-        <source><![CDATA[See the %ibexa_documentation_link%<br/>or %ibexa_contact_link%]]></source>
-        <target state="translated"><![CDATA[راجع %ibexa_documentation_link%<br/>أو %ibexa_contact_link%]]></target>
-        <note>key: base.visit_support</note>
+      <trans-unit id="b5305384fa0fd949ec756891f50f093fd26dd06c" resname="base.sign_in">
+        <source>Sign in to Cohesivo</source>
+        <target state="translated">تسجيل الدخول إلى Cohesivo</target>
+        <note>key: base.sign_in</note>
       </trans-unit>
-      <trans-unit id="59c7ae16de21fe5b4f16ac740a708e72fff4654a" resname="base.welcome">
-        <source><![CDATA[Welcome to<br/> Ibexa DXP]]></source>
-        <target state="translated"><![CDATA[مرحبًا بك في<br/> Ibexa DXP]]></target>
-        <note>key: base.welcome</note>
+      <trans-unit id="88a1ca3feeca0c47f32329bac911563a1120b8eb" resname="base.support">
+        <source>Support</source>
+        <target state="translated">الدعم</target>
+        <note>key: base.support</note>
       </trans-unit>
       <trans-unit id="d21d07085caa55b0fee2fc054a6878bbdb24ae78" resname="breadcrumb.admin">
         <source>Admin</source>
@@ -312,8 +317,8 @@
         <note>key: ezplatform.registration_confirmation.message</note>
       </trans-unit>
       <trans-unit id="40dd2934190789b016771a0fc3b41dcdfe0bb920" resname="ezplatform.reset_user_password.change_password">
-        <source>Change password</source>
-        <target state="translated">تغيير كلمة المرور</target>
+        <source>Set new password</source>
+        <target state="translated">تعيين كلمة مرور جديدة</target>
         <note>key: ezplatform.reset_user_password.change_password</note>
       </trans-unit>
       <trans-unit id="8359e9b6409139537d0eaeeacaedbc4d0912a105" resname="ezplatform.reset_user_password.link_is_not_valid">
@@ -321,34 +326,24 @@
         <target state="translated"><![CDATA[هذا الرابط لم يعد صالحًا، يمكنك <a href="%forgot_user_password%">إنشاء رابط جديد</a> لإعادة تعيين كلمة المرور الخاصة بك.]]></target>
         <note>key: ezplatform.reset_user_password.link_is_not_valid</note>
       </trans-unit>
+      <trans-unit id="63bb0b41d6faeb69ac9495fa5b0e0244a95b5ccb" resname="ezplatform.reset_user_password.requirements_intro">
+        <source>To keep your account secure, your password must meet the following requirements:</source>
+        <target state="translated">لضمان أمان الحساب، يجب أن تستوفي كلمة المرور المتطلبات التالية:</target>
+        <note>key: ezplatform.reset_user_password.requirements_intro</note>
+      </trans-unit>
       <trans-unit id="5149c594d64197e519d38a1a2e7368140716bb81" resname="ezplatform.reset_user_password.success">
-        <source><![CDATA[Your password has been changed. You can <a href="%login%">log in</a> to Ibexa DXP.]]></source>
-        <target state="translated"><![CDATA[تم تغيير كلمة المرور الخاصة بك. يمكنك <a href="%login%">تسجيل الدخول</a> إلى Ibexa DXP.]]></target>
+        <source><![CDATA[Your password has been changed. You can <a class="ibexa-login__reset-password-alert-link" href="%login%">log in</a> to Cohesivo.]]></source>
+        <target state="translated"><![CDATA[تم تغيير كلمة المرور الخاصة بك. يمكنك <a class="ibexa-login__reset-password-alert-link" href="%login%">تسجيل الدخول</a> إلى Cohesivo.]]></target>
         <note>key: ezplatform.reset_user_password.success</note>
-      </trans-unit>
-      <trans-unit id="bd5ae6bdfe2b60c317c3b47f27c5bf5a264b71ba" resname="fieldview.toggler.hide">
-        <source>Hide</source>
-        <target state="translated">إخفاء</target>
-        <note>key: fieldview.toggler.hide</note>
-      </trans-unit>
-      <trans-unit id="b42fcb4c20b25c6bf6a9144cde8df1167b915bb5" resname="fieldview.toggler.show">
-        <source>Show</source>
-        <target state="translated">إظهار</target>
-        <note>key: fieldview.toggler.show</note>
       </trans-unit>
       <trans-unit id="5cf420af18fd4a8d856fd30bc13aea5039369f9b" resname="form.cancel">
         <source>Cancel</source>
         <target state="translated">إلغاء</target>
         <note>key: form.cancel</note>
       </trans-unit>
-      <trans-unit id="1c83b9fb831b59adffc151e074e3940afb422d59" resname="ibexa.forgot_user_password.reset_your_password">
-        <source>Reset your password</source>
-        <target state="translated">إعادة تعيين كلمة المرور الخاصة بك</target>
-        <note>key: ibexa.forgot_user_password.reset_your_password</note>
-      </trans-unit>
       <trans-unit id="621bf74d73c79b7c57b8a0ce6f46e3069e237ba6" resname="ibexa.forgot_user_password.success">
-        <source><![CDATA[<p>If you don’t receive the email, double check that you entered the correct email address and check your spam folder.</p>]]></source>
-        <target state="translated"><![CDATA[<p>إذا لم تصلك رسالة البريد الإلكتروني، تأكد من إدخال عنوان البريد الإلكتروني الصحيح وتحقق من مجلد الرسائل غير المرغوب فيها.</p>]]></target>
+        <source><![CDATA[<p>If you don’t receive the email, double-check your email address and spam folder.</p>]]></source>
+        <target state="translated"><![CDATA[<p>إذا لم يصلك البريد الإلكتروني، تحقق من عنوان بريدك الإلكتروني ومجلد الرسائل غير المرغوب فيها.</p>]]></target>
         <note>key: ibexa.forgot_user_password.success</note>
       </trans-unit>
       <trans-unit id="7c3724a02caf347d184892eab61db61ec54c1439" resname="ibexa.forgot_user_password.success.alert">
@@ -561,15 +556,15 @@
         <target state="translated">تبديل عنصر المحتوى في هذا الموضع بآخر</target>
         <note>key: tab.locations.swap_with_another</note>
       </trans-unit>
-      <trans-unit id="f776c84d19e4a757aecdf2cc52aef393a60f7a38" resname="tab.view.descriptions">
-        <source>Descriptions</source>
-        <target state="translated">الوصف</target>
-        <note>key: tab.view.descriptions</note>
+      <trans-unit id="3d4e361d043249c5ff2cd7decc8928da3f3f41ff" resname="tab.view.details">
+        <source>Details</source>
+        <target state="translated">تفاصيل</target>
+        <note>key: tab.view.details</note>
       </trans-unit>
-      <trans-unit id="1246bcf8752e249bdec2067d43cfae2a5103bc5f" resname="tab.view.preview">
-        <source>Preview</source>
-        <target state="translated">معاينة</target>
-        <note>key: tab.view.preview</note>
+      <trans-unit id="0c8a1d712272045378f455cf7a90795152fbfb92" resname="tab.view.display_fields_in">
+        <source>Display fields in</source>
+        <target state="translated">عرض الحقول في</target>
+        <note>key: tab.view.display_fields_in</note>
       </trans-unit>
       <trans-unit id="021066e1b5ed5c74ef8d23b0a14f9f6038280f56" resname="tag_view_select.change">
         <source>Change %type%</source>
@@ -685,11 +680,6 @@
         <source>Are you sure you want to delete selected URL wildcard(s)?</source>
         <target state="translated">هل أنت متأكد أنك تريد حذف الأنماط العامة للرابط المحددة؟</target>
         <note>key: url_wildcard.modal.message</note>
-      </trans-unit>
-      <trans-unit id="cc411f80de934035a8572d79cb383398775f3cde" resname="user_menu.popup_menu.title">
-        <source>Logged as %userName%</source>
-        <target state="translated">تم تسجيل الدخول باسم %userName%</target>
-        <note>key: user_menu.popup_menu.title</note>
       </trans-unit>
     </body>
   </file>

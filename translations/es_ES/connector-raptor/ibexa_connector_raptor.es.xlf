@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="es-ES" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="e228b6a68e514030df1a6a2b8a2792b283b2406f" resname="personalization.activated.dashboards.badge">
+        <source>Coming soon!</source>
+        <target state="translated">¡Próximamente!</target>
+        <note>key: personalization.activated.dashboards.badge</note>
+      </trans-unit>
+      <trans-unit id="2015efcac6549ce063c494dc30d3f68e939790b8" resname="personalization.activated.dashboards.description">
+        <source>Get personalization insights directly in Cohesivo. Track key metrics, audience engagement, and recommendations to optimize personalized experiences.</source>
+        <target state="translated">Obtén información de personalización directamente en Cohesivo. Haz seguimiento de métricas clave, interacción de la audiencia y recomendaciones para optimizar experiencias personalizadas.</target>
+        <note>key: personalization.activated.dashboards.description</note>
+      </trans-unit>
+      <trans-unit id="e34b078fea6acc75b9dc9fc6937577a30008aca3" resname="personalization.activated.dashboards.title">
+        <source>Dashboards</source>
+        <target state="translated">Paneles de control</target>
+        <note>key: personalization.activated.dashboards.title</note>
+      </trans-unit>
+      <trans-unit id="2ff94581ffad7d5a4431eec4c6fc6f69b81477d7" resname="personalization.activated.manage">
+        <source>Manage personalization</source>
+        <target state="translated">Gestionar personalización</target>
+        <note>key: personalization.activated.manage</note>
+      </trans-unit>
+      <trans-unit id="2153e0a9d05441e06948b6efafcc8f481c6a0f69" resname="personalization.activated.status">
+        <source>Activated</source>
+        <target state="translated">Activado</target>
+        <note>key: personalization.activated.status</note>
+      </trans-unit>
+      <trans-unit id="e389575452901b46edb696a5b8bae8ab4ddd1f33" resname="personalization.activated.tile.recommendations.description">
+        <source>Recommend relevant products, articles and other content based on visitor behaviour and preferences with Recommendation blocks in Page Builder.</source>
+        <target state="translated">Recomienda productos, artículos y otros contenidos relevantes según el comportamiento y las preferencias de los visitantes con bloques de recomendación en page builder.</target>
+        <note>key: personalization.activated.tile.recommendations.description</note>
+      </trans-unit>
+      <trans-unit id="45b79672f924c2822334bfc0a423ea992dfdebd3" resname="personalization.activated.tile.recommendations.title">
+        <source>Recommendations</source>
+        <target state="translated">Recomendaciones</target>
+        <note>key: personalization.activated.tile.recommendations.title</note>
+      </trans-unit>
+      <trans-unit id="e7e5e86319052807b0d55becbda5ccfc3c247e78" resname="personalization.activated.tile.targeting.description">
+        <source>Deliver tailored content to specific audiences with the Targeting block in Page Builder.</source>
+        <target state="translated">Ofrece contenido personalizado a audiencias específicas con el bloque de segmentación en page builder.</target>
+        <note>key: personalization.activated.tile.targeting.description</note>
+      </trans-unit>
+      <trans-unit id="cb3b2aa5f6627370610a2afbc347b56b61c6254e" resname="personalization.activated.tile.targeting.title">
+        <source>Targeting</source>
+        <target state="translated">Segmentación</target>
+        <note>key: personalization.activated.tile.targeting.title</note>
+      </trans-unit>
+      <trans-unit id="155c243d9d13a014cb772c9644eac762a03a02e1" resname="personalization.page.description">
+        <source>Deliver more relevant experiences with personalized recommendations and audience-based content targeting.</source>
+        <target state="translated">Ofrece experiencias más relevantes con recomendaciones personalizadas y segmentación de contenido por audiencia.</target>
+        <note>key: personalization.page.description</note>
+      </trans-unit>
+      <trans-unit id="545bf604d01160d26e1ecf8a6e36d00619a917d1" resname="personalization.page.subtitle">
+        <source>Powered by Raptor</source>
+        <target state="translated">Desarrollado por Raptor</target>
+        <note>key: personalization.page.subtitle</note>
+      </trans-unit>
+      <trans-unit id="3ee86b58c743c40936c3a9ed785317ade33175ce" resname="personalization.page.title">
+        <source>Personalization</source>
+        <target state="translated">Personalización</target>
+        <note>key: personalization.page.title</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -6,6 +6,36 @@
       <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
     </header>
     <body>
+      <trans-unit id="83df754f72f9b14f314bbc0ffca336fd74160599" resname="connection_failure.forbidden">
+        <source>Quable denied the configured API token access to some of its data. Check the token's permissions in Quable or contact your administrator.</source>
+        <target state="translated">رفضت Quable وصول رمز API المكوَّن إلى بعض بياناتها. تحقق من أذونات الرمز في Quable أو تواصل مع المسؤول لديك.</target>
+        <note>key: connection_failure.forbidden</note>
+      </trans-unit>
+      <trans-unit id="e60bd93146d60a85845f254f7adee3b6880f2523" resname="connection_failure.not_configured">
+        <source>The Quable connection is not configured. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">اتصال Quable غير مكوَّن. تحقق من إعدادات اتصال Quable أو تواصل مع المسؤول لديك.</target>
+        <note>key: connection_failure.not_configured</note>
+      </trans-unit>
+      <trans-unit id="88d7dd1f8cca65cf07c4c57ad28c5f10768da050" resname="connection_failure.unauthorized">
+        <source>Quable rejected the configured API token. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">رفضت Quable رمز API المكوَّن. تحقق من إعدادات اتصال Quable أو تواصل مع المسؤول لديك.</target>
+        <note>key: connection_failure.unauthorized</note>
+      </trans-unit>
+      <trans-unit id="ab756d56ef2cdcbe504ffcb1425b62ed98918c02" resname="connection_failure.unexpected_response">
+        <source>The configured instance URL does not answer like the Quable API. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">رابط المثيل المكوَّن لا يستجيب مثل واجهة برمجة تطبيقات Quable. تحقق من إعدادات اتصال Quable أو تواصل مع المسؤول لديك.</target>
+        <note>key: connection_failure.unexpected_response</note>
+      </trans-unit>
+      <trans-unit id="351d99d4f7a01a12904ad4070ef10397c82736d8" resname="connection_failure.unknown_channel">
+        <source>Quable has no catalog with the configured channel code. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">لا يوجد لدى Quable كتالوج برمز القناة المكوَّن. تحقق من إعدادات اتصال Quable أو تواصل مع المسؤول لديك.</target>
+        <note>key: connection_failure.unknown_channel</note>
+      </trans-unit>
+      <trans-unit id="f0146df990ea6093b14441af19f7d67094628323" resname="connection_failure.unreachable">
+        <source>Quable could not be reached at the configured instance URL. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">تعذر الوصول إلى Quable عبر رابط المثيل المكوَّن. تحقق من إعدادات اتصال Quable أو تواصل مع المسؤول لديك.</target>
+        <note>key: connection_failure.unreachable</note>
+      </trans-unit>
       <trans-unit id="3e29412b1f92eb01baa3831be1435f8152c173a4" resname="ibexa.quable.product.cell_edit.edit_in_quable">
         <source>Edit in Quable</source>
         <target state="translated">التعديل في Quable</target>

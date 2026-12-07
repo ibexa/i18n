@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="1d77b9dc9a4237d80b69c86aee23cf9bdff5c0e8" resname="ibexa.alert.close-btn.label">
+        <source>Close</source>
+        <target state="translated">إغلاق</target>
+        <note>key: ibexa.alert.close-btn.label</note>
+      </trans-unit>
+      <trans-unit id="09975764bd5f4def61682516d7430651e5b8779e" resname="ibexa.chip.delete-btn.label">
+        <source>Delete</source>
+        <target state="translated">حذف/إزالة/إلغاء</target>
+        <note>key: ibexa.chip.delete-btn.label</note>
+      </trans-unit>
+      <trans-unit id="325602325410dfc0d83e43dec9a10976368c7154" resname="ibexa.clear-button.label">
+        <source>Clear</source>
+        <target state="translated">مسح</target>
+        <note>key: ibexa.clear-button.label</note>
+      </trans-unit>
+      <trans-unit id="8bd385b5e5cc2e1edee94e57245b6d8a42f50aac" resname="ibexa.dropdown.placeholder">
+        <source>Select an item</source>
+        <target state="translated">اختر عنصراً</target>
+        <note>key: ibexa.dropdown.placeholder</note>
+      </trans-unit>
+      <trans-unit id="76d66565af68ef5661fd39cae7ec7830a2f0f4ff" resname="ibexa.dropdown.placeholder.all">
+        <source>All</source>
+        <target state="translated">الكل</target>
+        <note>key: ibexa.dropdown.placeholder.all</note>
+      </trans-unit>
+      <trans-unit id="5a279186d5a48afb6854a272d37dbae9ae181083" resname="ibexa.dropdown.search.no_results">
+        <source>No results found</source>
+        <target state="translated">لم يتم العثور على نتائج</target>
+        <note>key: ibexa.dropdown.search.no_results</note>
+      </trans-unit>
+      <trans-unit id="3a9a0c14a5a935a76adbed08e80fbe1392d8eb6a" resname="ibexa.dropdown.search.placeholder">
+        <source>Search...</source>
+        <target state="translated">ابحث...</target>
+        <note>key: ibexa.dropdown.search.placeholder</note>
+      </trans-unit>
+      <trans-unit id="6c89c5a149a0c096f007f1774344ec53cd18bb20" resname="ibexa.expander.label.collapse">
+        <source>Hide</source>
+        <target state="translated">إخفاء</target>
+        <note>key: ibexa.expander.label.collapse</note>
+      </trans-unit>
+      <trans-unit id="27f50d9dad7b783bd2a0db1d75acf7ef32824ab5" resname="ibexa.expander.label.expand">
+        <source>Show</source>
+        <target state="translated">إظهار</target>
+        <note>key: ibexa.expander.label.expand</note>
+      </trans-unit>
+      <trans-unit id="97c2accc62995d9b504126df590dc9adc00df05a" resname="ibexa.filter_dropdown.clear.label">
+        <source>Clear</source>
+        <target state="translated">مسح</target>
+        <note>key: ibexa.filter_dropdown.clear.label</note>
+      </trans-unit>
+      <trans-unit id="f82d773e018ca106a6cf9c2dd2cdc9034a98d3ea" resname="ibexa.search-button.label">
+        <source>Search</source>
+        <target state="translated">ابحث</target>
+        <note>key: ibexa.search-button.label</note>
+      </trans-unit>
+      <trans-unit id="21106b675508e56be8de23e1545db8275c228ef8" resname="ibexa.show-password.label">
+        <source>Toggle password visibility</source>
+        <target state="translated">إظهار أو إخفاء كلمة المرور</target>
+        <note>key: ibexa.show-password.label</note>
+      </trans-unit>
+      <trans-unit id="0af0c0b3e944e524dba4b327905685b9300f40e4" resname="ids.dropdown.placeholder">
+        <source>Select an item</source>
+        <target state="translated">اختر عنصراً</target>
+        <note>key: ids.dropdown.placeholder</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

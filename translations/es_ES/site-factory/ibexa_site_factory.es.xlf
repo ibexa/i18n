@@ -82,9 +82,14 @@
         <note>key: site.action.settings</note>
       </trans-unit>
       <trans-unit id="ae3390c07e2efcc430398fdd9ebf4035f95c5e11" resname="site.breadcrumb.list">
+        <source>All sites</source>
+        <target state="translated">Todos los sitios</target>
+        <note>key: site.breadcrumb.list</note>
+      </trans-unit>
+      <trans-unit id="73af86a192260341bdda833dac829866572e60fa" resname="site.breadcrumb.sites">
         <source>Sites</source>
         <target state="translated">Sitios</target>
-        <note>key: site.breadcrumb.list</note>
+        <note>key: site.breadcrumb.sites</note>
       </trans-unit>
       <trans-unit id="a9fb803a701f3226aff42f2d5ad2b87c4a5fbac3" resname="site.create.success">
         <source>Site '%name%' has been created.</source>
@@ -111,34 +116,19 @@
         <target state="translated">En directo</target>
         <note>key: site.factory.page.status.online</note>
       </trans-unit>
-      <trans-unit id="81bd5dd3c979d2e3105c77611ce12b16882c4c19" resname="site.label.actions">
-        <source>Actions</source>
-        <target state="translated">Acciones</target>
-        <note>key: site.label.actions</note>
-      </trans-unit>
-      <trans-unit id="d578e1f85cbd8df68aebb09e488a60d2869f467e" resname="site.label.created">
-        <source>Created date</source>
-        <target state="translated">Fecha creada</target>
-        <note>key: site.label.created</note>
-      </trans-unit>
       <trans-unit id="b1d61ef9df17aed58ac638a002b77ae0339315bc" resname="site.label.domains">
         <source>Domains</source>
         <target state="translated">Dominios</target>
         <note>key: site.label.domains</note>
       </trans-unit>
-      <trans-unit id="2e615a5fd6dfb27060236fbda119f04a58b5fcc0" resname="site.label.main_languages">
-        <source>Main languages</source>
-        <target state="translated">Idiomas principales</target>
-        <note>key: site.label.main_languages</note>
-      </trans-unit>
-      <trans-unit id="28f4324b209c4a68dd684a336b5efc5e38119262" resname="site.label.name">
-        <source>Site name</source>
-        <target state="translated">Nombre del sitio</target>
-        <note>key: site.label.name</note>
+      <trans-unit id="99ee28698c78326360b1c8498f3e89e20ec0da38" resname="site.label.groups">
+        <source>Groups</source>
+        <target state="translated">Grupos</target>
+        <note>key: site.label.groups</note>
       </trans-unit>
       <trans-unit id="6c045a143a764bfdd04985e957bb1b9cbef43b9f" resname="site.list">
-        <source>Sites</source>
-        <target state="translated">Sitios</target>
+        <source>All sites</source>
+        <target state="translated">Todos los sitios</target>
         <note>key: site.list</note>
       </trans-unit>
       <trans-unit id="d6f2b314ec4b5a99492d686dd9bb96692c20b093" resname="site.list.action.delete">
@@ -160,6 +150,11 @@
         <source>Delete</source>
         <target state="translated">Eliminar</target>
         <note>key: site.list.delete</note>
+      </trans-unit>
+      <trans-unit id="e2f5aaab1b90b28f4b7beb6dc5f7b2fa16f2a0d3" resname="site.list.more_domains">
+        <source>+ %count% more</source>
+        <target state="translated">+ %count% más</target>
+        <note>key: site.list.more_domains</note>
       </trans-unit>
       <trans-unit id="9c4befbbe23d5f95db84568be39e30a6c9479881" resname="site.list.no_sites">
         <source>-</source>

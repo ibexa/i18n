@@ -1,0 +1,1936 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="e29bf3bb716a0f455bdae22ed809d479c91fa5ef" resname="Translate given text">
+        <source>Translate given text.</source>
+        <target state="translated">Traduire le texte donné.</target>
+        <note>key: Translate given text</note>
+      </trans-unit>
+      <trans-unit id="2fa8c270c54ff445af0dd353ce6fc02486ba5f56" resname="analytics.breadcrumb.hub">
+        <source>Translations Hub</source>
+        <target state="translated">Centre de traductions</target>
+        <note>key: analytics.breadcrumb.hub</note>
+      </trans-unit>
+      <trans-unit id="86cea3aa711b4bcfd6c737aec7480705e981707e" resname="analytics.filters.hide_completed">
+        <source>Hide completed</source>
+        <target state="translated">Masquer terminées</target>
+        <note>key: analytics.filters.hide_completed</note>
+      </trans-unit>
+      <trans-unit id="8eaf58a9a5f4c7e508db43a082d51c98f00b47cf" resname="analytics.filters.languages">
+        <source>Languages</source>
+        <target state="translated">Langues</target>
+        <note>key: analytics.filters.languages</note>
+      </trans-unit>
+      <trans-unit id="69e9ada396659094405803d3dfde7ed8bd7ef3cc" resname="analytics.filters.providers">
+        <source>Providers</source>
+        <target state="translated">Fournisseurs</target>
+        <note>key: analytics.filters.providers</note>
+      </trans-unit>
+      <trans-unit id="e7e6d439953e0de6f6f95f8f3c60bd386512ffac" resname="analytics.filters.search">
+        <source>Language</source>
+        <target state="translated">Langue</target>
+        <note>key: analytics.filters.search</note>
+      </trans-unit>
+      <trans-unit id="6a5983058f3f41912da0f9212f80b98f8ccd31cf" resname="analytics.filters.search.all">
+        <source>All</source>
+        <target state="translated">Tous</target>
+        <note>key: analytics.filters.search.all</note>
+      </trans-unit>
+      <trans-unit id="396353e1ef7f95bbab3c5e9aafacff540b616364" resname="analytics.filters.timeline">
+        <source>Timeline</source>
+        <target state="translated">Chronologie</target>
+        <note>key: analytics.filters.timeline</note>
+      </trans-unit>
+      <trans-unit id="3d95046de58fa2ba02249fba090c342115611310" resname="analytics.filters.timeline.last_month">
+        <source>Last month</source>
+        <target state="translated">Mois dernier</target>
+        <note>key: analytics.filters.timeline.last_month</note>
+      </trans-unit>
+      <trans-unit id="ea791b325cf32ee16727b1087495e7d9be37036f" resname="analytics.filters.timeline.last_week">
+        <source>Last week</source>
+        <target state="translated">Semaine dernière</target>
+        <note>key: analytics.filters.timeline.last_week</note>
+      </trans-unit>
+      <trans-unit id="8c8e5693d8d6c9b61f31667ccfd39b566339787c" resname="analytics.filters.timeline.last_year">
+        <source>Last year</source>
+        <target state="translated">Année dernière</target>
+        <note>key: analytics.filters.timeline.last_year</note>
+      </trans-unit>
+      <trans-unit id="9f4331e640a5774cddaac38a913f56a10d71a1d7" resname="analytics.filters.waiting_time">
+        <source>Waiting time</source>
+        <target state="translated">Temps d’attente</target>
+        <note>key: analytics.filters.waiting_time</note>
+      </trans-unit>
+      <trans-unit id="76465ffe6477e03fcb27c683de1834016fa915f5" resname="analytics.jobs_translation.failed">
+        <source>Failed</source>
+        <target state="translated">Échec</target>
+        <note>key: analytics.jobs_translation.failed</note>
+      </trans-unit>
+      <trans-unit id="9f8d096ef8402224b3735253c2eb0efafabee183" resname="analytics.jobs_translation.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: analytics.jobs_translation.for_review</note>
+      </trans-unit>
+      <trans-unit id="891b2cac3a7a58cce46fe2159586e823a4c4de74" resname="analytics.jobs_translation.in_progress">
+        <source>In progress</source>
+        <target state="translated">En cours</target>
+        <note>key: analytics.jobs_translation.in_progress</note>
+      </trans-unit>
+      <trans-unit id="dc44f05d8dba6efbc88a0ff6a6969ec8b7006468" resname="analytics.jobs_translation.jobs_count">
+        <source>%count% job|%count% jobs</source>
+        <target state="translated">%count% tâche|%count% tâches</target>
+        <note>key: analytics.jobs_translation.jobs_count</note>
+      </trans-unit>
+      <trans-unit id="92a4d5dd40f1b82867cece49c9856b047dbb84a3" resname="analytics.jobs_translation.percentage">
+        <source>%percentage%%</source>
+        <target state="translated">%percentage%%</target>
+        <note>key: analytics.jobs_translation.percentage</note>
+      </trans-unit>
+      <trans-unit id="ce269eb61de85f9e4a773a3572be15648e5f218f" resname="analytics.jobs_translation.title">
+        <source>Jobs translation</source>
+        <target state="translated">Traduction des tâches</target>
+        <note>key: analytics.jobs_translation.title</note>
+      </trans-unit>
+      <trans-unit id="c0236a015549e820e83d3699ba488fc4184c126d" resname="analytics.jobs_translation.total">
+        <source>Total</source>
+        <target state="translated">Total</target>
+        <note>key: analytics.jobs_translation.total</note>
+      </trans-unit>
+      <trans-unit id="2c05ac075b7d12bc75a9b02fbbcb6ffd84023161" resname="analytics.jobs_translation.translated">
+        <source>Translated</source>
+        <target state="translated">Traduit</target>
+        <note>key: analytics.jobs_translation.translated</note>
+      </trans-unit>
+      <trans-unit id="15b829c7955c30d2e9eb8ca272d1227449171f24" resname="analytics.language_coverage.action.completed">
+        <source>Translation complete</source>
+        <target state="translated">Traduction terminée</target>
+        <note>key: analytics.language_coverage.action.completed</note>
+      </trans-unit>
+      <trans-unit id="5368baa0ef26f9d0d584278e22c677a410e956ca" resname="analytics.language_coverage.action.translate">
+        <source>Start translation</source>
+        <target state="translated">Démarrer la traduction</target>
+        <note>key: analytics.language_coverage.action.translate</note>
+      </trans-unit>
+      <trans-unit id="948f53888b5bcd21b19362882e9f8f3eb3d651f0" resname="analytics.language_coverage.column.actions">
+        <source>Actions</source>
+        <target state="translated">Actions</target>
+        <note>key: analytics.language_coverage.column.actions</note>
+      </trans-unit>
+      <trans-unit id="b6d713b7a794fdaa871ad33f0f2f73266ddc0c93" resname="analytics.language_coverage.column.items">
+        <source>Number of items</source>
+        <target state="translated">Nombre d’éléments</target>
+        <note>key: analytics.language_coverage.column.items</note>
+      </trans-unit>
+      <trans-unit id="443f183f9012a488cdce688c3046b2403726875e" resname="analytics.language_coverage.column.progress">
+        <source>Completion progress</source>
+        <target state="translated">Progression de la complétion</target>
+        <note>key: analytics.language_coverage.column.progress</note>
+      </trans-unit>
+      <trans-unit id="8808f414cd875307977b2692007d561434c8af57" resname="analytics.language_coverage.column.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: analytics.language_coverage.column.target_language</note>
+      </trans-unit>
+      <trans-unit id="30aeab3aedf8488d2649cc03e20fa04530df4a7e" resname="analytics.language_coverage.items_count">
+        <source>%translated%/%total%</source>
+        <target state="translated">%translated%/%total%</target>
+        <note>key: analytics.language_coverage.items_count</note>
+      </trans-unit>
+      <trans-unit id="d921233389dde2411a96057cbc1ce20035ffd6f4" resname="analytics.language_coverage.no_results">
+        <source>No coverage data for the selected filters.</source>
+        <target state="translated">Aucune donnée de couverture pour les filtres sélectionnés.</target>
+        <note>key: analytics.language_coverage.no_results</note>
+      </trans-unit>
+      <trans-unit id="c292da472c7534a63de452fd23fc964ccfb672b9" resname="analytics.language_coverage.percentage">
+        <source>%percentage%%</source>
+        <target state="translated">%percentage%%</target>
+        <note>key: analytics.language_coverage.percentage</note>
+      </trans-unit>
+      <trans-unit id="26818858ab7b70c5230c0ad229c51c710844f1bf" resname="analytics.language_coverage.title">
+        <source>Coverage</source>
+        <target state="translated">Couverture</target>
+        <note>key: analytics.language_coverage.title</note>
+      </trans-unit>
+      <trans-unit id="30f104b659b1453569dd7f2f9e040d8446cb690a" resname="analytics.language_coverage.unavailable">
+        <source>No coverage information available yet.</source>
+        <target state="translated">Aucune information de couverture disponible pour le moment.</target>
+        <note>key: analytics.language_coverage.unavailable</note>
+      </trans-unit>
+      <trans-unit id="9fba056fe6ec1320a5b84b4e2135001918b32032" resname="analytics.latest_jobs.column.creator">
+        <source>Creator</source>
+        <target state="translated">Créateur</target>
+        <note>key: analytics.latest_jobs.column.creator</note>
+      </trans-unit>
+      <trans-unit id="b3fc6bddd7065c66c1162fb3060848e440cdc4f2" resname="analytics.latest_jobs.column.job">
+        <source>Translation job</source>
+        <target state="translated">Tâche de traduction</target>
+        <note>key: analytics.latest_jobs.column.job</note>
+      </trans-unit>
+      <trans-unit id="9ecd4243e9911a7546d3e686aa686a7602f39e38" resname="analytics.latest_jobs.column.status">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: analytics.latest_jobs.column.status</note>
+      </trans-unit>
+      <trans-unit id="47ef3d009638e0e58e288afe189467095180fc15" resname="analytics.latest_jobs.empty">
+        <source>No recent translation jobs available yet</source>
+        <target state="translated">Aucune tâche de traduction récente disponible</target>
+        <note>key: analytics.latest_jobs.empty</note>
+      </trans-unit>
+      <trans-unit id="2ff9cee828d10c1b0f93d7ec217d1fa242197671" resname="analytics.latest_jobs.empty_filtered">
+        <source>No translation jobs for the selected languages.</source>
+        <target state="translated">Aucune tâche de traduction pour les langues sélectionnées.</target>
+        <note>key: analytics.latest_jobs.empty_filtered</note>
+      </trans-unit>
+      <trans-unit id="f7dbca2e6f9d56cc46ab881f1a75df82a06359ed" resname="analytics.latest_jobs.job_title">
+        <source>%title%, %date%</source>
+        <target state="translated">%title%, %date%</target>
+        <note>key: analytics.latest_jobs.job_title</note>
+      </trans-unit>
+      <trans-unit id="5cf493988e654b5e9e90199cb959526ef982a5c7" resname="analytics.latest_jobs.status.cancelled">
+        <source>Cancelled</source>
+        <target state="translated">Annulée</target>
+        <note>key: analytics.latest_jobs.status.cancelled</note>
+      </trans-unit>
+      <trans-unit id="d08b375b485da814854f294710d40cc0ca7e6baf" resname="analytics.latest_jobs.status.completed">
+        <source>Translated</source>
+        <target state="translated">Traduit</target>
+        <note>key: analytics.latest_jobs.status.completed</note>
+      </trans-unit>
+      <trans-unit id="e193acc80c38a14d1ef982a02c1f0a8da0a2b480" resname="analytics.latest_jobs.status.failed">
+        <source>Failed</source>
+        <target state="translated">Échec</target>
+        <note>key: analytics.latest_jobs.status.failed</note>
+      </trans-unit>
+      <trans-unit id="a3891b47b8bc229467cb4903e42cb68c49deab82" resname="analytics.latest_jobs.status.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: analytics.latest_jobs.status.for_review</note>
+      </trans-unit>
+      <trans-unit id="ad88672d4dca8f660c9af1d828839b9c5cf2c106" resname="analytics.latest_jobs.status.in_progress">
+        <source>In progress</source>
+        <target state="translated">En cours</target>
+        <note>key: analytics.latest_jobs.status.in_progress</note>
+      </trans-unit>
+      <trans-unit id="2ffdbdd3b6ad5da967d614d4dbe457952c7d6bbb" resname="analytics.latest_jobs.status.pending">
+        <source>Pending</source>
+        <target state="translated">En attente</target>
+        <note>key: analytics.latest_jobs.status.pending</note>
+      </trans-unit>
+      <trans-unit id="52d7e8612daadbee71df8dae05bbb3beda47729f" resname="analytics.provider_statistics.chart">
+        <source>Rates by provider</source>
+        <target state="translated">Taux par fournisseur</target>
+        <note>key: analytics.provider_statistics.chart</note>
+      </trans-unit>
+      <trans-unit id="51615ac00d5c6a495d5a743f180282ace36c7142" resname="analytics.provider_statistics.failed_rate">
+        <source>Failed rate</source>
+        <target state="translated">Taux d’échec</target>
+        <note>key: analytics.provider_statistics.failed_rate</note>
+      </trans-unit>
+      <trans-unit id="3c1fefcd281d994d01b4592c0cc822e14c4985b5" resname="analytics.provider_statistics.failed_rate.tooltip">
+        <source>Share of automatic translation requests that the provider failed. Every retry counts. Requests rejected before the provider was called are excluded.</source>
+        <target state="translated">Part des demandes de traduction automatique échouées par le fournisseur. Chaque nouvelle tentative compte. Les demandes rejetées avant l’appel au fournisseur sont exclues.</target>
+        <note>key: analytics.provider_statistics.failed_rate.tooltip</note>
+      </trans-unit>
+      <trans-unit id="66dd6d8fa984b3f6e544d9acab17c324a722c336" resname="analytics.provider_statistics.model">
+        <source>%provider% – %model%</source>
+        <target state="translated">%provider% – %model%</target>
+        <note>key: analytics.provider_statistics.model</note>
+      </trans-unit>
+      <trans-unit id="1244301a5e11a0264d27bbff203f71f6ceb232bc" resname="analytics.provider_statistics.modification_rate">
+        <source>Modification rate</source>
+        <target state="translated">Taux de modification</target>
+        <note>key: analytics.provider_statistics.modification_rate</note>
+      </trans-unit>
+      <trans-unit id="0394ff208124acb26c0660255f9a6bfa77f84d22" resname="analytics.provider_statistics.modification_rate.tooltip">
+        <source>Share of machine-translated text that reviewers changed. Longer texts weigh more than shorter ones.</source>
+        <target state="translated">Part des textes traduits automatiquement modifiés par les relecteurs. Les textes longs comptent plus que les courts.</target>
+        <note>key: analytics.provider_statistics.modification_rate.tooltip</note>
+      </trans-unit>
+      <trans-unit id="e62b9b231ca8c9ffa09d0d1544fbde21758fe944" resname="analytics.provider_statistics.percentage">
+        <source>%percentage%%</source>
+        <target state="translated">%percentage%%</target>
+        <note>key: analytics.provider_statistics.percentage</note>
+      </trans-unit>
+      <trans-unit id="e23787951a2d470b62c8e1f4b381a07f3d103a49" resname="analytics.provider_statistics.rejection_rate">
+        <source>Rejection rate</source>
+        <target state="translated">Taux de rejet</target>
+        <note>key: analytics.provider_statistics.rejection_rate</note>
+      </trans-unit>
+      <trans-unit id="10217968dd82e4dfe07d39a572872aa95dd5ae41" resname="analytics.provider_statistics.title">
+        <source>Provider statistics</source>
+        <target state="translated">Statistiques du fournisseur</target>
+        <note>key: analytics.provider_statistics.title</note>
+      </trans-unit>
+      <trans-unit id="4cbb79a891007295ada56a95bc4e2c303fc74c2a" resname="analytics.provider_statistics.unknown_model">
+        <source>%provider% – unknown model</source>
+        <target state="translated">%provider% – modèle inconnu</target>
+        <note>key: analytics.provider_statistics.unknown_model</note>
+      </trans-unit>
+      <trans-unit id="682b1b6690ccdd41b91946a73d495921985377fd" resname="analytics.title">
+        <source>Analytics</source>
+        <target state="translated">Analyses</target>
+        <note>key: analytics.title</note>
+      </trans-unit>
+      <trans-unit id="c75038fd0cfe29b1d987f64de401cab16677a7e4" resname="analytics.toggle.off">
+        <source>Off</source>
+        <target state="translated">Désactivé</target>
+        <note>key: analytics.toggle.off</note>
+      </trans-unit>
+      <trans-unit id="91338cd435a39afcf52a28e88e9d5425e5e396cd" resname="analytics.toggle.on">
+        <source>On</source>
+        <target state="translated">Activé</target>
+        <note>key: analytics.toggle.on</note>
+      </trans-unit>
+      <trans-unit id="89503488eedef7767cb4f817b9c41edd2e097463" resname="analytics.translation.content_items.items_count">
+        <source>%count% item|%count% items</source>
+        <target state="translated">%count% élément|%count% éléments</target>
+        <note>key: analytics.translation.content_items.items_count</note>
+      </trans-unit>
+      <trans-unit id="58323d52248237ed576da92dff3232ad406a02e3" resname="analytics.translation.content_items.legend.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: analytics.translation.content_items.legend.for_review</note>
+      </trans-unit>
+      <trans-unit id="2645bcc1741adc82927b6b2f9d75affb134b6c53" resname="analytics.translation.content_items.legend.missing">
+        <source>Missing</source>
+        <target state="translated">Manquant</target>
+        <note>key: analytics.translation.content_items.legend.missing</note>
+      </trans-unit>
+      <trans-unit id="1b4b1050498fbef9ea1e325fa52772bee07e3d91" resname="analytics.translation.content_items.legend.translated">
+        <source>Translated</source>
+        <target state="translated">Traduit</target>
+        <note>key: analytics.translation.content_items.legend.translated</note>
+      </trans-unit>
+      <trans-unit id="8b4853b0ed72efe8f1a8f07b5a5b82808d7a672b" resname="analytics.translation.content_items.legend.value">
+        <source>%percentage%%</source>
+        <target state="translated">%percentage%%</target>
+        <note>key: analytics.translation.content_items.legend.value</note>
+      </trans-unit>
+      <trans-unit id="a81feacc45c8ddc2395c886e0e49821cd745b7d2" resname="analytics.translation.content_items.title">
+        <source>Content items</source>
+        <target state="translated">Éléments de contenu</target>
+        <note>key: analytics.translation.content_items.title</note>
+      </trans-unit>
+      <trans-unit id="fcb03c7e8151f57a1d209b01f24ebde63320e824" resname="analytics.translation.coverage.view_all">
+        <source>View all</source>
+        <target state="translated">Voir tout</target>
+        <note>key: analytics.translation.coverage.view_all</note>
+      </trans-unit>
+      <trans-unit id="1aead21ff56aedea663e31b81ee47d65bb9e0f96" resname="analytics.translation.title">
+        <source>Translation</source>
+        <target state="translated">Traduction</target>
+        <note>key: analytics.translation.title</note>
+      </trans-unit>
+      <trans-unit id="4bd3da61b4f8da115192dab931a3abfade49fafa" resname="analytics.translation_overview.coverage.description">
+        <source>Translated vs. total content across languages.</source>
+        <target state="translated">Traduit vs. total du contenu dans toutes les langues.</target>
+        <note>key: analytics.translation_overview.coverage.description</note>
+      </trans-unit>
+      <trans-unit id="62a2d7cd3b98f68c90c40ceca95ef94995646501" resname="analytics.translation_overview.coverage.empty">
+        <source>No translation data available yet for content across languages.</source>
+        <target state="translated">Aucune donnée de traduction disponible pour le contenu dans toutes les langues.</target>
+        <note>key: analytics.translation_overview.coverage.empty</note>
+      </trans-unit>
+      <trans-unit id="ac0de8cef2bbc075be0e5bb47a49e4ef6e85901f" resname="analytics.translation_overview.coverage.percentage">
+        <source>%percentage%%</source>
+        <target state="translated">%percentage%%</target>
+        <note>key: analytics.translation_overview.coverage.percentage</note>
+      </trans-unit>
+      <trans-unit id="b7449244da4907b1388937ca1e8852f6b78cd232" resname="analytics.translation_overview.coverage.progress_label">
+        <source>Translation coverage</source>
+        <target state="translated">Couverture de la traduction</target>
+        <note>key: analytics.translation_overview.coverage.progress_label</note>
+      </trans-unit>
+      <trans-unit id="35c77f79bb760a9798b3cf1fb71915ac550da69e" resname="analytics.translation_overview.coverage.remaining_items">
+        <source>%count% remaining</source>
+        <target state="translated">%count% restants</target>
+        <note>key: analytics.translation_overview.coverage.remaining_items</note>
+      </trans-unit>
+      <trans-unit id="6b08577f747a5b2fe84e1ae490e842e4e0a3f469" resname="analytics.translation_overview.coverage.translated_items">
+        <source>%count% content items translated</source>
+        <target state="translated">%count% éléments de contenu traduits</target>
+        <note>key: analytics.translation_overview.coverage.translated_items</note>
+      </trans-unit>
+      <trans-unit id="0990dd5eb51a155d3d9ce8112d1ba4799b6fcd3d" resname="analytics.translation_overview.jobs_in_progress.description">
+        <source>Translation jobs currently running</source>
+        <target state="translated">Tâches de traduction en cours</target>
+        <note>key: analytics.translation_overview.jobs_in_progress.description</note>
+      </trans-unit>
+      <trans-unit id="e90c4d4c8b724303668444e6dbec00f7d631f942" resname="analytics.translation_overview.jobs_in_progress.empty">
+        <source>There aren't any jobs running right now</source>
+        <target state="translated">Aucune tâche en cours pour le moment</target>
+        <note>key: analytics.translation_overview.jobs_in_progress.empty</note>
+      </trans-unit>
+      <trans-unit id="58415d9ac31f00782540673e28bb303d0920e9ad" resname="analytics.translation_overview.jobs_in_progress.label">
+        <source>in progress</source>
+        <target state="translated">En cours</target>
+        <note>key: analytics.translation_overview.jobs_in_progress.label</note>
+      </trans-unit>
+      <trans-unit id="e51ee2a1a0e50516c81b7b22562fc8c181d7d221" resname="analytics.translation_overview.jobs_in_progress.link">
+        <source>View jobs</source>
+        <target state="translated">Voir les tâches</target>
+        <note>key: analytics.translation_overview.jobs_in_progress.link</note>
+      </trans-unit>
+      <trans-unit id="9c92af9a7694645d7a21195385c7d3fca98933e6" resname="analytics.translation_overview.outdated.description">
+        <source>Source content changed after translation</source>
+        <target state="translated">Le contenu source a été modifié après la traduction</target>
+        <note>key: analytics.translation_overview.outdated.description</note>
+      </trans-unit>
+      <trans-unit id="b639dcff491b601e6a08dbb71265dcf4cd4a4e00" resname="analytics.translation_overview.outdated.empty">
+        <source>No translated content to compare with the source yet</source>
+        <target state="translated">Aucun contenu traduit à comparer avec la source pour le moment</target>
+        <note>key: analytics.translation_overview.outdated.empty</note>
+      </trans-unit>
+      <trans-unit id="00bd174fda2c21473ec7d28acb210a3b5884c634" resname="analytics.translation_overview.outdated.label">
+        <source>outdated</source>
+        <target state="translated">obsolète</target>
+        <note>key: analytics.translation_overview.outdated.label</note>
+      </trans-unit>
+      <trans-unit id="e5ae754bffab1f34f667cb9b148f0a65e043b1ad" resname="analytics.translation_overview.outdated.link">
+        <source>Review outdated</source>
+        <target state="translated">Relire obsolète</target>
+        <note>key: analytics.translation_overview.outdated.link</note>
+      </trans-unit>
+      <trans-unit id="60de3c1a59636440519fd3484c25b96cd7fa98c9" resname="analytics.translation_overview.outdated.percentage">
+        <source>%percentage%%</source>
+        <target state="translated">%percentage%%</target>
+        <note>key: analytics.translation_overview.outdated.percentage</note>
+      </trans-unit>
+      <trans-unit id="31b8d8faa5b9f972cd0ffae20365d0fb382846dc" resname="analytics.translation_overview.title">
+        <source>Translation overview</source>
+        <target state="translated">Aperçu des traductions</target>
+        <note>key: analytics.translation_overview.title</note>
+      </trans-unit>
+      <trans-unit id="b06d85f75008af317489cd7c6b5e9f27574c0cc0" resname="analytics.translation_overview.waiting_for_review.label">
+        <source>waiting for review</source>
+        <target state="translated">en attente de relecture</target>
+        <note>key: analytics.translation_overview.waiting_for_review.label</note>
+      </trans-unit>
+      <trans-unit id="599225fdd228f3239520f5f7fcd47767f9404c5d" resname="analytics.translation_overview.waiting_for_review.link">
+        <source>Review items</source>
+        <target state="translated">Éléments à relire</target>
+        <note>key: analytics.translation_overview.waiting_for_review.link</note>
+      </trans-unit>
+      <trans-unit id="741f18d5efa6e97cd91dca13176add4a996922ac" resname="analytics.translation_overview.waiting_for_review.period">
+        <source>%period%+</source>
+        <target state="translated">%period%+</target>
+        <note>key: analytics.translation_overview.waiting_for_review.period</note>
+      </trans-unit>
+      <trans-unit id="20762ad461a26236fc9752afcb09077b5d8c3094" resname="analytics.translation_overview.waiting_for_review.waiting_time">
+        <source>Waiting time</source>
+        <target state="translated">Temps d’attente</target>
+        <note>key: analytics.translation_overview.waiting_for_review.waiting_time</note>
+      </trans-unit>
+      <trans-unit id="5fb5cf09f26d42605066c9471194e477c147514a" resname="auto_translate.disabled_alert.contact_administrator">
+        <source>To enable automatic translation, contact your administrator.</source>
+        <target state="translated">Pour activer la traduction automatique, contactez votre administrateur.</target>
+        <note>key: auto_translate.disabled_alert.contact_administrator</note>
+      </trans-unit>
+      <trans-unit id="8c96f83ba3b5d5320d5caa4157c8b626639f664e" resname="auto_translate.disabled_alert.title">
+        <source>Automatic translation is not configured.</source>
+        <target state="translated">La traduction automatique n’est pas configurée.</target>
+        <note>key: auto_translate.disabled_alert.title</note>
+      </trans-unit>
+      <trans-unit id="7d850b036970f0b8f0b86178eb6494105cebffb8" resname="auto_translate.draft_creation.failed">
+        <source>Creating automatically translated draft for content %content_id% failed: %reason%</source>
+        <target state="translated">La création du brouillon traduit automatiquement pour le contenu %content_id% a échoué : %reason%</target>
+        <note>key: auto_translate.draft_creation.failed</note>
+      </trans-unit>
+      <trans-unit id="e19eb6e30e198e1b30cf801abdaf516ebaeff494" resname="auto_translate.form.disabled_automatic_translation_info">
+        <source>To enable automatic translation, contact your administrator.</source>
+        <target state="translated">Pour activer la traduction automatique, contactez votre administrateur.</target>
+        <note>key: auto_translate.form.disabled_automatic_translation_info</note>
+      </trans-unit>
+      <trans-unit id="ad1bdafbb31eee71c9d4117154be296894193a13" resname="auto_translate.form.use_automatic_translation">
+        <source>Use automatic translation</source>
+        <target state="translated">Utiliser la traduction automatique</target>
+        <note>key: auto_translate.form.use_automatic_translation</note>
+      </trans-unit>
+      <trans-unit id="36b6c8354aa587f1a96c46cca761c9663bbe2c86" resname="auto_translate.form.use_automatic_translation_with_provider">
+        <source>Use automatic translation with %provider%</source>
+        <target state="translated">Utiliser la traduction automatique avec %provider%</target>
+        <note>key: auto_translate.form.use_automatic_translation_with_provider</note>
+      </trans-unit>
+      <trans-unit id="421a3c48ee88511ec3c231671cf8d4e7f0cbc72a" resname="auto_translate.language_pairs.add_language_pair">
+        <source>Add language pair</source>
+        <target state="translated">Ajouter une paire de langues</target>
+        <note>key: auto_translate.language_pairs.add_language_pair</note>
+      </trans-unit>
+      <trans-unit id="bd8c85cb29434b97ccde5a42c5c57dd6a24dbce7" resname="auto_translate.language_pairs.delete">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: auto_translate.language_pairs.delete</note>
+      </trans-unit>
+      <trans-unit id="24d95c2665641960fa3dd640436f1cac76e7bc9f" resname="auto_translate.language_pairs.edit">
+        <source>Edit</source>
+        <target state="translated">Modifier</target>
+        <note>key: auto_translate.language_pairs.edit</note>
+      </trans-unit>
+      <trans-unit id="7982a741d2e685ed2f4dad7dc9d8a3eed6c747e8" resname="auto_translate.language_pairs.empty">
+        <source>No language pairs yet</source>
+        <target state="translated">Aucune paire de langues pour l’instant</target>
+        <note>key: auto_translate.language_pairs.empty</note>
+      </trans-unit>
+      <trans-unit id="58f27767ee692e893bbaa642560815be386b761b" resname="auto_translate.language_pairs.empty_action">
+        <source>When you create language pairs, they will appear here.</source>
+        <target state="translated">Lorsque vous créez des paires de langues, elles s’affichent ici.</target>
+        <note>key: auto_translate.language_pairs.empty_action</note>
+      </trans-unit>
+      <trans-unit id="f268bf38e4919c75b9e70ece5b8b41a933bf9766" resname="auto_translate.language_pairs.modal.cancel">
+        <source>Cancel</source>
+        <target state="translated">Annuler</target>
+        <note>key: auto_translate.language_pairs.modal.cancel</note>
+      </trans-unit>
+      <trans-unit id="1c12a0126314c9853fc8417d43a734ce4049c87e" resname="auto_translate.language_pairs.modal.confirm">
+        <source>Confirm</source>
+        <target state="translated">Confirmer</target>
+        <note>key: auto_translate.language_pairs.modal.confirm</note>
+      </trans-unit>
+      <trans-unit id="d79d9a002dd81db8e2b8ed3fe03a4a19ad60a9ef" resname="auto_translate.language_pairs.modal.message">
+        <source>Delete the language pairs?</source>
+        <target state="translated">Supprimer les paires de langues ?</target>
+        <note>key: auto_translate.language_pairs.modal.message</note>
+      </trans-unit>
+      <trans-unit id="b1b397b720a4c23a22bb472e6eaaae34bfc31266" resname="auto_translate.language_pairs.no_providers_empty">
+        <source>No translation providers configured yet</source>
+        <target state="translated">Aucun fournisseur de traduction configuré pour l’instant</target>
+        <note>key: auto_translate.language_pairs.no_providers_empty</note>
+      </trans-unit>
+      <trans-unit id="34dc2677720cf1f4ec7652589a778a7f399940ec" resname="auto_translate.language_pairs.no_providers_empty_action">
+        <source>To add language pairs, you need to configure at least one translation provider.</source>
+        <target state="translated">Pour ajouter des paires de langues, vous devez configurer au moins un fournisseur de traduction.</target>
+        <note>key: auto_translate.language_pairs.no_providers_empty_action</note>
+      </trans-unit>
+      <trans-unit id="8f2380584dfa9009d83694326cbef4eec2257f38" resname="auto_translate.language_pairs.provider">
+        <source>Provider</source>
+        <target state="translated">Fournisseur</target>
+        <note>key: auto_translate.language_pairs.provider</note>
+      </trans-unit>
+      <trans-unit id="899c2ffbb21689ee3e35b66c4991c5dd22e6a147" resname="auto_translate.language_pairs.remove_selected_confirm">
+        <source>Remove selected language pairs?</source>
+        <target state="translated">Supprimer les paires de langues sélectionnées ?</target>
+        <note>key: auto_translate.language_pairs.remove_selected_confirm</note>
+      </trans-unit>
+      <trans-unit id="c7048d6ee1b23d9e412725150aa37a1a138a9953" resname="auto_translate.language_pairs.source">
+        <source>Source language</source>
+        <target state="translated">Langue source</target>
+        <note>key: auto_translate.language_pairs.source</note>
+      </trans-unit>
+      <trans-unit id="77bdb00cf7286f42315744a8299c8a8a365ea6f8" resname="auto_translate.language_pairs.source_language">
+        <source>Source language</source>
+        <target state="translated">Langue source</target>
+        <note>key: auto_translate.language_pairs.source_language</note>
+      </trans-unit>
+      <trans-unit id="646e2fe9430ba01fef0c80d9fd6d342e6730ce09" resname="auto_translate.language_pairs.status">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: auto_translate.language_pairs.status</note>
+      </trans-unit>
+      <trans-unit id="1e4e17c31988ac7a1993aeccd5804a75c4ae35fc" resname="auto_translate.language_pairs.status.disabled">
+        <source>Disabled</source>
+        <target state="translated">Désactivé</target>
+        <note>key: auto_translate.language_pairs.status.disabled</note>
+      </trans-unit>
+      <trans-unit id="2365f640c257f11b51fce15ee22b40ca92069a09" resname="auto_translate.language_pairs.status.enabled">
+        <source>Enabled</source>
+        <target state="translated">Activé</target>
+        <note>key: auto_translate.language_pairs.status.enabled</note>
+      </trans-unit>
+      <trans-unit id="2bd036581e52be10ad2fb98ef3df8ecf7fc7d74f" resname="auto_translate.language_pairs.status.not_configured">
+        <source>Not configured</source>
+        <target state="translated">Non configuré</target>
+        <note>key: auto_translate.language_pairs.status.not_configured</note>
+      </trans-unit>
+      <trans-unit id="b53bf8f29195e4e13ac6babd1f13f59f456aad52" resname="auto_translate.language_pairs.target">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: auto_translate.language_pairs.target</note>
+      </trans-unit>
+      <trans-unit id="04599dc2f6a8300a6826105c56ce1d407501adfd" resname="auto_translate.language_pairs.target_languages">
+        <source>Target languages</source>
+        <target state="translated">Langues cibles</target>
+        <note>key: auto_translate.language_pairs.target_languages</note>
+      </trans-unit>
+      <trans-unit id="8d394b009a2e9e4ae931e04c8e97bb8678e0368a" resname="auto_translate.language_pairs.title">
+        <source>Language pairs</source>
+        <target state="translated">Paires de langues</target>
+        <note>key: auto_translate.language_pairs.title</note>
+      </trans-unit>
+      <trans-unit id="ea52c89ffbb137e76230cc7074191eb3b50bbb22" resname="auto_translate.language_pairs.title.adding_language_pair">
+        <source>Adding language pair</source>
+        <target state="translated">Ajout d’une paire de langues</target>
+        <note>key: auto_translate.language_pairs.title.adding_language_pair</note>
+      </trans-unit>
+      <trans-unit id="902abf7eeed8473b01f1403d7b4e74faf3becc1f" resname="auto_translate.language_pairs.title.editing">
+        <source>Editing</source>
+        <target state="translated">Modification</target>
+        <note>key: auto_translate.language_pairs.title.editing</note>
+      </trans-unit>
+      <trans-unit id="1e558a7b67da24814b374a69ac8f437943b8e966" resname="auto_translate.language_pairs.title.editing_language_pair">
+        <source>Editing language pair</source>
+        <target state="translated">Modification d’une paire de langues</target>
+        <note>key: auto_translate.language_pairs.title.editing_language_pair</note>
+      </trans-unit>
+      <trans-unit id="7a34c287e7a6445ec9e4ab5d68ceab595227332a" resname="auto_translate.language_pairs.title.language_pairs">
+        <source>Language pairs</source>
+        <target state="translated">Paires de langues</target>
+        <note>key: auto_translate.language_pairs.title.language_pairs</note>
+      </trans-unit>
+      <trans-unit id="1848a5cf0d6d9907c69cd956e9b86a656c719be8" resname="auto_translate.language_pairs.title.new_language_pair">
+        <source>New language pair</source>
+        <target state="translated">Nouvelle paire de langues</target>
+        <note>key: auto_translate.language_pairs.title.new_language_pair</note>
+      </trans-unit>
+      <trans-unit id="25cda5307f734e13b881b51e879330b5e09a0d3a" resname="auto_translate.language_pairs.translation_provider">
+        <source>Translation service</source>
+        <target state="translated">Service de traduction</target>
+        <note>key: auto_translate.language_pairs.translation_provider</note>
+      </trans-unit>
+      <trans-unit id="f9ae4967273de0e8513e22a0583ae90c6da13250" resname="auto_translate.translation_services.column.default">
+        <source>Default</source>
+        <target state="translated">Par défaut</target>
+        <note>key: auto_translate.translation_services.column.default</note>
+      </trans-unit>
+      <trans-unit id="7b26a07cc76e9e9be45e6ec358d4cec7a550d9ba" resname="auto_translate.translation_services.column.enabled">
+        <source>Enabled</source>
+        <target state="translated">Activé</target>
+        <note>key: auto_translate.translation_services.column.enabled</note>
+      </trans-unit>
+      <trans-unit id="89712cb61c0fd721954ca0b1403ad2ba335c98f2" resname="auto_translate.translation_services.column.identifier">
+        <source>Identifier</source>
+        <target state="translated">Identifiant</target>
+        <note>key: auto_translate.translation_services.column.identifier</note>
+      </trans-unit>
+      <trans-unit id="2304baedd280ad997787bd383cd6bfed6e8c7293" resname="auto_translate.translation_services.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: auto_translate.translation_services.column.name</note>
+      </trans-unit>
+      <trans-unit id="79425afcc1a4047c5ff92900b356f02c47ad5ed3" resname="auto_translate.translation_services.column.provider">
+        <source>Provider</source>
+        <target state="translated">Fournisseur</target>
+        <note>key: auto_translate.translation_services.column.provider</note>
+      </trans-unit>
+      <trans-unit id="10445ceeaba5a974a9b8b4018e9298b57b326d9f" resname="auto_translate.translation_services.empty">
+        <source>No translation services configured yet.</source>
+        <target state="translated">Aucun service de traduction configuré pour l’instant.</target>
+        <note>key: auto_translate.translation_services.empty</note>
+      </trans-unit>
+      <trans-unit id="2d01d7150bfb06c49aef9d856ee7747227bd326d" resname="auto_translate.translation_services.title">
+        <source>Translation services</source>
+        <target state="translated">Services de traduction</target>
+        <note>key: auto_translate.translation_services.title</note>
+      </trans-unit>
+      <trans-unit id="59cd5bf4f312c0fc6ffce14c68d91163eae34a7e" resname="auto_translation.review_status.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: auto_translation.review_status.for_review</note>
+      </trans-unit>
+      <trans-unit id="8aceac085001befe1f8e14392594b2250d0dfc6c" resname="auto_translation.review_status.published">
+        <source>Published</source>
+        <target state="translated">Publié</target>
+        <note>key: auto_translation.review_status.published</note>
+      </trans-unit>
+      <trans-unit id="1c756f919ae6ae3b1b454746ff92d6a375ab6831" resname="auto_translation.review_status.translated">
+        <source>Translated</source>
+        <target state="translated">Traduit</target>
+        <note>key: auto_translation.review_status.translated</note>
+      </trans-unit>
+      <trans-unit id="57c9d3e76655df3b0fc6bc90fa56add345956dce" resname="bulk_translation.actions.create_drafts">
+        <source>Create Drafts</source>
+        <target state="translated">Créer des brouillons</target>
+        <note>key: bulk_translation.actions.create_drafts</note>
+      </trans-unit>
+      <trans-unit id="5c4a035292e738518e98a414c5521658e3d49bf1" resname="bulk_translation.actions.discard">
+        <source>Discard</source>
+        <target state="translated">Abandonner</target>
+        <note>key: bulk_translation.actions.discard</note>
+      </trans-unit>
+      <trans-unit id="8e50f5ad3db6c25ca48e18db6147ed2a84190b6c" resname="bulk_translation.actions.save_and_continue">
+        <source>Save and continue</source>
+        <target state="translated">Enregistrer et continuer</target>
+        <note>key: bulk_translation.actions.save_and_continue</note>
+      </trans-unit>
+      <trans-unit id="dde54991ab09e6b88dc4c81970f8edfdead64aaf" resname="bulk_translation.actions.start_translation">
+        <source>Start translation</source>
+        <target state="translated">Démarrer la traduction</target>
+        <note>key: bulk_translation.actions.start_translation</note>
+      </trans-unit>
+      <trans-unit id="0070eacea9a03d2145f0885d199cc1fdd0026b92" resname="bulk_translation.breadcrumb.hub">
+        <source>Translations Hub</source>
+        <target state="translated">Espace Traductions</target>
+        <note>key: bulk_translation.breadcrumb.hub</note>
+      </trans-unit>
+      <trans-unit id="435feff149d13df8b8c5d99e7add4f64cda0bc4e" resname="bulk_translation.creator.deleted_user">
+        <source>Deleted user</source>
+        <target state="translated">Utilisateur supprimé</target>
+        <note>key: bulk_translation.creator.deleted_user</note>
+      </trans-unit>
+      <trans-unit id="ed5e81244dcbb3127aea685b3652802875fc4687" resname="bulk_translation.for_review.review_status.approved">
+        <source>Selected translations have been approved.</source>
+        <target state="translated">Les traductions sélectionnées ont été approuvées.</target>
+        <note>key: bulk_translation.for_review.review_status.approved</note>
+      </trans-unit>
+      <trans-unit id="f990e65e8dd1effe1d77f6556f4011bf2a990aff" resname="bulk_translation.for_review.review_status.error">
+        <source>Review status could not be updated for some of the selected items.</source>
+        <target state="translated">Le statut de relecture n’a pas pu être mis à jour pour certains éléments sélectionnés.</target>
+        <note>key: bulk_translation.for_review.review_status.error</note>
+      </trans-unit>
+      <trans-unit id="cafe7413809461a89f0cb44e097bc9f1759eac95" resname="bulk_translation.for_review.review_status.rejected">
+        <source>Selected translations have been rejected and stay in the review queue.</source>
+        <target state="translated">Les traductions sélectionnées ont été rejetées et restent dans la file de relecture.</target>
+        <note>key: bulk_translation.for_review.review_status.rejected</note>
+      </trans-unit>
+      <trans-unit id="caf578510b15fdc143b2caf87b6ffb8ce8b69c41" resname="bulk_translation.for_review.table.action.review">
+        <source>Review</source>
+        <target state="translated">Relire</target>
+        <note>key: bulk_translation.for_review.table.action.review</note>
+      </trans-unit>
+      <trans-unit id="006c87285571b7a8b6de70f81a41b81964bb28c0" resname="bulk_translation.for_review.table.column.job">
+        <source>Translation job</source>
+        <target state="translated">Tâche de traduction</target>
+        <note>key: bulk_translation.for_review.table.column.job</note>
+      </trans-unit>
+      <trans-unit id="a9b0d65673a09c1a4d891f6f6ffea7f70e6555d5" resname="bulk_translation.for_review.table.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: bulk_translation.for_review.table.column.name</note>
+      </trans-unit>
+      <trans-unit id="5f1686cd248b4582abe090c9b0ab8e4f9e313122" resname="bulk_translation.for_review.table.column.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.for_review.table.column.target_language</note>
+      </trans-unit>
+      <trans-unit id="42f011f64c1c5e7e661f611e9b402623d3c75e94" resname="bulk_translation.for_review.table.filter.content_type">
+        <source>Content type</source>
+        <target state="translated">Type de contenu</target>
+        <note>key: bulk_translation.for_review.table.filter.content_type</note>
+      </trans-unit>
+      <trans-unit id="4ce7e6e3f424f440393102ce59148afacca2aa58" resname="bulk_translation.for_review.table.filter.creator">
+        <source>Created by</source>
+        <target state="translated">Créée par</target>
+        <note>key: bulk_translation.for_review.table.filter.creator</note>
+      </trans-unit>
+      <trans-unit id="277869ee8e6a64557efb3ff8d735f197a191ebfc" resname="bulk_translation.for_review.table.filter.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.for_review.table.filter.target_language</note>
+      </trans-unit>
+      <trans-unit id="32cd867a9a4de8541334b9bc20d66e2a4bd6813b" resname="bulk_translation.for_review.table.selection_action.approve">
+        <source>Approve</source>
+        <target state="translated">Approuver</target>
+        <note>key: bulk_translation.for_review.table.selection_action.approve</note>
+      </trans-unit>
+      <trans-unit id="1c1124e4760400b8a2af51f503dd90274f36ad93" resname="bulk_translation.for_review.table.selection_action.reject">
+        <source>Reject</source>
+        <target state="translated">Rejeter</target>
+        <note>key: bulk_translation.for_review.table.selection_action.reject</note>
+      </trans-unit>
+      <trans-unit id="51622979a9487917a108dd9711038e7b95e4cbb4" resname="bulk_translation.for_review.waiting_period.month">
+        <source>1 month</source>
+        <target state="translated">1 mois</target>
+        <note>key: bulk_translation.for_review.waiting_period.month</note>
+      </trans-unit>
+      <trans-unit id="6a1caef65ae6264a65d1e80c8941e595a1205368" resname="bulk_translation.for_review.waiting_period.two_weeks">
+        <source>2 weeks</source>
+        <target state="translated">2 semaines</target>
+        <note>key: bulk_translation.for_review.waiting_period.two_weeks</note>
+      </trans-unit>
+      <trans-unit id="ecb5835365f6f5dff2f255dd61272b2984fa9322" resname="bulk_translation.for_review.waiting_period.week">
+        <source>1 week</source>
+        <target state="translated">1 semaine</target>
+        <note>key: bulk_translation.for_review.waiting_period.week</note>
+      </trans-unit>
+      <trans-unit id="b936f773808525e66e553ce4bee566fda705d52c" resname="bulk_translation.for_review.waiting_period.year">
+        <source>1 year</source>
+        <target state="translated">1 an</target>
+        <note>key: bulk_translation.for_review.waiting_period.year</note>
+      </trans-unit>
+      <trans-unit id="8b75c11aca86c87f1b9b5454467f1ebc7fd79588" resname="bulk_translation.history.delete.error">
+        <source>The translation job could not be deleted.</source>
+        <target state="translated">La tâche de traduction n’a pas pu être supprimée.</target>
+        <note>key: bulk_translation.history.delete.error</note>
+      </trans-unit>
+      <trans-unit id="3be1852e9200bb39fdcb8d049b8f3b86a13dad50" resname="bulk_translation.history.delete.load_error">
+        <source>The current state of the translation job could not be loaded.</source>
+        <target state="translated">L’état actuel de la tâche de traduction n’a pas pu être chargé.</target>
+        <note>key: bulk_translation.history.delete.load_error</note>
+      </trans-unit>
+      <trans-unit id="fec86552dea9a4e98c86dc411cff95e4a8af6cb5" resname="bulk_translation.history.delete.modal.cancel">
+        <source>Cancel</source>
+        <target state="translated">Annuler</target>
+        <note>key: bulk_translation.history.delete.modal.cancel</note>
+      </trans-unit>
+      <trans-unit id="14a3fc266fcaf3ebb0eda5af8562709da4b9e942" resname="bulk_translation.history.delete.modal.confirm">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.history.delete.modal.confirm</note>
+      </trans-unit>
+      <trans-unit id="9f4c9cdb3a9ac7b6559e8e95fbaea1eabe0916d9" resname="bulk_translation.history.delete.modal.keep_drafts">
+        <source>Delete the job but keep the drafts already created</source>
+        <target state="translated">Supprimer la tâche mais garder les brouillons déjà créés</target>
+        <note>key: bulk_translation.history.delete.modal.keep_drafts</note>
+      </trans-unit>
+      <trans-unit id="452096730a586f21bece0147b8de598d7539bb24" resname="bulk_translation.history.delete.modal.message.finished">
+        <source>The job will be removed together with all the drafts it created. Published translations stay as they are.</source>
+        <target state="translated">La tâche sera supprimée ainsi que tous les brouillons créés. Les traductions publiées restent inchangées.</target>
+        <note>key: bulk_translation.history.delete.modal.message.finished</note>
+      </trans-unit>
+      <trans-unit id="6c3ef51e8382b271097928b8770ee73cf06974f9" resname="bulk_translation.history.delete.modal.message.finished_drafts_choice">
+        <source>The job will be removed. Published translations stay as they are.</source>
+        <target state="translated">La tâche sera supprimée. Les traductions publiées restent inchangées.</target>
+        <note>key: bulk_translation.history.delete.modal.message.finished_drafts_choice</note>
+      </trans-unit>
+      <trans-unit id="a377dc0a9782543ac9d15c95e105220871791e9a" resname="bulk_translation.history.delete.modal.message.running">
+        <source>The job will be stopped and removed together with all the drafts it created. Published translations stay as they are.</source>
+        <target state="translated">La tâche sera arrêtée et supprimée ainsi que tous les brouillons créés. Les traductions publiées restent inchangées.</target>
+        <note>key: bulk_translation.history.delete.modal.message.running</note>
+      </trans-unit>
+      <trans-unit id="2455f6c8904ddf2a175c5b466ae3bc1ddbab2d88" resname="bulk_translation.history.delete.modal.message.running_drafts_choice">
+        <source>The job will be stopped and removed. Published translations stay as they are.</source>
+        <target state="translated">La tâche sera arrêtée et supprimée. Les traductions publiées restent inchangées.</target>
+        <note>key: bulk_translation.history.delete.modal.message.running_drafts_choice</note>
+      </trans-unit>
+      <trans-unit id="d07e2a240865eb815d8f9ae844d5fdf2dff9a9d2" resname="bulk_translation.history.delete.modal.partially_created">
+        <source>{1}%created% translation out of %total% in this job was created as a draft. Choose what to do with it.|[2,Inf]%created% translations out of %total% in this job were created as drafts. Choose what to do with them.</source>
+        <target state="translated">{1}%created% traduction sur %total% dans cette tâche a été créée comme brouillon. Choisissez quoi en faire.|[2,Inf]%created% traductions sur %total% dans cette tâche ont été créées comme brouillons. Choisissez quoi en faire.</target>
+        <note>key: bulk_translation.history.delete.modal.partially_created</note>
+      </trans-unit>
+      <trans-unit id="08f818e08953fdff481f87dc2cfe9edc6906ed2d" resname="bulk_translation.history.delete.modal.remove_drafts">
+        <source>Delete the job and all the drafts it created</source>
+        <target state="translated">Supprimer la tâche et tous les brouillons créés</target>
+        <note>key: bulk_translation.history.delete.modal.remove_drafts</note>
+      </trans-unit>
+      <trans-unit id="a0994b943e1a2ddc77524da22704a550480dfaae" resname="bulk_translation.history.delete.modal.title">
+        <source>Delete selected job?</source>
+        <target state="translated">Supprimer la tâche sélectionnée ?</target>
+        <note>key: bulk_translation.history.delete.modal.title</note>
+      </trans-unit>
+      <trans-unit id="4f5a8a5c517d3cf42475d26595fd5fc435e3da9c" resname="bulk_translation.history.delete.scheduled">
+        <source>Removal of the translation job has been scheduled.</source>
+        <target state="translated">La suppression de la tâche de traduction a été planifiée.</target>
+        <note>key: bulk_translation.history.delete.scheduled</note>
+      </trans-unit>
+      <trans-unit id="ea62bb42640d5b7561364d70b1ff818349aebfb7" resname="bulk_translation.history.job_items.delete.error">
+        <source>The translation could not be deleted.</source>
+        <target state="translated">La traduction n’a pas pu être supprimée.</target>
+        <note>key: bulk_translation.history.job_items.delete.error</note>
+      </trans-unit>
+      <trans-unit id="406aa731011f9e56365e378a20c3a8d8ec25c3a8" resname="bulk_translation.history.job_items.delete.modal.cancel">
+        <source>Cancel</source>
+        <target state="translated">Annuler</target>
+        <note>key: bulk_translation.history.job_items.delete.modal.cancel</note>
+      </trans-unit>
+      <trans-unit id="f77d7ea61efb6644b1d63ee925a8a3a437851ff7" resname="bulk_translation.history.job_items.delete.modal.confirm">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.history.job_items.delete.modal.confirm</note>
+      </trans-unit>
+      <trans-unit id="b415136904e8f0a690d8a962fda9cc79a505c616" resname="bulk_translation.history.job_items.delete.modal.message">
+        <source>Delete this translation?</source>
+        <target state="translated">Supprimer cette traduction ?</target>
+        <note>key: bulk_translation.history.job_items.delete.modal.message</note>
+      </trans-unit>
+      <trans-unit id="71ec24e4288d8c8c8a08f559dce2e54ddeb23d60" resname="bulk_translation.history.job_items.delete.scheduled">
+        <source>Removal of the translation has been scheduled.</source>
+        <target state="translated">La suppression de la traduction a été planifiée.</target>
+        <note>key: bulk_translation.history.job_items.delete.scheduled</note>
+      </trans-unit>
+      <trans-unit id="891986fd0d9e29bcbf291f72878d659a700f3fed" resname="bulk_translation.history.job_items.in_progress_alert.subtitle">
+        <source>You'll get a notification when it's ready for review.</source>
+        <target state="translated">Vous recevrez une notification quand elle sera prête à être relue.</target>
+        <note>key: bulk_translation.history.job_items.in_progress_alert.subtitle</note>
+      </trans-unit>
+      <trans-unit id="e8d14618656ada958742a542d5a8aff37834b580" resname="bulk_translation.history.job_items.in_progress_alert.title">
+        <source>Translation job in progress</source>
+        <target state="translated">Tâche de traduction en cours</target>
+        <note>key: bulk_translation.history.job_items.in_progress_alert.title</note>
+      </trans-unit>
+      <trans-unit id="271c3defcee23290bda4de5153e206dd02d17a1d" resname="bulk_translation.history.job_items.modal.title">
+        <source>Translation job items</source>
+        <target state="translated">Éléments de la tâche de traduction</target>
+        <note>key: bulk_translation.history.job_items.modal.title</note>
+      </trans-unit>
+      <trans-unit id="0e5de8420dc8271541c0b5f3c7985fc3f3c95768" resname="bulk_translation.history.job_items.retry.error">
+        <source>The translation could not be retried.</source>
+        <target state="translated">La traduction n’a pas pu être relancée.</target>
+        <note>key: bulk_translation.history.job_items.retry.error</note>
+      </trans-unit>
+      <trans-unit id="89effd5510c53f8e688cda1452c108755f6656b3" resname="bulk_translation.history.job_items.retry.scheduled">
+        <source>The translation has been queued again.</source>
+        <target state="translated">La traduction a été remise en file d’attente.</target>
+        <note>key: bulk_translation.history.job_items.retry.scheduled</note>
+      </trans-unit>
+      <trans-unit id="ae02b99ddc6d6ff7dfe1e481a8d7d3e992d66d70" resname="bulk_translation.history.job_items.review.approved">
+        <source>Selected translations have been approved.</source>
+        <target state="translated">Les traductions sélectionnées ont été approuvées.</target>
+        <note>key: bulk_translation.history.job_items.review.approved</note>
+      </trans-unit>
+      <trans-unit id="b921cfdd0c1f46ea568d6f17a5d0767cadf3f7bc" resname="bulk_translation.history.job_items.review.error">
+        <source>Review status could not be updated for the selected items.</source>
+        <target state="translated">Le statut de relecture n’a pas pu être mis à jour pour les éléments sélectionnés.</target>
+        <note>key: bulk_translation.history.job_items.review.error</note>
+      </trans-unit>
+      <trans-unit id="bc8161136a1583d34cd1076a61827e31ccca0057" resname="bulk_translation.history.job_items.review.rejected">
+        <source>Selected translations have been rejected and stay in the review queue.</source>
+        <target state="translated">Les traductions sélectionnées ont été rejetées et restent dans la file de relecture.</target>
+        <note>key: bulk_translation.history.job_items.review.rejected</note>
+      </trans-unit>
+      <trans-unit id="a0f89a657d4b9ef052ae9112a41cbc9ddc37b8b7" resname="bulk_translation.history.job_items.review.skipped">
+        <source>%count% selected item(s) skipped: only translations awaiting review can be approved or rejected.</source>
+        <target state="translated">%count% élément(s) sélectionné(s) ignoré(s) : seules les traductions en attente de relecture peuvent être approuvées ou rejetées.</target>
+        <note>key: bulk_translation.history.job_items.review.skipped</note>
+      </trans-unit>
+      <trans-unit id="97ff137e26d50ad7c1dfe95f8646fd5117e4f2b1" resname="bulk_translation.history.job_items.review_status.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: bulk_translation.history.job_items.review_status.for_review</note>
+      </trans-unit>
+      <trans-unit id="c760b86d698494acc8873e9e9ed31beba0d3b20c" resname="bulk_translation.history.job_items.review_status.published">
+        <source>Published</source>
+        <target state="translated">Publié</target>
+        <note>key: bulk_translation.history.job_items.review_status.published</note>
+      </trans-unit>
+      <trans-unit id="cdbe8270ec7e097c0ef133dc588e6f380a348b15" resname="bulk_translation.history.job_items.review_status.translated">
+        <source>Translated</source>
+        <target state="translated">Traduit</target>
+        <note>key: bulk_translation.history.job_items.review_status.translated</note>
+      </trans-unit>
+      <trans-unit id="e2213da4749e1410d992ed26207d5580b3a9b740" resname="bulk_translation.history.job_items.status.cancelled">
+        <source>Cancelled</source>
+        <target state="translated">Annulée</target>
+        <note>key: bulk_translation.history.job_items.status.cancelled</note>
+      </trans-unit>
+      <trans-unit id="d013e9489411d3c3c3c0edfded6d73c230ac1e45" resname="bulk_translation.history.job_items.status.completed">
+        <source>Completed</source>
+        <target state="translated">Terminée</target>
+        <note>key: bulk_translation.history.job_items.status.completed</note>
+      </trans-unit>
+      <trans-unit id="b4059572519c866a29b7dccbeea288e0fe15f999" resname="bulk_translation.history.job_items.status.failed">
+        <source>Failed</source>
+        <target state="translated">Échec</target>
+        <note>key: bulk_translation.history.job_items.status.failed</note>
+      </trans-unit>
+      <trans-unit id="76b0d777a742970d78bc7a12eebd2902d592544c" resname="bulk_translation.history.job_items.status.in_progress">
+        <source>In progress</source>
+        <target state="translated">En cours</target>
+        <note>key: bulk_translation.history.job_items.status.in_progress</note>
+      </trans-unit>
+      <trans-unit id="b959858e2287590f6a54c325a4c24a4107b3d951" resname="bulk_translation.history.job_items.status.not_created">
+        <source>Not created</source>
+        <target state="translated">Non créé</target>
+        <note>key: bulk_translation.history.job_items.status.not_created</note>
+      </trans-unit>
+      <trans-unit id="ceb692a4a41ca35cd9cb2b2b7a86143ba4a54b29" resname="bulk_translation.history.job_items.status.pending">
+        <source>Pending</source>
+        <target state="translated">En attente</target>
+        <note>key: bulk_translation.history.job_items.status.pending</note>
+      </trans-unit>
+      <trans-unit id="dc70a1946d8eaed9dbc37ee34146b605efcaf8e3" resname="bulk_translation.history.job_items.table.action.delete">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.history.job_items.table.action.delete</note>
+      </trans-unit>
+      <trans-unit id="7508756ad4ff4ea954434a4ce2a614fdcf3298e6" resname="bulk_translation.history.job_items.table.action.repeat_translation">
+        <source>Repeat translation</source>
+        <target state="translated">Répéter la traduction</target>
+        <note>key: bulk_translation.history.job_items.table.action.repeat_translation</note>
+      </trans-unit>
+      <trans-unit id="94cea570b66014dd8fc9937bc0c5a57e71a54fd4" resname="bulk_translation.history.job_items.table.action.review">
+        <source>Review</source>
+        <target state="translated">Relire</target>
+        <note>key: bulk_translation.history.job_items.table.action.review</note>
+      </trans-unit>
+      <trans-unit id="0f5f65969a93995611db4be1b118a85466055bb1" resname="bulk_translation.history.job_items.table.action.version_compare">
+        <source>Version compare</source>
+        <target state="translated">Comparer les versions</target>
+        <note>key: bulk_translation.history.job_items.table.action.version_compare</note>
+      </trans-unit>
+      <trans-unit id="5abb093a8ab96989c1c1dfe60c106d6b5f3af130" resname="bulk_translation.history.job_items.table.column.actions">
+        <source>Actions</source>
+        <target state="translated">Actions</target>
+        <note>key: bulk_translation.history.job_items.table.column.actions</note>
+      </trans-unit>
+      <trans-unit id="adbf785e052ae90a51ee9c204a4c392c5f4dc100" resname="bulk_translation.history.job_items.table.column.creator">
+        <source>Creator</source>
+        <target state="translated">Créateur</target>
+        <note>key: bulk_translation.history.job_items.table.column.creator</note>
+      </trans-unit>
+      <trans-unit id="ec479fbc1322c54c9083bd01b1654ac8336b3459" resname="bulk_translation.history.job_items.table.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: bulk_translation.history.job_items.table.column.name</note>
+      </trans-unit>
+      <trans-unit id="91e9300ebc1081a43ec43da4776a7b7f425a8e0d" resname="bulk_translation.history.job_items.table.column.review_status">
+        <source>Review status</source>
+        <target state="translated">Statut de relecture</target>
+        <note>key: bulk_translation.history.job_items.table.column.review_status</note>
+      </trans-unit>
+      <trans-unit id="c1bb9bcb5f56b45f4b38c19ea51f4bc988378610" resname="bulk_translation.history.job_items.table.column.status">
+        <source>Translation status</source>
+        <target state="translated">Statut de la traduction</target>
+        <note>key: bulk_translation.history.job_items.table.column.status</note>
+      </trans-unit>
+      <trans-unit id="f0c99c04e2ab83df0a8fac5df55049d639f5f8e3" resname="bulk_translation.history.job_items.table.column.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.history.job_items.table.column.target_language</note>
+      </trans-unit>
+      <trans-unit id="730e4c3ecfd5a64b51977f32952d90343a7b32f0" resname="bulk_translation.history.job_items.table.selection_action.approve">
+        <source>Approve</source>
+        <target state="translated">Approuver</target>
+        <note>key: bulk_translation.history.job_items.table.selection_action.approve</note>
+      </trans-unit>
+      <trans-unit id="3442b364670ffbd3c2faa0de7f24ed019d57dc6d" resname="bulk_translation.history.job_items.table.selection_action.reject">
+        <source>Reject</source>
+        <target state="translated">Rejeter</target>
+        <note>key: bulk_translation.history.job_items.table.selection_action.reject</note>
+      </trans-unit>
+      <trans-unit id="4b7ce32bcf545438b6a90e1359a0e78fc070c22c" resname="bulk_translation.history.job_items.table.selection_action.selected_count">
+        <source>%count% selected:</source>
+        <target state="translated">%count% sélectionné :</target>
+        <note>key: bulk_translation.history.job_items.table.selection_action.selected_count</note>
+      </trans-unit>
+      <trans-unit id="a812a9568326aee0d79ca43c0377f6f2fb7c30c6" resname="bulk_translation.history.job_items.tile.source_language">
+        <source>Source language</source>
+        <target state="translated">Langue source</target>
+        <note>key: bulk_translation.history.job_items.tile.source_language</note>
+      </trans-unit>
+      <trans-unit id="c25cd98a8501d37df9cac2ed4fd86527176b1a2d" resname="bulk_translation.history.job_items.tile.total_items">
+        <source>Total items</source>
+        <target state="translated">Total des éléments</target>
+        <note>key: bulk_translation.history.job_items.tile.total_items</note>
+      </trans-unit>
+      <trans-unit id="96fbca6bc9f7bf36447602ee6e735cf7b1d3365a" resname="bulk_translation.history.job_items.tile.translation_time">
+        <source>Estimated translation time</source>
+        <target state="translated">Durée de traduction estimée</target>
+        <note>key: bulk_translation.history.job_items.tile.translation_time</note>
+      </trans-unit>
+      <trans-unit id="abeda5dc38365a60e5fe9217c600da2ca716d364" resname="bulk_translation.history.job_items.tile.translation_time.hours">
+        <source>%hours%h %minutes%min</source>
+        <target state="translated">%hours%h %minutes%min</target>
+        <note>key: bulk_translation.history.job_items.tile.translation_time.hours</note>
+      </trans-unit>
+      <trans-unit id="1f140015192dac63e2d4de8dc1e79369d4134511" resname="bulk_translation.history.job_items.tile.translation_time.minutes">
+        <source>%minutes%min %seconds%s</source>
+        <target state="translated">%minutes%min %seconds%s</target>
+        <note>key: bulk_translation.history.job_items.tile.translation_time.minutes</note>
+      </trans-unit>
+      <trans-unit id="fe64a5b6517f34b28a9cf22956da4c2984012d80" resname="bulk_translation.history.job_items.tile.translation_time.seconds">
+        <source>%seconds%s</source>
+        <target state="translated">%seconds%s</target>
+        <note>key: bulk_translation.history.job_items.tile.translation_time.seconds</note>
+      </trans-unit>
+      <trans-unit id="6fe81f7358fc963c42890f566b27701a40db9acb" resname="bulk_translation.history.status.cancelled">
+        <source>Cancelled</source>
+        <target state="translated">Annulée</target>
+        <note>key: bulk_translation.history.status.cancelled</note>
+      </trans-unit>
+      <trans-unit id="0c06e98ed1f38657b80f4c6b9f9edece9f21e3a0" resname="bulk_translation.history.status.completed">
+        <source>Completed</source>
+        <target state="translated">Terminée</target>
+        <note>key: bulk_translation.history.status.completed</note>
+      </trans-unit>
+      <trans-unit id="04e7acd2b5e53e3f87973e28f4a08a3b83267a7d" resname="bulk_translation.history.status.failed">
+        <source>Failed</source>
+        <target state="translated">Échec</target>
+        <note>key: bulk_translation.history.status.failed</note>
+      </trans-unit>
+      <trans-unit id="e3e4435111cc0d92666d587a674400e19171c907" resname="bulk_translation.history.status.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: bulk_translation.history.status.for_review</note>
+      </trans-unit>
+      <trans-unit id="6b0440ae1c812557e2da40abc73b82cf6d042f52" resname="bulk_translation.history.status.in_progress">
+        <source>In progress</source>
+        <target state="translated">En cours</target>
+        <note>key: bulk_translation.history.status.in_progress</note>
+      </trans-unit>
+      <trans-unit id="038cb6bcbda3d59c420771c7adfcdbca65f97773" resname="bulk_translation.history.status.pending">
+        <source>Pending</source>
+        <target state="translated">En attente</target>
+        <note>key: bulk_translation.history.status.pending</note>
+      </trans-unit>
+      <trans-unit id="c96b717768a81cf6c55faaaac0c620674b4913b1" resname="bulk_translation.history.table.action.delete">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.history.table.action.delete</note>
+      </trans-unit>
+      <trans-unit id="581f3254c5e0d2d0dba744d5582675ae22b50f5d" resname="bulk_translation.history.table.action.view">
+        <source>View</source>
+        <target state="translated">Vue</target>
+        <note>key: bulk_translation.history.table.action.view</note>
+      </trans-unit>
+      <trans-unit id="b035dd6a46e32045cceb4814bf3f13d88be36f77" resname="bulk_translation.history.table.column.creator">
+        <source>Creator</source>
+        <target state="translated">Créateur</target>
+        <note>key: bulk_translation.history.table.column.creator</note>
+      </trans-unit>
+      <trans-unit id="c735cd886b9ae038e715c07683d867ea1113a4c1" resname="bulk_translation.history.table.column.finished_at">
+        <source>Finished</source>
+        <target state="translated">Terminé</target>
+        <note>key: bulk_translation.history.table.column.finished_at</note>
+      </trans-unit>
+      <trans-unit id="f0b403bf71af53d1cb6789c8f129d10750f53551" resname="bulk_translation.history.table.column.items">
+        <source>Items</source>
+        <target state="translated">Éléments</target>
+        <note>key: bulk_translation.history.table.column.items</note>
+      </trans-unit>
+      <trans-unit id="bc98913a0a3fb2fe2e95a9877cdb38e827e9ff9e" resname="bulk_translation.history.table.column.job">
+        <source>Translation job</source>
+        <target state="translated">Tâche de traduction</target>
+        <note>key: bulk_translation.history.table.column.job</note>
+      </trans-unit>
+      <trans-unit id="c0abef6485cb8b6bec791f36540c80dda5cb365b" resname="bulk_translation.history.table.column.status">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: bulk_translation.history.table.column.status</note>
+      </trans-unit>
+      <trans-unit id="5e51094389d6d1c1afcd73d5f0c097a684766fe0" resname="bulk_translation.history.table.column.target_languages">
+        <source>Target languages</source>
+        <target state="translated">Langues cibles</target>
+        <note>key: bulk_translation.history.table.column.target_languages</note>
+      </trans-unit>
+      <trans-unit id="4d87c3eb211598efc37a15238f7ee277667f88fb" resname="bulk_translation.history.table.filter.creator">
+        <source>Created by</source>
+        <target state="translated">Créée par</target>
+        <note>key: bulk_translation.history.table.filter.creator</note>
+      </trans-unit>
+      <trans-unit id="338cea6773a01544d392377c4d4a6358d638c016" resname="bulk_translation.history.table.filter.status">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: bulk_translation.history.table.filter.status</note>
+      </trans-unit>
+      <trans-unit id="482dbc6d78b4523d0f98668ee65795877531dc11" resname="bulk_translation.history.table.filter.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.history.table.filter.target_language</note>
+      </trans-unit>
+      <trans-unit id="eca976ea86a772bc3ab48500ad029df5c288a7b8" resname="bulk_translation.missing.table.column.missing_translation">
+        <source>Missing translation</source>
+        <target state="translated">Traduction manquante</target>
+        <note>key: bulk_translation.missing.table.column.missing_translation</note>
+      </trans-unit>
+      <trans-unit id="a696ff3a86055f2b5e3446ec1780574b4040d033" resname="bulk_translation.missing.table.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: bulk_translation.missing.table.column.name</note>
+      </trans-unit>
+      <trans-unit id="03e84a8665e33a1440923fe567d4036e9312eac0" resname="bulk_translation.missing.table.filter.content_type">
+        <source>Content type</source>
+        <target state="translated">Type de contenu</target>
+        <note>key: bulk_translation.missing.table.filter.content_type</note>
+      </trans-unit>
+      <trans-unit id="66df380ad97fdc0d7f207241073ae908a3dbd730" resname="bulk_translation.missing.table.filter.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.missing.table.filter.target_language</note>
+      </trans-unit>
+      <trans-unit id="1f4aa372ce05e8be235f2f4147433b500156aee5" resname="bulk_translation.modal.no_provider_confirmation.back">
+        <source>Go back</source>
+        <target state="translated">Revenir en arrière</target>
+        <note>key: bulk_translation.modal.no_provider_confirmation.back</note>
+      </trans-unit>
+      <trans-unit id="1e5a5dc4e363504d88ec21dfee3c54a3c7765f61" resname="bulk_translation.modal.no_provider_confirmation.confirm">
+        <source>Start translation</source>
+        <target state="translated">Démarrer la traduction</target>
+        <note>key: bulk_translation.modal.no_provider_confirmation.confirm</note>
+      </trans-unit>
+      <trans-unit id="59dd11cb394407d8cb62550f1a05dd841e62d7fe" resname="bulk_translation.modal.no_provider_confirmation.message">
+        <source>No translation provider is available for the selected language pair. The job will only create empty language versions as drafts for you to translate. You can go back to add a provider or start the job anyway.</source>
+        <target state="translated">Aucun fournisseur de traduction n’est disponible pour la paire de langues sélectionnée. La tâche créera uniquement des versions vides en tant que brouillons à traduire. Vous pouvez revenir en arrière pour ajouter un fournisseur ou lancer la tâche quand même.</target>
+        <note>key: bulk_translation.modal.no_provider_confirmation.message</note>
+      </trans-unit>
+      <trans-unit id="3e4957e625641a9fcf7b971c2a3e88577089b685" resname="bulk_translation.modal.no_provider_confirmation.title">
+        <source>Start translation without a provider?</source>
+        <target state="translated">Démarrer la traduction sans fournisseur ?</target>
+        <note>key: bulk_translation.modal.no_provider_confirmation.title</note>
+      </trans-unit>
+      <trans-unit id="6afd33ef48b4f30981c3f4834023532499360bbb" resname="bulk_translation.modal.provider">
+        <source>Translation provider</source>
+        <target state="translated">Fournisseur de traduction</target>
+        <note>key: bulk_translation.modal.provider</note>
+      </trans-unit>
+      <trans-unit id="f5db560faeed7c88b30d5b1096d9d313bccfb7f8" resname="bulk_translation.modal.provider_alert.subtitle">
+        <source>Language pairs that are not defined, will be translated with the default provider.</source>
+        <target state="translated">Les paires de langues non définies seront traduites avec le fournisseur par défaut.</target>
+        <note>key: bulk_translation.modal.provider_alert.subtitle</note>
+      </trans-unit>
+      <trans-unit id="e155718270dc3f3083b4d3d6ac505e7195a04797" resname="bulk_translation.modal.provider_alert.title">
+        <source>Recommended providers will be used for specified language pair.</source>
+        <target state="translated">Les fournisseurs recommandés seront utilisés pour la paire de langues spécifiée.</target>
+        <note>key: bulk_translation.modal.provider_alert.title</note>
+      </trans-unit>
+      <trans-unit id="91a538ba7aa1a16220645f8b20fd464a6ae84dac" resname="bulk_translation.modal.provider_choice.default_suffix">
+        <source>(default)</source>
+        <target state="translated">(par défaut)</target>
+        <note>key: bulk_translation.modal.provider_choice.default_suffix</note>
+      </trans-unit>
+      <trans-unit id="20701b4b2a02097a502cb7f0a7635294122a6b67" resname="bulk_translation.modal.selected_count_tag.content">
+        <source>{1}%count% selected item|[2,Inf]%count% selected items</source>
+        <target state="translated">{1}%count% élément sélectionné|[2,Inf]%count% éléments sélectionnés</target>
+        <note>key: bulk_translation.modal.selected_count_tag.content</note>
+      </trans-unit>
+      <trans-unit id="8bb6fd97019acb9f6c8f83495c82c2c0ab58fe87" resname="bulk_translation.modal.source_language">
+        <source>Source language</source>
+        <target state="translated">Langue source</target>
+        <note>key: bulk_translation.modal.source_language</note>
+      </trans-unit>
+      <trans-unit id="4a55ee9882377536c38958c80fa69d82521a8ee1" resname="bulk_translation.modal.start.no_job_started">
+        <source>No translation job was started. The selected content items already have a translation in this language or cannot be translated into it.</source>
+        <target state="translated">Aucune tâche de traduction n’a été lancée. Les éléments de contenu sélectionnés possèdent déjà une traduction dans cette langue ou ne peuvent pas être traduits dans celle-ci.</target>
+        <note>key: bulk_translation.modal.start.no_job_started</note>
+      </trans-unit>
+      <trans-unit id="7d8bb7a3d9da1a0bcbfe2d6c6c1e707ea90005e8" resname="bulk_translation.modal.start.skipped_content">
+        <source>{1}%count% content item was skipped: it already has a translation in this language or cannot be translated into it.|[2,Inf]%count% content items were skipped: they already have a translation in this language or cannot be translated into it.</source>
+        <target state="translated">{1}%count% élément de contenu a été ignoré : il possède déjà une traduction dans cette langue ou ne peut pas être traduit dans celle-ci.|[2,Inf]%count% éléments de contenu ont été ignorés : ils possèdent déjà une traduction dans cette langue ou ne peuvent pas être traduits dans celle-ci.</target>
+        <note>key: bulk_translation.modal.start.skipped_content</note>
+      </trans-unit>
+      <trans-unit id="bbe40fbdb8ca977435cff37adfc4f5aa20abccc7" resname="bulk_translation.modal.start.success">
+        <source>{1}Bulk translation job started for %count% translation.|[2,Inf]Bulk translation job started for %count% translations.</source>
+        <target state="translated">{1}Tâche de traduction groupée lancée pour %count% traduction.|[2,Inf]Tâche de traduction groupée lancée pour %count% traductions.</target>
+        <note>key: bulk_translation.modal.start.success</note>
+      </trans-unit>
+      <trans-unit id="9e6e337d45dc841921bbfce0ece0d9b302e89a05" resname="bulk_translation.modal.start_from_url.limited">
+        <source>Only the first %selected% of %total% missing content items were selected. A bulk translation job is limited to %selected% items.</source>
+        <target state="translated">Seuls les %selected% premiers éléments de contenu manquants sur %total% ont été sélectionnés. Une tâche de traduction groupée est limitée à %selected% éléments.</target>
+        <note>key: bulk_translation.modal.start_from_url.limited</note>
+      </trans-unit>
+      <trans-unit id="003b4016adbabdc761fb1f172c074e8f0c722fff" resname="bulk_translation.modal.table.action.remove">
+        <source>Remove</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.modal.table.action.remove</note>
+      </trans-unit>
+      <trans-unit id="407535037a8a38fbdc8f46b28f0ec3013a9adc2f" resname="bulk_translation.modal.table.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: bulk_translation.modal.table.column.name</note>
+      </trans-unit>
+      <trans-unit id="50e46a2d74d95ff53c1c0a4f24cf7d75ed7c3bb0" resname="bulk_translation.modal.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.modal.target_language</note>
+      </trans-unit>
+      <trans-unit id="052589de8fe679168966dd1f7f7be70b238f1e33" resname="bulk_translation.modal.tile.duplicates.title">
+        <source>Duplicates</source>
+        <target state="translated">Doublons</target>
+        <note>key: bulk_translation.modal.tile.duplicates.title</note>
+      </trans-unit>
+      <trans-unit id="0dc10f70322dbdb03c475b4fd610a7175ef6359c" resname="bulk_translation.modal.tile.total_items.title">
+        <source>Total items</source>
+        <target state="translated">Total des éléments</target>
+        <note>key: bulk_translation.modal.tile.total_items.title</note>
+      </trans-unit>
+      <trans-unit id="e817964fdf1ee60fb1d985d51cbd37534c6893e6" resname="bulk_translation.modal.title">
+        <source>Translation setup</source>
+        <target state="translated">Configuration de la traduction</target>
+        <note>key: bulk_translation.modal.title</note>
+      </trans-unit>
+      <trans-unit id="26eaef2b1c7a132b5e0d4f427a8d3b66191ce791" resname="bulk_translation.notification.job_completed.content">
+        <source>The bulk translation job %job% has finished.</source>
+        <target state="translated">La tâche de traduction groupée %job% est terminée.</target>
+        <note>key: bulk_translation.notification.job_completed.content</note>
+      </trans-unit>
+      <trans-unit id="1876ef0aff7c6e10f15b7703b87df38370848fd2" resname="bulk_translation.notification.job_completed.subject">
+        <source>Bulk translation completed</source>
+        <target state="translated">Traduction groupée terminée</target>
+        <note>key: bulk_translation.notification.job_completed.subject</note>
+      </trans-unit>
+      <trans-unit id="447b2568b8a0e0043d6a981939d476948303293d" resname="bulk_translation.notification.job_failed.content">
+        <source>The bulk translation job %job% finished with errors.</source>
+        <target state="translated">La tâche de traduction groupée %job% s’est terminée avec des erreurs.</target>
+        <note>key: bulk_translation.notification.job_failed.content</note>
+      </trans-unit>
+      <trans-unit id="5cbf972a461176d7172777329d04fac5df7bd027" resname="bulk_translation.notification.job_failed.subject">
+        <source>Bulk translation failed</source>
+        <target state="translated">Échec de la traduction groupée</target>
+        <note>key: bulk_translation.notification.job_failed.subject</note>
+      </trans-unit>
+      <trans-unit id="9c741c47752a708d6a164bfa24e0c5cb8a597fb8" resname="bulk_translation.notification.job_finished_with_errors.content">
+        <source>The bulk translation job %job% has finished, but some items failed.</source>
+        <target state="translated">La tâche de traduction groupée %job% est terminée, mais certains éléments ont échoué.</target>
+        <note>key: bulk_translation.notification.job_finished_with_errors.content</note>
+      </trans-unit>
+      <trans-unit id="925a6ffbb9b325d9a37ef8f4b233b578e62cbc66" resname="bulk_translation.notification.job_finished_with_errors.subject">
+        <source>Bulk translation finished with errors</source>
+        <target state="translated">Traduction groupée terminée avec des erreurs</target>
+        <note>key: bulk_translation.notification.job_finished_with_errors.subject</note>
+      </trans-unit>
+      <trans-unit id="f0b231baf473bfd4837a97d705b7da81962eaa0d" resname="bulk_translation.notification.job_not_found">
+        <source>The job with ID %id% no longer exists.</source>
+        <target state="translated">La tâche avec l’ID %id% n’existe plus.</target>
+        <note>key: bulk_translation.notification.job_not_found</note>
+      </trans-unit>
+      <trans-unit id="aef8f0b437e2d43c35cab1813a2adec841371556" resname="bulk_translation.notification.job_removed.content">
+        <source>The job %job% and its translation drafts were removed.</source>
+        <target state="translated">La tâche %job% et ses brouillons de traduction ont été supprimés.</target>
+        <note>key: bulk_translation.notification.job_removed.content</note>
+      </trans-unit>
+      <trans-unit id="af61669639b13885c8e93e4b58796c9b3535c945" resname="bulk_translation.notification.job_removed.content_with_kept_drafts">
+        <source>The job %job% was removed. Its translation drafts were kept.</source>
+        <target state="translated">La tâche %job% a été supprimée. Ses brouillons de traduction ont été conservés.</target>
+        <note>key: bulk_translation.notification.job_removed.content_with_kept_drafts</note>
+      </trans-unit>
+      <trans-unit id="850e881ec4269f3788a680e4c832ea76ebdd1c40" resname="bulk_translation.notification.job_removed.content_with_published_kept">
+        <source>The job %job% was removed. Published translations were kept.</source>
+        <target state="translated">La tâche %job% a été supprimée. Les traductions publiées ont été conservées.</target>
+        <note>key: bulk_translation.notification.job_removed.content_with_published_kept</note>
+      </trans-unit>
+      <trans-unit id="376d5671c6f6711860b834bc87360fd1a57007b0" resname="bulk_translation.notification.job_removed.content_with_remaining">
+        <source>The job %job% was not removed completely: %count% item remains: %not_permitted% without permission, %failed% failed. You can remove the job again.|The job %job% was not removed completely: %count% items remain: %not_permitted% without permission, %failed% failed. You can remove the job again.</source>
+        <target state="translated">La tâche %job% n’a pas été complètement supprimée : %count% élément reste : %not_permitted% sans autorisation, %failed% échec. Vous pouvez supprimer la tâche à nouveau.|La tâche %job% n’a pas été complètement supprimée : %count% éléments restent : %not_permitted% sans autorisation, %failed% échec. Vous pouvez supprimer la tâche à nouveau.</target>
+        <note>key: bulk_translation.notification.job_removed.content_with_remaining</note>
+      </trans-unit>
+      <trans-unit id="dde27da7bc511f9a1241a86ca3b2cc272c6443a0" resname="bulk_translation.notification.job_removed.failed">
+        <source>The job %job% could not be removed. You can remove it again.</source>
+        <target state="translated">La tâche %job% n’a pas pu être supprimée. Vous pouvez la supprimer à nouveau.</target>
+        <note>key: bulk_translation.notification.job_removed.failed</note>
+      </trans-unit>
+      <trans-unit id="907cf281bef4664fe08b12a6f1b17fe2b0294efd" resname="bulk_translation.notification.job_removed.subject">
+        <source>Bulk translation job removal</source>
+        <target state="translated">Suppression de la tâche de traduction groupée</target>
+        <note>key: bulk_translation.notification.job_removed.subject</note>
+      </trans-unit>
+      <trans-unit id="02b101f6f924bde56e3cb0cc2d7c0a22d6980c8e" resname="bulk_translation.notification.translated_drafts_removed.content">
+        <source>Deleted %removed% of %total% selected translations.</source>
+        <target state="translated">%removed% traductions sélectionnées supprimées sur %total%.</target>
+        <note>key: bulk_translation.notification.translated_drafts_removed.content</note>
+      </trans-unit>
+      <trans-unit id="30137f7a64e4edd5f010297682257c32ba05b975" resname="bulk_translation.notification.translated_drafts_removed.content_with_skipped">
+        <source>Deleted %removed% of %total% selected translations. Not deleted: %not_permitted% without permission, %not_draft% not a draft, %missing% already gone, %failed% failed.</source>
+        <target state="translated">%removed% traductions sélectionnées supprimées sur %total%. Non supprimé : %not_permitted% sans autorisation, %not_draft% pas un brouillon, %missing% déjà supprimé, %failed% échec.</target>
+        <note>key: bulk_translation.notification.translated_drafts_removed.content_with_skipped</note>
+      </trans-unit>
+      <trans-unit id="eb4285f709332123890c595021d3e56b8b6d0a8b" resname="bulk_translation.notification.translated_drafts_removed.subject">
+        <source>Translation drafts deleted</source>
+        <target state="translated">Brouillons de traduction supprimés</target>
+        <note>key: bulk_translation.notification.translated_drafts_removed.subject</note>
+      </trans-unit>
+      <trans-unit id="4e9cb965c128f78bf40ac0216988c91fd132dbe1" resname="bulk_translation.outdated.table.action.side_by_side_edit">
+        <source>Edit side-by-side</source>
+        <target state="translated">Modifier côte à côte</target>
+        <note>key: bulk_translation.outdated.table.action.side_by_side_edit</note>
+      </trans-unit>
+      <trans-unit id="34479e749e43fb6f71a77dccd52f00706e0a81dc" resname="bulk_translation.outdated.table.column.creator">
+        <source>Creator</source>
+        <target state="translated">Créateur</target>
+        <note>key: bulk_translation.outdated.table.column.creator</note>
+      </trans-unit>
+      <trans-unit id="3ea9159ea4b89fde92f6fee670d784f744a6487c" resname="bulk_translation.outdated.table.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: bulk_translation.outdated.table.column.name</note>
+      </trans-unit>
+      <trans-unit id="1a62347b00a8f6b2f307eaf118e60ca308c9c120" resname="bulk_translation.outdated.table.column.outdated_translation">
+        <source>Outdated translation</source>
+        <target state="translated">Traduction obsolète</target>
+        <note>key: bulk_translation.outdated.table.column.outdated_translation</note>
+      </trans-unit>
+      <trans-unit id="8e15897a18cbc330c2120d1e27e58a039076a4a4" resname="bulk_translation.outdated.table.column.source_language">
+        <source>Source language</source>
+        <target state="translated">Langue source</target>
+        <note>key: bulk_translation.outdated.table.column.source_language</note>
+      </trans-unit>
+      <trans-unit id="cffa555f0199a883f851d5983dd82e21e2be11fa" resname="bulk_translation.outdated.table.filter.content_type">
+        <source>Content type</source>
+        <target state="translated">Type de contenu</target>
+        <note>key: bulk_translation.outdated.table.filter.content_type</note>
+      </trans-unit>
+      <trans-unit id="8f3494981d6c840497d740a8b7ae66a1d37a282e" resname="bulk_translation.outdated.table.filter.creator">
+        <source>Created by</source>
+        <target state="translated">Créée par</target>
+        <note>key: bulk_translation.outdated.table.filter.creator</note>
+      </trans-unit>
+      <trans-unit id="c05e237a45c682dc3caacac6df202e89a10f9959" resname="bulk_translation.outdated.table.filter.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.outdated.table.filter.target_language</note>
+      </trans-unit>
+      <trans-unit id="dcb81f5cb0df85fdb9d17725d192ff568a1e717c" resname="bulk_translation.setup.start_disabled.active_job_for_target_language">
+        <source>A translation job for %language% is already in progress. You can start a new one when it's finished.</source>
+        <target state="translated">Une tâche de traduction pour %language% est déjà en cours. Vous pourrez en lancer une nouvelle une fois terminée.</target>
+        <note>key: bulk_translation.setup.start_disabled.active_job_for_target_language</note>
+      </trans-unit>
+      <trans-unit id="cf47c0a3e5b494c3231eca7219cf7d97d8a64777" resname="bulk_translation.setup.start_disabled.missing_target_language">
+        <source>Select a target language.</source>
+        <target state="translated">Sélectionnez une langue cible.</target>
+        <note>key: bulk_translation.setup.start_disabled.missing_target_language</note>
+      </trans-unit>
+      <trans-unit id="edfa29daa9e138deeb83e0ae0a187cfe70c053fc" resname="bulk_translation.setup.start_disabled.no_items">
+        <source>Select at least one item to translate.</source>
+        <target state="translated">Sélectionnez au moins un élément à traduire.</target>
+        <note>key: bulk_translation.setup.start_disabled.no_items</note>
+      </trans-unit>
+      <trans-unit id="1ce6445191ef0982e1bdbb86d27e350644ace7a0" resname="bulk_translation.setup.start_disabled.no_translatable_items">
+        <source>None of the selected items can be translated.</source>
+        <target state="translated">Aucun des éléments sélectionnés ne peut être traduit.</target>
+        <note>key: bulk_translation.setup.start_disabled.no_translatable_items</note>
+      </trans-unit>
+      <trans-unit id="87b0b5fd2aa76630de81c3ca72adf076b9db8d0b" resname="bulk_translation.setup.start_warning.existing_translation">
+        <source>Items that already have a %language% version: %count%. If you keep them in the job, a new version of that translation is created for each one that can be translated.</source>
+        <target state="translated">Éléments ayant déjà une version %language% : %count%. Si vous les gardez dans la tâche, une nouvelle version de cette traduction sera créée pour chaque élément traduisible.</target>
+        <note>key: bulk_translation.setup.start_warning.existing_translation</note>
+      </trans-unit>
+      <trans-unit id="939684948ff15bc8dc0c6ef7e062eeb41ac575ac" resname="bulk_translation.setup.start_warning.no_provider">
+        <source>No translation service supports this language pair. The job will create language versions without machine translation for you to translate.</source>
+        <target state="translated">Aucun service de traduction ne prend en charge cette paire de langues. La tâche créera des versions linguistiques sans traduction automatique à compléter par vos soins.</target>
+        <note>key: bulk_translation.setup.start_warning.no_provider</note>
+      </trans-unit>
+      <trans-unit id="b87d6384ca381702ed1a143b30df0e8a284ebbaf" resname="bulk_translation.setup.start_warning.repeated_translation">
+        <source>Items already translated to %language% in earlier jobs: %count%. You can still start the translation.</source>
+        <target state="translated">Éléments déjà traduits en %language% lors de tâches précédentes : %count%. Vous pouvez quand même lancer la traduction.</target>
+        <note>key: bulk_translation.setup.start_warning.repeated_translation</note>
+      </trans-unit>
+      <trans-unit id="dea1f1cb5ce9329d0fb57a3f4df00b8104bfae72" resname="bulk_translation.step.configuration">
+        <source>1. Configuration</source>
+        <target state="translated">1. Configuration</target>
+        <note>key: bulk_translation.step.configuration</note>
+      </trans-unit>
+      <trans-unit id="610d0b488bd97d12ad9ea5fea0f16e32908a61d2" resname="bulk_translation.step.duplicates">
+        <source>2. Duplicates</source>
+        <target state="translated">2. Doublons</target>
+        <note>key: bulk_translation.step.duplicates</note>
+      </trans-unit>
+      <trans-unit id="1e3a2180735f0cbd4c90292281228d0b7936984d" resname="bulk_translation.step.translation_items">
+        <source>3. Translation Items</source>
+        <target state="translated">3. Éléments de traduction</target>
+        <note>key: bulk_translation.step.translation_items</note>
+      </trans-unit>
+      <trans-unit id="d58162906419071b1a6445bdcff770434c5018a5" resname="bulk_translation.tab.for_review">
+        <source>For review</source>
+        <target state="translated">À relire</target>
+        <note>key: bulk_translation.tab.for_review</note>
+      </trans-unit>
+      <trans-unit id="44fbbe719624584d53de510363988a3e4c42b322" resname="bulk_translation.tab.history">
+        <source>History</source>
+        <target state="translated">Historique</target>
+        <note>key: bulk_translation.tab.history</note>
+      </trans-unit>
+      <trans-unit id="49fb57611de071f4f5a08199754eb25a882cf265" resname="bulk_translation.tab.missing">
+        <source>Missing</source>
+        <target state="translated">Manquants</target>
+        <note>key: bulk_translation.tab.missing</note>
+      </trans-unit>
+      <trans-unit id="9e2f48f894f238500c508502e074b7e7b55969fa" resname="bulk_translation.tab.outdated">
+        <source>Outdated</source>
+        <target state="translated">Obsolètes</target>
+        <note>key: bulk_translation.tab.outdated</note>
+      </trans-unit>
+      <trans-unit id="38b6e3b3ff16a4f48b9b0bf42d7fe9196f48c924" resname="bulk_translation.tab.translated">
+        <source>Translated</source>
+        <target state="translated">Traduit</target>
+        <note>key: bulk_translation.tab.translated</note>
+      </trans-unit>
+      <trans-unit id="b0d7a10d298bbe05efad4b6f7c4b9d6594eb5cad" resname="bulk_translation.table.filter.all">
+        <source>All</source>
+        <target state="translated">Tous</target>
+        <note>key: bulk_translation.table.filter.all</note>
+      </trans-unit>
+      <trans-unit id="077936823d7791522fe9d9d3b888d8d988e44c05" resname="bulk_translation.table.no_target_language.action">
+        <source>To start translating content, add or enable languages.</source>
+        <target state="translated">Pour commencer à traduire du contenu, ajoutez ou activez des langues.</target>
+        <note>key: bulk_translation.table.no_target_language.action</note>
+      </trans-unit>
+      <trans-unit id="9461adef10b1c505f69b5343cc4e00fcf2554f15" resname="bulk_translation.table.no_target_language.contact">
+        <source>Go to Languages or contact your administrator.</source>
+        <target state="translated">Accédez aux langues ou contactez votre administrateur.</target>
+        <note>key: bulk_translation.table.no_target_language.contact</note>
+      </trans-unit>
+      <trans-unit id="ed1f5191c21dd35bf579bf01e14e2ce8a20a0b47" resname="bulk_translation.table.no_target_language.info">
+        <source>No languages added yet</source>
+        <target state="translated">Aucune langue ajoutée pour l’instant</target>
+        <note>key: bulk_translation.table.no_target_language.info</note>
+      </trans-unit>
+      <trans-unit id="5cc41301198c1d12ce9e8dbc4b362b179ec58bfa" resname="bulk_translation.table.no_target_language.link">
+        <source>Go to Languages</source>
+        <target state="translated">Accéder aux langues</target>
+        <note>key: bulk_translation.table.no_target_language.link</note>
+      </trans-unit>
+      <trans-unit id="4c579a85bb43371dae411df9a5be616ae3f491b9" resname="bulk_translation.table.search.min_length">
+        <source>Enter at least %min% characters.</source>
+        <target state="translated">Saisissez au moins %min% caractères.</target>
+        <note>key: bulk_translation.table.search.min_length</note>
+      </trans-unit>
+      <trans-unit id="cafcf38aa25e5a3c6a1477fdf893b79df1ef37ec" resname="bulk_translation.title">
+        <source>Translations</source>
+        <target state="translated">Traductions</target>
+        <note>key: bulk_translation.title</note>
+      </trans-unit>
+      <trans-unit id="5eebbdb9f9df40355543ab873c3e58be8734c523" resname="bulk_translation.translated.delete.error">
+        <source>The translation could not be deleted.</source>
+        <target state="translated">La traduction n’a pas pu être supprimée.</target>
+        <note>key: bulk_translation.translated.delete.error</note>
+      </trans-unit>
+      <trans-unit id="8d982b5e59f5d37158ae43f503da06726dccb148" resname="bulk_translation.translated.delete.modal.cancel">
+        <source>Cancel</source>
+        <target state="translated">Annuler</target>
+        <note>key: bulk_translation.translated.delete.modal.cancel</note>
+      </trans-unit>
+      <trans-unit id="ce57f7b75430b9952f30a5095324b48d63074f8f" resname="bulk_translation.translated.delete.modal.confirm">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.translated.delete.modal.confirm</note>
+      </trans-unit>
+      <trans-unit id="6a3abb00b3172147936c70978d35d18fd0d9faa5" resname="bulk_translation.translated.delete.modal.message">
+        <source>Delete this translation?</source>
+        <target state="translated">Supprimer cette traduction ?</target>
+        <note>key: bulk_translation.translated.delete.modal.message</note>
+      </trans-unit>
+      <trans-unit id="b3330b29723b98b8bfb6db1d21c19bb3852a7d26" resname="bulk_translation.translated.delete.scheduled">
+        <source>Removal of the translation has been scheduled.</source>
+        <target state="translated">La suppression de la traduction a été planifiée.</target>
+        <note>key: bulk_translation.translated.delete.scheduled</note>
+      </trans-unit>
+      <trans-unit id="bfa3948ce83a97e91e46c74e992e2545dfe45eb6" resname="bulk_translation.translated.table.action.delete">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: bulk_translation.translated.table.action.delete</note>
+      </trans-unit>
+      <trans-unit id="d26cb647d28971954f653918eba33a9894c14693" resname="bulk_translation.translated.table.column.creator">
+        <source>Creator</source>
+        <target state="translated">Créateur</target>
+        <note>key: bulk_translation.translated.table.column.creator</note>
+      </trans-unit>
+      <trans-unit id="b589004f86dc972f10b1fee68907e941998a7d9e" resname="bulk_translation.translated.table.column.job">
+        <source>Translation job</source>
+        <target state="translated">Tâche de traduction</target>
+        <note>key: bulk_translation.translated.table.column.job</note>
+      </trans-unit>
+      <trans-unit id="87c5c13e8c1e840f9ebd21ec496db24af0de3f5c" resname="bulk_translation.translated.table.column.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: bulk_translation.translated.table.column.name</note>
+      </trans-unit>
+      <trans-unit id="b410d42d6bcf403e213d23cfbd35ab99c5a2b31d" resname="bulk_translation.translated.table.column.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.translated.table.column.target_language</note>
+      </trans-unit>
+      <trans-unit id="4e2fd08095c18d0df558f0ee189f71c2fdde7ecb" resname="bulk_translation.translated.table.filter.content_type">
+        <source>Content type</source>
+        <target state="translated">Type de contenu</target>
+        <note>key: bulk_translation.translated.table.filter.content_type</note>
+      </trans-unit>
+      <trans-unit id="2bbf3232cc963fdb5ce46e74e845d373f94a75c4" resname="bulk_translation.translated.table.filter.creator">
+        <source>Created by</source>
+        <target state="translated">Créée par</target>
+        <note>key: bulk_translation.translated.table.filter.creator</note>
+      </trans-unit>
+      <trans-unit id="2bc1166394424f21117113cde569ae895a0af1dd" resname="bulk_translation.translated.table.filter.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: bulk_translation.translated.table.filter.target_language</note>
+      </trans-unit>
+      <trans-unit id="71fd97a3e6a49d16eae3b6bbf06adfccfd052ec6" resname="dashboard.block.site_unavailable">
+        <source>The selected site is no longer available. Choose another site in the block settings.</source>
+        <target state="translated">Le site sélectionné n’est plus disponible. Choisissez un autre site dans les paramètres du bloc.</target>
+        <note>key: dashboard.block.site_unavailable</note>
+      </trans-unit>
+      <trans-unit id="4efad4b2c471d3bd0ef25ac4384278e11e37fb8f" resname="dashboard.block.translation_coverage.title">
+        <source>Translation coverage</source>
+        <target state="translated">Couverture des traductions</target>
+        <note>key: dashboard.block.translation_coverage.title</note>
+      </trans-unit>
+      <trans-unit id="73ec268b03ffeb245f0300de2c79b240b5ed2d63" resname="dashboard.block.translation_jobs.languages_unavailable">
+        <source>None of the selected languages is available for the selected site. Choose other languages in the block settings.</source>
+        <target state="translated">Aucune des langues sélectionnées n’est disponible pour le site choisi. Sélectionnez d’autres langues dans les paramètres du bloc.</target>
+        <note>key: dashboard.block.translation_jobs.languages_unavailable</note>
+      </trans-unit>
+      <trans-unit id="c659d3bea8a578027ff38e31ec4b71bb5741c451" resname="dashboard.block.translation_jobs.title">
+        <source>Translation jobs</source>
+        <target state="translated">Tâches de traduction</target>
+        <note>key: dashboard.block.translation_jobs.title</note>
+      </trans-unit>
+      <trans-unit id="71e48cae9fb68875ab15d68dd9c50fae077ab0c5" resname="dashboard.block.translation_overview.title">
+        <source>Translation overview</source>
+        <target state="translated">Aperçu des traductions</target>
+        <note>key: dashboard.block.translation_overview.title</note>
+      </trans-unit>
+      <trans-unit id="bb931a851731b35b4b9ce6f0a97669acaede0be0" resname="dashboard.block.translation_provider_statistics.title">
+        <source>Translation provider statistics</source>
+        <target state="translated">Statistiques du fournisseur de traduction</target>
+        <note>key: dashboard.block.translation_provider_statistics.title</note>
+      </trans-unit>
+      <trans-unit id="cfe787b0c98b13c068c1b6e17596a8560da43098" resname="dashboard.block.view_in_hub">
+        <source>View in Translations Hub</source>
+        <target state="translated">Voir dans le Hub des traductions</target>
+        <note>key: dashboard.block.view_in_hub</note>
+      </trans-unit>
+      <trans-unit id="f34946beab1da2af6535a8e4a88145e9557de0aa" resname="editing">
+        <source>Editing</source>
+        <target state="translated">Modification</target>
+        <note>key: editing</note>
+      </trans-unit>
+      <trans-unit id="582b09a837963ba464ba24493c8cc7c360b99708" resname="editing_details_subtitle">
+        <source>under %location%</source>
+        <target state="translated">sous %location%</target>
+        <note>key: editing_details_subtitle</note>
+      </trans-unit>
+      <trans-unit id="bf13890d3b1e7173ab9f0167b52df0da06ed04d2" resname="exception.active_job_for_target_language">
+        <source>A bulk translation job for one of the target languages is already pending or in progress.</source>
+        <target state="translated">Une tâche de traduction groupée pour l’une des langues cibles est déjà en attente ou en cours.</target>
+        <note>key: exception.active_job_for_target_language</note>
+      </trans-unit>
+      <trans-unit id="fff2adbc643fd41183f644ecc6c63262b71592f7" resname="exception.already_exists">
+        <source>This resource already exists.</source>
+        <target state="translated">Cette ressource existe déjà.</target>
+        <note>key: exception.already_exists</note>
+      </trans-unit>
+      <trans-unit id="e7b2bb5125b6dd30c3bff2cd681bf5ed03e65b94" resname="exception.invalid_job_removal">
+        <source>Choose whether to keep the drafts; they may be kept only for a partially created job, which includes a job retranslating an item until that item finishes.</source>
+        <target state="translated">Choisissez si vous souhaitez conserver les brouillons ; ils ne peuvent être conservés que pour une tâche partiellement créée, y compris une tâche qui retraduit un élément jusqu’à ce que cet élément soit terminé.</target>
+        <note>key: exception.invalid_job_removal</note>
+      </trans-unit>
+      <trans-unit id="938c6b545254f5bbe00e0b76ddb68371d67cdd8b" resname="exception.invalid_request">
+        <source>The request could not be processed. Try again or contact your administrator.</source>
+        <target state="translated">La requête n’a pas pu être traitée. Réessayez ou contactez votre administrateur.</target>
+        <note>key: exception.invalid_request</note>
+      </trans-unit>
+      <trans-unit id="1ed62357d64bcb9281694084429095c31740e0d3" resname="exception.job_item_access_denied">
+        <source>You may not perform this action on one or more job items: their content may not be editable or readable by you, or you may not remove their drafts.</source>
+        <target state="translated">Vous ne pouvez pas effectuer cette action sur un ou plusieurs éléments de la tâche : leur contenu n’est peut-être pas modifiable ou lisible par vous, ou vous ne pouvez pas supprimer leurs brouillons.</target>
+        <note>key: exception.job_item_access_denied</note>
+      </trans-unit>
+      <trans-unit id="62c730ab448708b6195b258d005b7abba396d229" resname="exception.job_item_content_removed">
+        <source>The content of one or more job items was removed or is in the trash.</source>
+        <target state="translated">Le contenu d’un ou plusieurs éléments de la tâche a été supprimé ou est dans la corbeille.</target>
+        <note>key: exception.job_item_content_removed</note>
+      </trans-unit>
+      <trans-unit id="66eb1d8d014e1a8ff71d6f35b990105b868c603f" resname="exception.job_item_not_found">
+        <source>One or more job items could not be found.</source>
+        <target state="translated">Un ou plusieurs éléments de la tâche sont introuvables.</target>
+        <note>key: exception.job_item_not_found</note>
+      </trans-unit>
+      <trans-unit id="7b93e8fcf3c12e2e28be0377b14c123f394a5beb" resname="exception.job_item_not_retranslatable">
+        <source>Only completed or failed job items can be retranslated.</source>
+        <target state="translated">Seuls les éléments de tâche terminés ou en échec peuvent être retraduits.</target>
+        <note>key: exception.job_item_not_retranslatable</note>
+      </trans-unit>
+      <trans-unit id="5224fc8c57a397df5c71c46ad7e0e864b4bdfa8d" resname="exception.job_item_not_reviewable">
+        <source>One or more job items are not currently awaiting review.</source>
+        <target state="translated">Un ou plusieurs éléments de la tâche ne sont pas actuellement en attente de relecture.</target>
+        <note>key: exception.job_item_not_reviewable</note>
+      </trans-unit>
+      <trans-unit id="ba0c9fb5eecd3970622c4cc9db676b0e7b1f7643" resname="exception.job_item_published_version_deleted">
+        <source>One or more job items are already published and their version no longer exists.</source>
+        <target state="translated">Un ou plusieurs éléments de la tâche sont déjà publiés et leur version n’existe plus.</target>
+        <note>key: exception.job_item_published_version_deleted</note>
+      </trans-unit>
+      <trans-unit id="4b7272610e6583d20f4614a99d2a6c9e14c596bb" resname="exception.job_item_version_removed">
+        <source>One or more job items were removed from the system.</source>
+        <target state="translated">Un ou plusieurs éléments de la tâche ont été supprimés du système.</target>
+        <note>key: exception.job_item_version_removed</note>
+      </trans-unit>
+      <trans-unit id="483d7a35ac02b2fa8918478f804382ca9254a47f" resname="exception.job_item_without_provider">
+        <source>Job items created without a translation provider cannot be retranslated.</source>
+        <target state="translated">Les éléments de tâche créés sans fournisseur de traduction ne peuvent pas être retraduits.</target>
+        <note>key: exception.job_item_without_provider</note>
+      </trans-unit>
+      <trans-unit id="29800555d8cbffe5ab7955fd0f81e72c959e3a18" resname="exception.job_not_idle">
+        <source>The job is not in a state that permits item retranslation.</source>
+        <target state="translated">La tâche n’est pas dans un état permettant la retraduction d’un élément.</target>
+        <note>key: exception.job_not_idle</note>
+      </trans-unit>
+      <trans-unit id="56ba3d53c4a6f19a97719101ee3403ce45d5faf4" resname="exception.job_not_retryable">
+        <source>Only a finished job with failed items can be retried.</source>
+        <target state="translated">Seule une tâche terminée avec des éléments en échec peut être relancée.</target>
+        <note>key: exception.job_not_retryable</note>
+      </trans-unit>
+      <trans-unit id="aecfc49fc97a0cd9d42b4e579d1b49e5feaa85d1" resname="exception.not_found">
+        <source>The requested resource could not be found.</source>
+        <target state="translated">La ressource demandée est introuvable.</target>
+        <note>key: exception.not_found</note>
+      </trans-unit>
+      <trans-unit id="4c8f0f4ed2115ad47175d07b147a7ec581538097" resname="exception.translated_draft_not_found">
+        <source>One or more translations could not be found.</source>
+        <target state="translated">Une ou plusieurs traductions sont introuvables.</target>
+        <note>key: exception.translated_draft_not_found</note>
+      </trans-unit>
+      <trans-unit id="c986aaf69768074f4a02bb9227ac68af5ba36572" resname="exception.translated_draft_removal_denied">
+        <source>User may not delete content versions.</source>
+        <target state="translated">L’utilisateur ne peut pas supprimer des versions du contenu.</target>
+        <note>key: exception.translated_draft_removal_denied</note>
+      </trans-unit>
+      <trans-unit id="633e4a0892f4aa9e8c9ee61474799c8246d2877f" resname="exception.translation_metrics_unavailable">
+        <source>Translation metrics are unavailable. Try again later or contact your administrator.</source>
+        <target state="translated">Les métriques de traduction sont indisponibles. Réessayez plus tard ou contactez votre administrateur.</target>
+        <note>key: exception.translation_metrics_unavailable</note>
+      </trans-unit>
+      <trans-unit id="2ce46153585470df6fddead9973879770f4ceebd" resname="ibexa.ai.action.translate_text.name">
+        <source>Translate text</source>
+        <target state="translated">Traduire un texte</target>
+        <note>key: ibexa.ai.action.translate_text.name</note>
+      </trans-unit>
+      <trans-unit id="add89a3d6c5206602e9a0dfd8e41af024946a79b" resname="product_side_by_side.auto_translate.failed">
+        <source>Creating automatic translation for product %product_code% failed: %reason%</source>
+        <target state="translated">La création de la traduction automatique pour le produit %product_code% a échoué : %reason%</target>
+        <note>key: product_side_by_side.auto_translate.failed</note>
+      </trans-unit>
+      <trans-unit id="dea50b57f258c85ca6b9b059b4c7a64b9c9e397e" resname="side_by_side.collapse_source_language">
+        <source>Collapse source language</source>
+        <target state="translated">Réduire la langue source</target>
+        <note>key: side_by_side.collapse_source_language</note>
+      </trans-unit>
+      <trans-unit id="d305e40c0174b5e3b29ba29253169213c1535b71" resname="side_by_side.copy_all">
+        <source>Copy all from source</source>
+        <target state="translated">Tout copier depuis la langue source</target>
+        <note>key: side_by_side.copy_all</note>
+      </trans-unit>
+      <trans-unit id="8122800c764ea6c34c442350b3ea0b9bcc459698" resname="side_by_side.create_request.failed">
+        <source>Cannot create the translation: %reason%</source>
+        <target state="translated">Impossible de créer la traduction : %reason%</target>
+        <note>key: side_by_side.create_request.failed</note>
+      </trans-unit>
+      <trans-unit id="1edbbc2d3e69b725374ab1f1ff272e1967ef2235" resname="side_by_side.create_request.failed.content_not_found">
+        <source>Cannot create the translation: the content item could not be found.</source>
+        <target state="translated">Impossible de créer la traduction : l’élément de contenu est introuvable.</target>
+        <note>key: side_by_side.create_request.failed.content_not_found</note>
+      </trans-unit>
+      <trans-unit id="ca829af86a9637e35fad1a8563d0ea4793c03eb2" resname="side_by_side.create_request.failed.not_supported">
+        <source>This content item cannot be translated side by side.</source>
+        <target state="translated">Cet élément de contenu ne peut pas être traduit en mode côte à côte.</target>
+        <note>key: side_by_side.create_request.failed.not_supported</note>
+      </trans-unit>
+      <trans-unit id="377d3477e140634ff3d66dd627fa05d41e5cd9d4" resname="side_by_side.create_request.failed.source_language">
+        <source>Cannot create the translation: select a valid source language.</source>
+        <target state="translated">Impossible de créer la traduction : sélectionnez une langue source valide.</target>
+        <note>key: side_by_side.create_request.failed.source_language</note>
+      </trans-unit>
+      <trans-unit id="f7d95b229e93a68196742c414faaf6c4b60f8109" resname="side_by_side.create_request.failed.target_language">
+        <source>Cannot create the translation: select a valid target language.</source>
+        <target state="translated">Impossible de créer la traduction : sélectionnez une langue cible valide.</target>
+        <note>key: side_by_side.create_request.failed.target_language</note>
+      </trans-unit>
+      <trans-unit id="bed580bc2db69ba080bac82722afbde9cb778266" resname="side_by_side.create_request.failed.translation_not_found">
+        <source>Cannot create the translation: the translation data could not be loaded.</source>
+        <target state="translated">Impossible de créer la traduction : les données de traduction n’ont pas pu être chargées.</target>
+        <note>key: side_by_side.create_request.failed.translation_not_found</note>
+      </trans-unit>
+      <trans-unit id="73a62df0aba32492c3edf18efea1e13dd6554520" resname="side_by_side.create_request.failed.trashed">
+        <source>This content item is in the trash and cannot be translated.</source>
+        <target state="translated">Cet élément de contenu est dans la corbeille et ne peut pas être traduit.</target>
+        <note>key: side_by_side.create_request.failed.trashed</note>
+      </trans-unit>
+      <trans-unit id="ee4406b633fe512d9e540b7f839ef08840656b31" resname="side_by_side.draft_creation.failed">
+        <source>Creating side-by-side draft for content %content_id% failed: %reason%</source>
+        <target state="translated">La création du brouillon côte à côte pour le contenu %content_id% a échoué : %reason%</target>
+        <note>key: side_by_side.draft_creation.failed</note>
+      </trans-unit>
+      <trans-unit id="37e03f5d4e2c7a0e69df388b284f525fefe38cac" resname="side_by_side.draft_creation.reason.content_removed">
+        <source>The item was removed from the system.</source>
+        <target state="translated">L’élément a été supprimé du système.</target>
+        <note>key: side_by_side.draft_creation.reason.content_removed</note>
+      </trans-unit>
+      <trans-unit id="12e8719d35aa8e4f1398e8f5128818d7d593947c" resname="side_by_side.draft_creation.reason.content_restored">
+        <source>The content was restored from the trash after this item failed.</source>
+        <target state="translated">Le contenu a été restauré depuis la corbeille après l’échec de cet élément.</target>
+        <note>key: side_by_side.draft_creation.reason.content_restored</note>
+      </trans-unit>
+      <trans-unit id="2eb6c867471d21853fd8027067fd1fce6fa50485" resname="side_by_side.draft_creation.reason.content_too_large">
+        <source>The content is too large to be translated automatically.</source>
+        <target state="translated">Le contenu est trop volumineux pour être traduit automatiquement.</target>
+        <note>key: side_by_side.draft_creation.reason.content_too_large</note>
+      </trans-unit>
+      <trans-unit id="ac236f187d760c927f19ebaae172c867be84e8d0" resname="side_by_side.draft_creation.reason.draft_creation_failed">
+        <source>The translation was received, but the translated draft could not be saved. Try again or contact your administrator.</source>
+        <target state="translated">La traduction a été reçue, mais le brouillon traduit n’a pas pu être enregistré. Réessayez ou contactez votre administrateur.</target>
+        <note>key: side_by_side.draft_creation.reason.draft_creation_failed</note>
+      </trans-unit>
+      <trans-unit id="a42630cea1f7ca375e33d12df9907e1ece2205bc" resname="side_by_side.draft_creation.reason.draft_removal_failed">
+        <source>The translation succeeded, but the previous draft could not be removed. Contact your administrator for details.</source>
+        <target state="translated">La traduction a réussi, mais le brouillon précédent n’a pas pu être supprimé. Contactez votre administrateur pour plus de détails.</target>
+        <note>key: side_by_side.draft_creation.reason.draft_removal_failed</note>
+      </trans-unit>
+      <trans-unit id="e66aa3cbcf866dab34a466b6d4aea3acc26a2cf1" resname="side_by_side.draft_creation.reason.empty_translation">
+        <source>The translation service returned an empty translation. Try again.</source>
+        <target state="translated">Le service de traduction a renvoyé une traduction vide. Réessayez.</target>
+        <note>key: side_by_side.draft_creation.reason.empty_translation</note>
+      </trans-unit>
+      <trans-unit id="00d843e18ff0bd0b719b0a00886f917e12e421d0" resname="side_by_side.draft_creation.reason.invalid_translation_result">
+        <source>The translation service returned an unexpected result. Try again.</source>
+        <target state="translated">Le service de traduction a renvoyé un résultat inattendu. Réessayez.</target>
+        <note>key: side_by_side.draft_creation.reason.invalid_translation_result</note>
+      </trans-unit>
+      <trans-unit id="ec0c20eb14942725608f0b5dd1cd268a53a15090" resname="side_by_side.draft_creation.reason.language_not_supported">
+        <source>The selected language combination is not supported by the translation service.</source>
+        <target state="translated">La combinaison de langues sélectionnée n’est pas prise en charge par le service de traduction.</target>
+        <note>key: side_by_side.draft_creation.reason.language_not_supported</note>
+      </trans-unit>
+      <trans-unit id="2b4b8b507c3508edc2f1284dea133dc4a10de355" resname="side_by_side.draft_creation.reason.no_progress">
+        <source>The translation was stopped because its job stopped making progress. Retry the job or contact your administrator.</source>
+        <target state="translated">La traduction a été arrêtée car sa tâche n’avançait plus. Relancez la tâche ou contactez votre administrateur.</target>
+        <note>key: side_by_side.draft_creation.reason.no_progress</note>
+      </trans-unit>
+      <trans-unit id="21598d902f05f51ff15cf95c4dc251cea944f52f" resname="side_by_side.draft_creation.reason.nothing_to_translate">
+        <source>There is no text to translate in the selected source language.</source>
+        <target state="translated">Aucun texte à traduire dans la langue source sélectionnée.</target>
+        <note>key: side_by_side.draft_creation.reason.nothing_to_translate</note>
+      </trans-unit>
+      <trans-unit id="034ac73d7f7f9720657115fed0a3849c60b675aa" resname="side_by_side.draft_creation.reason.permission_denied">
+        <source>The user who ran the translation does not have permission to translate this content. Retry as a user who has it, or contact your administrator.</source>
+        <target state="translated">L’utilisateur ayant lancé la traduction n’a pas l’autorisation de traduire ce contenu. Relancez la traduction avec un utilisateur autorisé ou contactez votre administrateur.</target>
+        <note>key: side_by_side.draft_creation.reason.permission_denied</note>
+      </trans-unit>
+      <trans-unit id="d755a741fd0975b43991d3fd64611723d9b8c49a" resname="side_by_side.draft_creation.reason.provider_authentication_failed">
+        <source>The translation service rejected the API key. Contact your administrator to check the provider configuration.</source>
+        <target state="translated">Le service de traduction a rejeté la clé API. Contactez votre administrateur pour vérifier la configuration du fournisseur.</target>
+        <note>key: side_by_side.draft_creation.reason.provider_authentication_failed</note>
+      </trans-unit>
+      <trans-unit id="e63856da4b077abde0d66ab09e5b678acbb83d72" resname="side_by_side.draft_creation.reason.provider_not_configured">
+        <source>The translation service is not configured correctly. Contact your administrator.</source>
+        <target state="translated">Le service de traduction n’est pas configuré correctement. Contactez votre administrateur.</target>
+        <note>key: side_by_side.draft_creation.reason.provider_not_configured</note>
+      </trans-unit>
+      <trans-unit id="f71185a88f94a20e4dc774674661a2c11c3fdcba" resname="side_by_side.draft_creation.reason.provider_quota_exceeded">
+        <source>The translation service quota has been used up. Contact your administrator to check the provider plan.</source>
+        <target state="translated">Le quota du service de traduction est épuisé. Contactez votre administrateur pour vérifier l’offre du fournisseur.</target>
+        <note>key: side_by_side.draft_creation.reason.provider_quota_exceeded</note>
+      </trans-unit>
+      <trans-unit id="7d39c4062f9bd6c27d9d2834a10784e0f13f4044" resname="side_by_side.draft_creation.reason.review_already_exists">
+        <source>An automatic translation for this language combination already exists and is awaiting review.</source>
+        <target state="translated">Une traduction automatique existe déjà pour cette combinaison de langues et attend une relecture.</target>
+        <note>key: side_by_side.draft_creation.reason.review_already_exists</note>
+      </trans-unit>
+      <trans-unit id="0d3741e2d90491332c3733d96d2e7ec19131df25" resname="side_by_side.draft_creation.reason.service_unavailable">
+        <source>The translation service is currently unavailable. Try again later or contact your administrator.</source>
+        <target state="translated">Le service de traduction est actuellement indisponible. Réessayez plus tard ou contactez votre administrateur.</target>
+        <note>key: side_by_side.draft_creation.reason.service_unavailable</note>
+      </trans-unit>
+      <trans-unit id="e29108fe5ae858724b8c314fa6eebf00b7025329" resname="side_by_side.draft_creation.reason.source_translation_missing">
+        <source>The content has no translation in the selected source language.</source>
+        <target state="translated">Le contenu n’a pas de traduction dans la langue source sélectionnée.</target>
+        <note>key: side_by_side.draft_creation.reason.source_translation_missing</note>
+      </trans-unit>
+      <trans-unit id="fdb76f9d02cd5cdb56ed1afcc008ce1851b950c6" resname="side_by_side.draft_creation.reason.unexpected">
+        <source>An unexpected error occurred while creating the automatic translation. Try again or contact your administrator.</source>
+        <target state="translated">Une erreur inattendue est survenue lors de la création de la traduction automatique. Réessayez ou contactez votre administrateur.</target>
+        <note>key: side_by_side.draft_creation.reason.unexpected</note>
+      </trans-unit>
+      <trans-unit id="799f8d11a4c437dc990c0a49af69c7851cec5e09" resname="side_by_side.draft_creation.reason.user_deleted">
+        <source>The user who ran the job no longer exists. Retry the job to run it as yourself.</source>
+        <target state="translated">L’utilisateur ayant lancé la tâche n’existe plus. Relancez la tâche pour l’exécuter en votre nom.</target>
+        <note>key: side_by_side.draft_creation.reason.user_deleted</note>
+      </trans-unit>
+      <trans-unit id="d4198688b78c95eafaa0a784cbc539789ac4eba3" resname="side_by_side.expand_source_language">
+        <source>Expand source language</source>
+        <target state="translated">Développer la langue source</target>
+        <note>key: side_by_side.expand_source_language</note>
+      </trans-unit>
+      <trans-unit id="dee876d31d6797382c32c367b686d909077946c1" resname="side_by_side.modal.submit">
+        <source>Open side-by-side</source>
+        <target state="translated">Ouvrir côte à côte</target>
+        <note>key: side_by_side.modal.submit</note>
+      </trans-unit>
+      <trans-unit id="e0828263ae8e7d59bc1bc922735f6191abc0584b" resname="side_by_side.modal.warning.draft_exists">
+        <source>There is already one draft for selected target language. You can either edit any of your existing draft(s) in the Versions tab or add a new one.</source>
+        <target state="translated">Il existe déjà un brouillon pour la langue cible sélectionnée. Vous pouvez modifier un brouillon existant dans l’onglet Versions ou en ajouter un nouveau.</target>
+        <note>key: side_by_side.modal.warning.draft_exists</note>
+      </trans-unit>
+      <trans-unit id="3734fc013b22e84da7002a9983735014d626ae5e" resname="side_by_side.review_status_actions.accept">
+        <source>Accept</source>
+        <target state="translated">Accepter</target>
+        <note>key: side_by_side.review_status_actions.accept</note>
+      </trans-unit>
+      <trans-unit id="1aec7ae700a862659d2eb0bef147cf46438c3a94" resname="side_by_side.review_status_actions.error">
+        <source>Review status could not be updated.</source>
+        <target state="translated">Le statut de relecture n’a pas pu être mis à jour.</target>
+        <note>key: side_by_side.review_status_actions.error</note>
+      </trans-unit>
+      <trans-unit id="7b2b1092a2f49c65780b9aacc7f0ea47ad905a3f" resname="side_by_side.review_status_actions.reject">
+        <source>Reject</source>
+        <target state="translated">Rejeter</target>
+        <note>key: side_by_side.review_status_actions.reject</note>
+      </trans-unit>
+      <trans-unit id="76f0d3ab2f40866c2badd7089c3561b578274217" resname="side_by_side.review_status_actions.snackbar.label">
+        <source>Review:</source>
+        <target state="translated">Relecture :</target>
+        <note>key: side_by_side.review_status_actions.snackbar.label</note>
+      </trans-unit>
+      <trans-unit id="62529c29c7f365f0de8c3f4af5b8fa008df1b843" resname="side_by_side.source_language">
+        <source>Source language</source>
+        <target state="translated">Langue source</target>
+        <note>key: side_by_side.source_language</note>
+      </trans-unit>
+      <trans-unit id="5ea66792d6f90eba50c998159310123b1cc26746" resname="side_by_side.sync_scrolling">
+        <source>Sync scrolling between both panels.</source>
+        <target state="translated">Synchroniser le défilement entre les deux panneaux.</target>
+        <note>key: side_by_side.sync_scrolling</note>
+      </trans-unit>
+      <trans-unit id="12983073579e40ab0c0b50db6f39ec72d330ff74" resname="side_by_side.target_language">
+        <source>Target language</source>
+        <target state="translated">Langue cible</target>
+        <note>key: side_by_side.target_language</note>
+      </trans-unit>
+      <trans-unit id="86090bc03e2253b32ff54eedc799657a7d6f52f2" resname="side_by_side.title">
+        <source>Side-by-side translation page title</source>
+        <target state="translated">Titre de la page de traduction côte à côte</target>
+        <note>key: side_by_side.title</note>
+      </trans-unit>
+      <trans-unit id="92f49fe454e3abe698370ee64dae8c95dc5ce547" resname="user.settings.always_use_automatic_translation.description">
+        <source>Automatic translation for new items</source>
+        <target state="translated">Traduction automatique pour les nouveaux éléments</target>
+        <note>key: user.settings.always_use_automatic_translation.description</note>
+      </trans-unit>
+      <trans-unit id="468afc35bb6a57307199f080fa48eccf4dbc543b" resname="user.settings.always_use_automatic_translation.help.no_providers">
+        <source>No configured translation providers found.</source>
+        <target state="translated">Aucun fournisseur de traduction configuré trouvé.</target>
+        <note>key: user.settings.always_use_automatic_translation.help.no_providers</note>
+      </trans-unit>
+      <trans-unit id="75ba2b135e03bfbd19ca205ae11b950b9229802e" resname="user.settings.always_use_automatic_translation.name">
+        <source>Always use automatic translation</source>
+        <target state="translated">Toujours utiliser la traduction automatique</target>
+        <note>key: user.settings.always_use_automatic_translation.name</note>
+      </trans-unit>
+      <trans-unit id="f877549562ef34383b360842bc24c5d6191b0ea7" resname="user.settings.always_use_automatic_translation.value.disabled">
+        <source>Disabled</source>
+        <target state="translated">Désactivé</target>
+        <note>key: user.settings.always_use_automatic_translation.value.disabled</note>
+      </trans-unit>
+      <trans-unit id="bf0f9be6894487edcb527c1b5651cae5b62020f4" resname="user.settings.always_use_automatic_translation.value.enabled">
+        <source>Enabled</source>
+        <target state="translated">Activé</target>
+        <note>key: user.settings.always_use_automatic_translation.value.enabled</note>
+      </trans-unit>
+      <trans-unit id="c176ba8491a336a213de40aec020a5f67de44192" resname="user.settings.side_by_side_column_order.description">
+        <source>Side-by-side layout</source>
+        <target state="translated">Disposition côte à côte</target>
+        <note>key: user.settings.side_by_side_column_order.description</note>
+      </trans-unit>
+      <trans-unit id="29987a4174a9aefe3a7ca56ae67708198c038a7e" resname="user.settings.side_by_side_column_order.help">
+        <source>When target is on the right, you cannot hide source</source>
+        <target state="translated">Quand la langue cible est à droite, vous ne pouvez pas masquer la source</target>
+        <note>key: user.settings.side_by_side_column_order.help</note>
+      </trans-unit>
+      <trans-unit id="2b5968ce74f58d797e71bdcdb36323d2d4e9471f" resname="user.settings.side_by_side_column_order.name">
+        <source>Side-by-side translation columns</source>
+        <target state="translated">Colonnes de traduction côte à côte</target>
+        <note>key: user.settings.side_by_side_column_order.name</note>
+      </trans-unit>
+      <trans-unit id="d8f5534e0146d02440ce6a3b76ac7342970585f5" resname="user.settings.side_by_side_column_order.option.default_suffix">
+        <source>(default)</source>
+        <target state="translated">(par défaut)</target>
+        <note>key: user.settings.side_by_side_column_order.option.default_suffix</note>
+      </trans-unit>
+      <trans-unit id="70fdb9ea9c6c26f7e5159adc3a113972b48e02d8" resname="user.settings.side_by_side_column_order.option.source_left">
+        <source>Target language on the left</source>
+        <target state="translated">Langue cible à gauche</target>
+        <note>key: user.settings.side_by_side_column_order.option.source_left</note>
+      </trans-unit>
+      <trans-unit id="87e2792f462dc92cd7af8605fd1c7af9440e286a" resname="user.settings.side_by_side_column_order.option.source_right">
+        <source>Target language on the right</source>
+        <target state="translated">Langue cible à droite</target>
+        <note>key: user.settings.side_by_side_column_order.option.source_right</note>
+      </trans-unit>
+      <trans-unit id="2b256f90d0d9936755ce221fb613b6f8991c5f9c" resname="versions_tab.column.translation_status">
+        <source>Translation status</source>
+        <target state="translated">Statut de la traduction</target>
+        <note>key: versions_tab.column.translation_status</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

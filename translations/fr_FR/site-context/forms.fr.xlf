@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="2cdac09cf63474ce926e27c3e063428653cd01be" resname="role.policy.brand_context">
+        <source>Brand Context</source>
+        <target state="translated">Contexte de marque</target>
+        <note>key: role.policy.brand_context</note>
+      </trans-unit>
+      <trans-unit id="8e26efc4520730ff79b5c8f15123e47605d570e3" resname="role.policy.brand_context.all_functions">
+        <source>Brand Context / All functions</source>
+        <target state="translated">Contexte de marque / Toutes les fonctions</target>
+        <note>key: role.policy.brand_context.all_functions</note>
+      </trans-unit>
+      <trans-unit id="6d58dab8ce406a6c68c78ba48b22627852929cd7" resname="role.policy.brand_context.assign">
+        <source>Brand Context / Assign</source>
+        <target state="translated">Contexte de marque / Attribuer</target>
+        <note>key: role.policy.brand_context.assign</note>
+      </trans-unit>
+      <trans-unit id="4e6006fda163433dafe2c09eb586ca73388c410e" resname="role.policy.brand_context.create">
+        <source>Brand Context / Create</source>
+        <target state="translated">Contexte de marque / Créer</target>
+        <note>key: role.policy.brand_context.create</note>
+      </trans-unit>
+      <trans-unit id="c0500cbd4180f9c9ab828416e3652827f232ca3b" resname="role.policy.brand_context.delete">
+        <source>Brand Context / Delete</source>
+        <target state="translated">Contexte de marque / Supprimer</target>
+        <note>key: role.policy.brand_context.delete</note>
+      </trans-unit>
+      <trans-unit id="e025bef841b3918c1faf9d9847c4b5f7cb4b58a8" resname="role.policy.brand_context.edit">
+        <source>Brand Context / Edit</source>
+        <target state="translated">Contexte de marque / Modifier</target>
+        <note>key: role.policy.brand_context.edit</note>
+      </trans-unit>
+      <trans-unit id="0a687e05014231fc3126ff9479a073d6cf35be5e" resname="role.policy.brand_context.view">
+        <source>Brand Context / View</source>
+        <target state="translated">Contexte de marque / Voir</target>
+        <note>key: role.policy.brand_context.view</note>
+      </trans-unit>
+      <trans-unit id="30627681db8b18f803032b63194b0057af919e79" resname="role.policy.brand_context_attributes_config">
+        <source>Brand Context Attributes Configuration</source>
+        <target state="translated">Configuration des attributs du contexte de marque</target>
+        <note>key: role.policy.brand_context_attributes_config</note>
+      </trans-unit>
+      <trans-unit id="0f828395d74509f83565c53f6fb984ca7b23bfae" resname="role.policy.brand_context_attributes_config.all_functions">
+        <source>Brand Context Attributes Configuration / All functions</source>
+        <target state="translated">Configuration des attributs du contexte de marque / Toutes les fonctions</target>
+        <note>key: role.policy.brand_context_attributes_config.all_functions</note>
+      </trans-unit>
+      <trans-unit id="c11556e6fd5665097ed39930dbf5ee54b2ec9fe8" resname="role.policy.brand_context_attributes_config.manage">
+        <source>Brand Context Attributes Configuration / Manage</source>
+        <target state="translated">Configuration des attributs du contexte de marque / Gérer</target>
+        <note>key: role.policy.brand_context_attributes_config.manage</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

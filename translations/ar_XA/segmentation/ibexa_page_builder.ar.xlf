@@ -11,34 +11,69 @@
         <target state="translated">إضافة</target>
         <note>key: block.segmentation.add</note>
       </trans-unit>
+      <trans-unit id="20d00fa5c905bd1860e8da4e58e613b174a4fe26" resname="block.segmentation.label.audiences">
+        <source>Audiences</source>
+        <target state="translated">الجماهير</target>
+        <note>key: block.segmentation.label.audiences</note>
+      </trans-unit>
       <trans-unit id="bf38870aa8602b40015c50f7aae9f39a8a580dcb" resname="block.segmentation.label.content">
         <source>Content</source>
         <target state="translated">المحتوى</target>
         <note>key: block.segmentation.label.content</note>
       </trans-unit>
-      <trans-unit id="bdba43b4f6baeaefc73246f1933e3c7332444115" resname="block.segmentation.label.segment">
-        <source>Segment</source>
-        <target state="translated">شريحة</target>
-        <note>key: block.segmentation.label.segment</note>
+      <trans-unit id="02441c3351640ae4bfd1c9e1f27eae0d93f3d007" resname="block.segmentation.select_content">
+        <source>Select content</source>
+        <target state="translated">اختر عنصر المحتوى</target>
+        <note>key: block.segmentation.select_content</note>
+      </trans-unit>
+      <trans-unit id="896de2d885999eb584dcda4f251f5ce6f866dde9" resname="config_form.widgets.segmentation.content_map.empty.additional_info">
+        <source>If a user belongs to multiple audiences, the first match wins.</source>
+        <target state="translated">إذا كان المستخدم ينتمي إلى عدة جماهير، يتم اختيار أول تطابق.</target>
+        <note>key: config_form.widgets.segmentation.content_map.empty.additional_info</note>
+      </trans-unit>
+      <trans-unit id="2c05fbc194e35fac96700b743c4ee74b124811c0" resname="config_form.widgets.segmentation.content_map.empty.info">
+        <source>Each variant targets specific audiences.</source>
+        <target state="translated">كل متغيِّر يستهدف جماهير محددة.</target>
+        <note>key: config_form.widgets.segmentation.content_map.empty.info</note>
+      </trans-unit>
+      <trans-unit id="b39af66659fd0af6049ae68f3ed28d16ba64a0c5" resname="config_form.widgets.segmentation.content_map.list.info">
+        <source>Each variant targets specific audiences. If a user belongs to multiple audiences, the first match wins.</source>
+        <target state="translated">كل متغيِّر يستهدف جماهير محددة. إذا كان المستخدم ينتمي إلى عدة جماهير، يتم اختيار أول تطابق.</target>
+        <note>key: config_form.widgets.segmentation.content_map.list.info</note>
+      </trans-unit>
+      <trans-unit id="10953b11cb6f1958234afc24c98827f385cdad60" resname="config_form.widgets.segmentation.content_map.set_up">
+        <source>Set up content variations</source>
+        <target state="translated">إعداد متغيِّرات المحتوى</target>
+        <note>key: config_form.widgets.segmentation.content_map.set_up</note>
+      </trans-unit>
+      <trans-unit id="ef318a8db0a43ee17046bc0f397e02a768c48445" resname="config_form.widgets.segmentation.default_content.empty.additional_info">
+        <source>Optional. If not selected, the block appears empty to all other audiences.</source>
+        <target state="translated">اختياري. إذا لم يتم تحديده، سيظهر المربع فارغًا لجميع الجماهير الأخرى.</target>
+        <note>key: config_form.widgets.segmentation.default_content.empty.additional_info</note>
+      </trans-unit>
+      <trans-unit id="4da9832e553b5b42afb283ba7e33544204c6922a" resname="config_form.widgets.segmentation.default_content.empty.info">
+        <source>Visible to all other audiences.</source>
+        <target state="translated">مرئي لجميع الجماهير الأخرى.</target>
+        <note>key: config_form.widgets.segmentation.default_content.empty.info</note>
+      </trans-unit>
+      <trans-unit id="0ce55c75e7e95d4b0b96ec03a09e481554308de9" resname="config_form.widgets.segmentation.embed_preview.change">
+        <source>Change</source>
+        <target state="translated">تغيير</target>
+        <note>key: config_form.widgets.segmentation.embed_preview.change</note>
+      </trans-unit>
+      <trans-unit id="196e61de123edc69789cc83154bb7e8a2ccbdab1" resname="config_form.widgets.segmentation.embed_preview.delete">
+        <source>Delete</source>
+        <target state="translated">حذف/إزالة/إلغاء</target>
+        <note>key: config_form.widgets.segmentation.embed_preview.delete</note>
       </trans-unit>
       <trans-unit id="3b19f63d1cb2b66e98542149bf055772eca3fd3d" resname="config_form.widgets.segmentation.udw.title">
         <source>Select content</source>
         <target state="translated">اختر عنصر المحتوى</target>
         <note>key: config_form.widgets.segmentation.udw.title</note>
       </trans-unit>
-      <trans-unit id="5002c27750f5445bb77859990aeeac8b9a6538e1" resname="segments.config_panel.more_button">
-        <source>More</source>
-        <target state="translated">المزيد</target>
-        <note>key: segments.config_panel.more_button</note>
-      </trans-unit>
-      <trans-unit id="dc92ad9147001702dc7997c3615d4ee244a943c4" resname="segments.config_panel.none_option.label">
-        <source>None</source>
-        <target state="translated">لا يوجد</target>
-        <note>key: segments.config_panel.none_option.label</note>
-      </trans-unit>
       <trans-unit id="0d02f7c061f6d2fb3c38bad4b43ba4035486a0e6" resname="segments.config_panel.title">
-        <source>Segments</source>
-        <target state="translated">شرائح</target>
+        <source>Audiences</source>
+        <target state="translated">الجماهير</target>
         <note>key: segments.config_panel.title</note>
       </trans-unit>
       <trans-unit id="5b8a9a5fceb4991b77b50983c34df8a18a900a09" resname="select_location.error">
@@ -46,9 +81,14 @@
         <target state="translated">تعذر العثور على مواضع فرعية بالمعرف %idList%</target>
         <note>key: select_location.error</note>
       </trans-unit>
+      <trans-unit id="cd03c07c04b218c25e06dc0ca098c782a099cf64" resname="select_location.preview.error">
+        <source>Cannot load image preview</source>
+        <target state="translated">تعذّر تحميل معاينة الصورة</target>
+        <note>key: select_location.preview.error</note>
+      </trans-unit>
       <trans-unit id="9822444f9678d810cd6d3076721a7b9bcd124737" resname="targeted_content_map.no_configuration">
-        <source>No segments defined. Create Segments in the Admin panel to use this block.</source>
-        <target state="translated">لم يتم تعريف أي شرائح. أنشئ شرائح في لوحة الإدارة لاستخدام هذه الكتلة.</target>
+        <source>No audiences defined. Create Audiences in the Admin panel to use this block.</source>
+        <target state="translated">لم يتم تعريف جماهير. أنشئ الجماهير في لوحة الإدارة لاستخدام هذا المربع.</target>
         <note>key: targeted_content_map.no_configuration</note>
       </trans-unit>
       <trans-unit id="f6dfd4604427f5b09f138435994b17c79b32083c" resname="visibility.action_btn.close">
@@ -56,10 +96,75 @@
         <target state="translated">حفظ وإغلاق</target>
         <note>key: visibility.action_btn.close</note>
       </trans-unit>
+      <trans-unit id="77e9deb136e216f8be2f0c899c0471e92bd54033" resname="visibility.action_btn.discard">
+        <source>Discard</source>
+        <target state="translated">تجاهل</target>
+        <note>key: visibility.action_btn.discard</note>
+      </trans-unit>
       <trans-unit id="4b70ae03eb9f3d1a03af779f706a9c4a22cc12b5" resname="visibility.action_btn.title">
         <source>Visibility</source>
         <target state="translated">إمكانية الظهور</target>
         <note>key: visibility.action_btn.title</note>
+      </trans-unit>
+      <trans-unit id="2ea0759ffa0a33bea6abf1500d49f3a5f99b0a03" resname="visibility.audience_option.anonymous">
+        <source>Anonymous user (Default)</source>
+        <target state="translated">مستخدم مجهول (افتراضي)</target>
+        <note>key: visibility.audience_option.anonymous</note>
+      </trans-unit>
+      <trans-unit id="b34d889692b3f59cd1f0e57914d4a5ad4c0c5c2e" resname="visibility.audience_option.defined">
+        <source>Defined</source>
+        <target state="translated">مُعرَّف</target>
+        <note>key: visibility.audience_option.defined</note>
+      </trans-unit>
+      <trans-unit id="2c0006238af828f367108212a67de73097409953" resname="visibility.table.audience">
+        <source>Audience</source>
+        <target state="translated">الجمهور</target>
+        <note>key: visibility.table.audience</note>
+      </trans-unit>
+      <trans-unit id="4be044234b4c7b028ea8b0a65dfaa3b69f6fe009" resname="visibility.table.author">
+        <source>Author</source>
+        <target state="translated">المؤلف</target>
+        <note>key: visibility.table.author</note>
+      </trans-unit>
+      <trans-unit id="7ec9171a4307220f3737a8501fac0ecfd26181d0" resname="visibility.table.blocks">
+        <source>Blocks</source>
+        <target state="translated">المربعات</target>
+        <note>key: visibility.table.blocks</note>
+      </trans-unit>
+      <trans-unit id="954b38bd4fad1918b906f7f0e3e47ab2b3f263eb" resname="visibility.table.empty">
+        <source>No audiences match selected criteria.</source>
+        <target state="translated">لا توجد جماهير تطابق المعايير المحددة.</target>
+        <note>key: visibility.table.empty</note>
+      </trans-unit>
+      <trans-unit id="da2916bcb94ea01b5174df32ee528120165b39e0" resname="visibility.table.group">
+        <source>Group</source>
+        <target state="translated">مجموعة</target>
+        <note>key: visibility.table.group</note>
+      </trans-unit>
+      <trans-unit id="9c4db9d5358de5e584f7d526c39224e1b9e53a79" resname="visibility.table.size">
+        <source>Size</source>
+        <target state="translated">الحجم</target>
+        <note>key: visibility.table.size</note>
+      </trans-unit>
+      <trans-unit id="d25e5ce69c49fac1f3f7f79d05b583338de74a86" resname="visibility.table.tags">
+        <source>Tags</source>
+        <target state="translated">الوسوم</target>
+        <note>key: visibility.table.tags</note>
+      </trans-unit>
+      <trans-unit id="59c03869e23c09761bd972f4e05c090b21ac9741" resname="visibility.table.updated">
+        <source>Updated</source>
+        <target state="translated">تم التحديث</target>
+        <note>key: visibility.table.updated</note>
+      </trans-unit>
+      <trans-unit id="d67f30614a127a2b0b3b7dc0a97874aef57c18f5" resname="visibility.view_as">
+        <source>View as %name%</source>
+        <target state="translated">عرض كـ %name%</target>
+        <note>key: visibility.view_as</note>
+      </trans-unit>
+      <trans-unit id="9b3579b908d126fbbd73994b27e596366413b402" resname="visibility.view_as.clear">
+        <source>Clear</source>
+        <target state="translated">مسح</target>
+        <note>key: visibility.view_as.clear</note>
       </trans-unit>
     </body>
   </file>

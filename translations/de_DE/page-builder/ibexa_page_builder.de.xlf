@@ -21,6 +21,11 @@
         <target state="translated">Einstellungen der Publikationszeit für Inhalte</target>
         <note>key: airtime_popup.title</note>
       </trans-unit>
+      <trans-unit id="39367f37297726400e950cf34cb15cbd3f941e08" resname="block.attribute.invalid">
+        <source>%name% is invalid</source>
+        <target state="translated">%name% ist ungültig</target>
+        <note>key: block.attribute.invalid</note>
+      </trans-unit>
       <trans-unit id="02e961b3df3878793a33a6ed347a20567ef1a12f" resname="block.cannot_update">
         <source>Cannot update blocks preview</source>
         <target state="translated">Vorschau der Blöcke kann nicht aktualisiert werden</target>
@@ -96,6 +101,21 @@
         <target state="translated">Dieser Block ist ausgeschaltet</target>
         <note>key: block.unavailable.tooltip</note>
       </trans-unit>
+      <trans-unit id="699fba2d05ea2a8fa87964a2a0ad005e08b70559" resname="block.unknown.type">
+        <source>Unknown block type: %type% (block name: %name%)</source>
+        <target state="translated">Unbekannter Blocktyp: %type% (Blockname: %name%)</target>
+        <note>key: block.unknown.type</note>
+      </trans-unit>
+      <trans-unit id="3fab1811afa80be591726af7c30a0fdddedeb8a0" resname="block_categories.label">
+        <source>Block categories</source>
+        <target state="translated">Blockkategorien</target>
+        <note>key: block_categories.label</note>
+      </trans-unit>
+      <trans-unit id="1dc98e89f299b2d62a202efd5f7af8abe0eb887c" resname="block_filter.no_results">
+        <source>No results found for "%query%"</source>
+        <target state="translated">Keine Ergebnisse für „%query%“ gefunden</target>
+        <note>key: block_filter.no_results</note>
+      </trans-unit>
       <trans-unit id="27557cc8101e53aa465cdb6d32850673a348e953" resname="block_filter.placeholder">
         <source>Search...</source>
         <target state="translated">Suche ...</target>
@@ -136,9 +156,14 @@
         <target state="translated">Inhalt auswählen</target>
         <note>key: config_form.widgets.schedule.udw.title</note>
       </trans-unit>
+      <trans-unit id="c10203f39abb1a16061affd65843605c3df7b880" resname="config_panel.fields_notice">
+        <source>Changes will be applied when the draft is saved.</source>
+        <target state="translated">Änderungen werden übernommen, wenn der Entwurf gespeichert wird.</target>
+        <note>key: config_panel.fields_notice</note>
+      </trans-unit>
       <trans-unit id="a9aa3e78a3043fde0dfe4b2a53704481c8258251" resname="config_panel.save_and_close">
-        <source>Save and close</source>
-        <target state="translated">Speichern und schließen</target>
+        <source>Submit</source>
+        <target state="translated">Absenden</target>
         <note>key: config_panel.save_and_close</note>
       </trans-unit>
       <trans-unit id="5a88a93c8b1cd819dc183fcd3b252b24acbe487b" resname="config_popup.close.label">
@@ -181,6 +206,46 @@
         <target state="translated">Einige Blöcke sind nicht konfiguriert</target>
         <note>key: fieldtype.landing_page.missing_proper_configuration.error.message</note>
       </trans-unit>
+      <trans-unit id="32c9f8047469bc860017623b621f5afa62088fc3" resname="headless_not_configured.close">
+        <source>Close</source>
+        <target state="translated">Schließen</target>
+        <note>key: headless_not_configured.close</note>
+      </trans-unit>
+      <trans-unit id="6a894222312163296eea7df474d5cd5265da7531" resname="headless_not_configured.cta.configure">
+        <source>Configure frontend</source>
+        <target state="translated">Frontend konfigurieren</target>
+        <note>key: headless_not_configured.cta.configure</note>
+      </trans-unit>
+      <trans-unit id="745eeff2b9b48fa73c131dfb32490185e8115d31" resname="headless_not_configured.cta.guide">
+        <source>View frontend configuration guide</source>
+        <target state="translated">Frontend-Konfigurationsanleitung anzeigen</target>
+        <note>key: headless_not_configured.cta.guide</note>
+      </trans-unit>
+      <trans-unit id="a4c6d65cbd355bf84f53ac5a89dfc25940243147" resname="headless_not_configured.description">
+        <source>Headless Mode requires a configured frontend before you can start creating and previewing pages.</source>
+        <target state="translated">Der Headless-Modus erfordert ein konfiguriertes Frontend, bevor Sie Seiten erstellen und ansehen können.</target>
+        <note>key: headless_not_configured.description</note>
+      </trans-unit>
+      <trans-unit id="63a91af566bc9ffffc2f92aef04dcf57553f9bc0" resname="headless_not_configured.help.link">
+        <source>Go to documentation</source>
+        <target state="translated">Zur Dokumentation</target>
+        <note>key: headless_not_configured.help.link</note>
+      </trans-unit>
+      <trans-unit id="170feedff75f05d36752b105bf66f3bec312ad01" resname="headless_not_configured.help.title">
+        <source>Need help?</source>
+        <target state="translated">Brauchen Sie Hilfe?</target>
+        <note>key: headless_not_configured.help.title</note>
+      </trans-unit>
+      <trans-unit id="e68d92defdbc2c556f825ef237e9ded55e752da4" resname="headless_not_configured.image_alt">
+        <source>Illustration of a page layout with an empty content area, next to code and link cards</source>
+        <target state="translated">Abbildung eines Seitenlayouts mit leerem Inhaltsbereich, daneben Code- und Link-Karten</target>
+        <note>key: headless_not_configured.image_alt</note>
+      </trans-unit>
+      <trans-unit id="d1a1b28736ffd2f3dfdd5123b8858daef2a1dbc0" resname="headless_not_configured.title">
+        <source>Connect your frontend to get started</source>
+        <target state="translated">Verbinden Sie Ihr Frontend, um zu starten</target>
+        <note>key: headless_not_configured.title</note>
+      </trans-unit>
       <trans-unit id="39e5be1a5ad879d51619ff58db63c7c727eadfc7" resname="layout_selector.create.select.label">
         <source>Select</source>
         <target state="translated">Auswählen</target>
@@ -222,9 +287,14 @@
         <note>key: layout_selector.switch.title</note>
       </trans-unit>
       <trans-unit id="71c903ad87f59b59b56f8275b47d53204d3632b8" resname="layout_selector.warning.message">
-        <source>Switching layout saves the current Page draft</source>
-        <target state="translated">Wechseln des Layouts speichert den aktuellen Seitenentwurf</target>
+        <source>Switching layout saves the current Page draft.</source>
+        <target state="translated">Wechseln des Layouts speichert den aktuellen Seitenentwurf.</target>
         <note>key: layout_selector.warning.message</note>
+      </trans-unit>
+      <trans-unit id="16a7f24d9392baa7673d95eca25d348f43f99bb1" resname="notification.headless_unresponsive_preview">
+        <source>The preview did not respond in time. Please try again.</source>
+        <target state="translated">Die Vorschau hat nicht rechtzeitig reagiert. Bitte versuchen Sie es erneut.</target>
+        <note>key: notification.headless_unresponsive_preview</note>
       </trans-unit>
       <trans-unit id="df76ed2d59214595b7b9b002dce1f723892dcdf5" resname="notification.no_dropzone">
         <source>This page does not have a designed dropzone area for adding content</source>
@@ -235,6 +305,11 @@
         <source>There is no added zones in template</source>
         <target state="translated">In der Maske sind keine zusätzlichen Zonen vorhanden</target>
         <note>key: notification.no_zones_in_template</note>
+      </trans-unit>
+      <trans-unit id="6d695a3afea8191ac938fd472e2a0f0f2586dede" resname="notification.protocol_mismatch">
+        <source>The preview does not speak any Page Builder protocol version supported here (%versions%)</source>
+        <target state="translated">Die Vorschau unterstützt keine der hier verfügbaren Page Builder-Protokollversionen (%versions%)</target>
+        <note>key: notification.protocol_mismatch</note>
       </trans-unit>
       <trans-unit id="7d5253acadd8fd944c854356ca726325a5689ab7" resname="preview_block.iframe_load.error">
         <source>Cannot load block settings.</source>
@@ -305,6 +380,11 @@
         <source>Switch layout</source>
         <target state="translated">Layout wechseln</target>
         <note>key: switch_layout.label</note>
+      </trans-unit>
+      <trans-unit id="03ab92f49ae0e5e7246292edd64a46eb4d0230b2" resname="switch_layout.single_layout.label">
+        <source>Only one layout is available for this content type.</source>
+        <target state="translated">Für diesen Inhaltstyp ist nur ein Layout verfügbar.</target>
+        <note>key: switch_layout.single_layout.label</note>
       </trans-unit>
       <trans-unit id="737f5482b6104ace11a578a45c3cf2a185e2f8e8" resname="toolbox.structure.view">
         <source>Structure view</source>
