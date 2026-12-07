@@ -268,12 +268,12 @@
       </trans-unit>
       <trans-unit id="377d3477e140634ff3d66dd627fa05d41e5cd9d4" resname="side_by_side.create_request.failed.source_language">
         <source>Cannot create the translation: select a valid source language.</source>
-        <target state="translated">تعذر إنشاء الترجمة: اختر لغة مصدر صحيحة.</target>
+        <target state="translated">تعذر إنشاء الترجمة: اختر لغة مصدر صالحة.</target>
         <note>key: side_by_side.create_request.failed.source_language</note>
       </trans-unit>
       <trans-unit id="f7d95b229e93a68196742c414faaf6c4b60f8109" resname="side_by_side.create_request.failed.target_language">
         <source>Cannot create the translation: select a valid target language.</source>
-        <target state="translated">تعذر إنشاء الترجمة: اختر لغة هدف صحيحة.</target>
+        <target state="translated">تعذر إنشاء الترجمة: اختر لغة هدف صالحة.</target>
         <note>key: side_by_side.create_request.failed.target_language</note>
       </trans-unit>
       <trans-unit id="bed580bc2db69ba080bac82722afbde9cb778266" resname="side_by_side.create_request.failed.translation_not_found">
@@ -343,7 +343,7 @@
       </trans-unit>
       <trans-unit id="e0828263ae8e7d59bc1bc922735f6191abc0584b" resname="side_by_side.modal.warning.draft_exists">
         <source>There is already one draft for selected target language. You can either edit any of your existing draft(s) in the Versions tab or add a new one.</source>
-        <target state="translated">توجد بالفعل مسودة واحدة للغة الهدف المحددة. يمكنك تعديل أي من المسودات الموجودة في علامة تبويب الإصدارات أو إضافة مسودة جديدة.</target>
+        <target state="translated">توجد بالفعل مسودة للغة الهدف المحددة. يمكنك إما تعديل أيٍّ من مسوداتك الحالية في علامة التبويب "الإصدارات" أو إضافة مسودة جديدة.</target>
         <note>key: side_by_side.modal.warning.draft_exists</note>
       </trans-unit>
       <trans-unit id="3734fc013b22e84da7002a9983735014d626ae5e" resname="side_by_side.review_status_actions.accept">

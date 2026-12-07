@@ -888,7 +888,7 @@
       </trans-unit>
       <trans-unit id="55070f18abb2aa992e70f55e1f208827e6f6409d" resname="customer_group.no_customer_groups.list.notice">
         <source>You cannot delete the disabled customer groups, because they have assigned companies.</source>
-        <target state="translated">لا يمكنك حذف مجموعات العملاء المعطلة، لأنها تحتوي على شركات معينة.</target>
+        <target state="translated">لا يمكنك حذف مجموعات العملاء المعطلة، لأن لديها شركات مُعيَّنة إليها.</target>
         <note>key: customer_group.no_customer_groups.list.notice</note>
       </trans-unit>
       <trans-unit id="1c11b46762aa543bd404c8b44f05a8bf5f94d34e" resname="customer_group.no_search_results.action_text">

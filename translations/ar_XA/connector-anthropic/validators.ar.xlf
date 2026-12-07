@@ -8,7 +8,7 @@
     <body>
       <trans-unit id="121690be070e7aa8d2774831519c0cb26e6d3e36" resname="ibexa.connector_anthropic.action_configuration.max_tokens_validator">
         <source>Max tokens must be greater than 0 and equal or lower than 4096.</source>
-        <target state="translated">يجب أن يكون الحد الأقصى للرموز أكبر من 0 وأقل أو يساوي 4096.</target>
+        <target state="translated">يجب أن يكون الحد الأقصى للرموز المميزة أكبر من 0 وأقل من أو يساوي 4096.</target>
         <note>key: ibexa.connector_anthropic.action_configuration.max_tokens_validator</note>
       </trans-unit>
       <trans-unit id="d623cd4668a0d613de174b7408f7d3b3c9757e2b" resname="ibexa.connector_anthropic.action_configuration.temperature_validator">

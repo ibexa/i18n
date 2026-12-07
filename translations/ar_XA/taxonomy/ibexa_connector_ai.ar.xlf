@@ -8,7 +8,7 @@
     <body>
       <trans-unit id="e81ac7e8450452a2aa3787b8ca5cf6f3e093d798" resname="ibexa.action_configuration.text_to_taxonomy.embedding_max_tokens">
         <source>Maximum tokens sent for embeddings</source>
-        <target state="translated">الحد الأقصى لعدد الرموز المرسلة للتضمين</target>
+        <target state="translated">الحد الأقصى لعدد الرموز المميزة المرسلة للتضمين</target>
         <note>key: ibexa.action_configuration.text_to_taxonomy.embedding_max_tokens</note>
       </trans-unit>
       <trans-unit id="babd600db886d14e161f8bccabc6e8fabe5840bf" resname="ibexa.action_configuration.text_to_taxonomy.suggested_taxonomies_limit">
