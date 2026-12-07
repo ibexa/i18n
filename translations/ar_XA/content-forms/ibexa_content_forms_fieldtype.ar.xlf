@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="0245eebf28779a38e0e2d072dfe6a288625b2c52" resname="content.field_type.binary_base.file">
+        <source>File</source>
+        <target state="translated">ملف</target>
+        <note>key: content.field_type.binary_base.file</note>
+      </trans-unit>
+      <trans-unit id="1bd4c3b865897e29623c2b4d3a42d4fc1df85c9f" resname="content.field_type.binary_base.remove">
+        <source>Remove</source>
+        <target state="translated">إزالة</target>
+        <note>key: content.field_type.binary_base.remove</note>
+      </trans-unit>
+      <trans-unit id="17ad0f9fefecf8d033a72248020daadb6c0d03bb" resname="content.field_type.ibexa_author.email">
+        <source>Email</source>
+        <target state="translated">البريد الإلكتروني</target>
+        <note>key: content.field_type.ibexa_author.email</note>
+      </trans-unit>
+      <trans-unit id="55a6c7fb0666f4245ff4ef4e482ac5167cb6dc1a" resname="content.field_type.ibexa_author.name">
+        <source>Name</source>
+        <target state="translated">الاسم</target>
+        <note>key: content.field_type.ibexa_author.name</note>
+      </trans-unit>
+      <trans-unit id="8dc19fb3f609bdbb1a7a502c7d8507e0f21b7bfd" resname="content.field_type.ibexa_gmap_location.address">
+        <source>Address</source>
+        <target state="translated">العنوان البريدي</target>
+        <note>key: content.field_type.ibexa_gmap_location.address</note>
+      </trans-unit>
+      <trans-unit id="af0e2306228515835fded31d13ff557e6455dd35" resname="content.field_type.ibexa_gmap_location.latitude">
+        <source>Latitude</source>
+        <target state="translated">خط العرض</target>
+        <note>key: content.field_type.ibexa_gmap_location.latitude</note>
+      </trans-unit>
+      <trans-unit id="ddecfb3d270a2040a0b93f7b4a6a5ea6e01b8467" resname="content.field_type.ibexa_gmap_location.longitude">
+        <source>Longitude</source>
+        <target state="translated">خط الطول</target>
+        <note>key: content.field_type.ibexa_gmap_location.longitude</note>
+      </trans-unit>
+      <trans-unit id="cbe65c29c103d30311c84c4dad3b66fcef0d4814" resname="content.field_type.ibexa_image.alternative_text">
+        <source>Alternative text</source>
+        <target state="translated">نص بديل</target>
+        <note>key: content.field_type.ibexa_image.alternative_text</note>
+      </trans-unit>
+      <trans-unit id="3a38d9e65e1ccab2fc0c35acb9cbc2b33416f90c" resname="content.field_type.ibexa_image_asset.alternative_text">
+        <source>Alternative text</source>
+        <target state="translated">نص بديل</target>
+        <note>key: content.field_type.ibexa_image_asset.alternative_text</note>
+      </trans-unit>
+      <trans-unit id="dbefe81d56e0dd1c24f429f195af4a3c735b71bb" resname="content.field_type.ibexa_media.autoplay">
+        <source>Autoplay</source>
+        <target state="translated">تشغيل تلقائي</target>
+        <note>key: content.field_type.ibexa_media.autoplay</note>
+      </trans-unit>
+      <trans-unit id="b360080de75c38752044949ac97cdfff93d17d72" resname="content.field_type.ibexa_media.display_controls">
+        <source>Display controls</source>
+        <target state="translated">عرض عناصر التحكم</target>
+        <note>key: content.field_type.ibexa_media.display_controls</note>
+      </trans-unit>
+      <trans-unit id="3c403b32242f0c2fd33f7943526c0b7aa967b235" resname="content.field_type.ibexa_media.height">
+        <source>Height</source>
+        <target state="translated">الارتفاع</target>
+        <note>key: content.field_type.ibexa_media.height</note>
+      </trans-unit>
+      <trans-unit id="81c44e76de8bedacd95e425daa21f23ec0ba27ae" resname="content.field_type.ibexa_media.loop">
+        <source>Loop</source>
+        <target state="translated">تشغيل متكرر</target>
+        <note>key: content.field_type.ibexa_media.loop</note>
+      </trans-unit>
+      <trans-unit id="f0a041fafa03bdd47c630c9817422fc8282d294b" resname="content.field_type.ibexa_media.width">
+        <source>Width</source>
+        <target state="translated">العرض</target>
+        <note>key: content.field_type.ibexa_media.width</note>
+      </trans-unit>
+      <trans-unit id="bb40f4f8f12b4311d202e02f4f1255bbb1a648a5" resname="content.field_type.ibexa_url.link">
+        <source>URL</source>
+        <target state="translated">الرابط</target>
+        <note>key: content.field_type.ibexa_url.link</note>
+      </trans-unit>
+      <trans-unit id="61a20bef775a49c8ae83b62ff8405eedbef9bfd9" resname="content.field_type.ibexa_url.text">
+        <source>Text</source>
+        <target state="translated">نص</target>
+        <note>key: content.field_type.ibexa_url.text</note>
+      </trans-unit>
+      <trans-unit id="28abea9a946fd6ca2fb27df5bfb1455b95543b98" resname="content.field_type.ibexa_user.email">
+        <source>Email</source>
+        <target state="translated">البريد الإلكتروني</target>
+        <note>key: content.field_type.ibexa_user.email</note>
+      </trans-unit>
+      <trans-unit id="85eba9a481a387a4b785938ba476ca2608dad677" resname="content.field_type.ibexa_user.enabled">
+        <source>Enabled</source>
+        <target state="translated">مفعل</target>
+        <note>key: content.field_type.ibexa_user.enabled</note>
+      </trans-unit>
+      <trans-unit id="2134bb8e6a45a5c98b65ae4a086f302067125a74" resname="content.field_type.ibexa_user.password">
+        <source>Password</source>
+        <target state="translated">كلمة المرور</target>
+        <note>key: content.field_type.ibexa_user.password</note>
+      </trans-unit>
+      <trans-unit id="ac91d11dfd14a88caa93c782669f1b947425b595" resname="content.field_type.ibexa_user.password_confirm">
+        <source>Confirm password</source>
+        <target state="translated">تأكيد كلمة المرور</target>
+        <note>key: content.field_type.ibexa_user.password_confirm</note>
+      </trans-unit>
+      <trans-unit id="38b71c7d239574a2d71cbcce371a662a414a1506" resname="content.field_type.ibexa_user.username">
+        <source>Username</source>
+        <target state="translated">اسم المستخدم</target>
+        <note>key: content.field_type.ibexa_user.username</note>
+      </trans-unit>
+      <trans-unit id="1d777459cd2f508bdb4676d48eaeee62e11d3009" resname="content_forms.relation.location_type">
+        <source>Select Starting Location</source>
+        <target state="translated">اختر موضع البدء</target>
+        <note>key: content_forms.relation.location_type</note>
+      </trans-unit>
+      <trans-unit id="76697f8a72ee770ea298bfc2dd8d5d8d3d6b1615" resname="content_forms.relation.location_type.browse">
+        <source>Browse</source>
+        <target state="translated">تصفح</target>
+        <note>key: content_forms.relation.location_type.browse</note>
+      </trans-unit>
+      <trans-unit id="4214a6b70c34472d3b23c1c7936aa7254f5a0372" resname="content_forms.relation.location_type.default">
+        <source>Default</source>
+        <target state="translated">افتراضي</target>
+        <note>key: content_forms.relation.location_type.default</note>
+      </trans-unit>
+      <trans-unit id="d0229bc36e84e27b95b3b41a8dd7fd29fe952f33" resname="content_forms.relation.location_type.self">
+        <source>Content location</source>
+        <target state="translated">موضع المحتوى</target>
+        <note>key: content_forms.relation.location_type.self</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
