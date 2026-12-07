@@ -23,7 +23,6 @@ packages[fieldtype-matrix]=vendor/ibexa/fieldtype-matrix/src/bundle/Resources/tr
 packages[activity-log]=vendor/ibexa/activity-log/src/bundle/Resources/translations
 packages[storefront]=vendor/ibexa/storefront/src/bundle/Resources/translations
 packages[connect]=vendor/ibexa/connect/src/bundle/Resources/translations
-packages[automated-translation]=vendor/ibexa/automated-translation/src/bundle/Resources/translations
 packages[fieldtype-richtext]=vendor/ibexa/fieldtype-richtext/src/bundle/Resources/translations
 packages[fieldtype-address]=vendor/ibexa/fieldtype-address/src/bundle/Resources/translations
 packages[connector-ai]=vendor/ibexa/connector-ai/src/bundle/Resources/translations
