@@ -13,7 +13,7 @@
       </trans-unit>
       <trans-unit id="ab252a2b69fb6f158ae38d8eb8c0d3e9d9a1635a" resname="airtime_popup.submit.btn">
         <source>Submit</source>
-        <target state="translated">إرسال</target>
+        <target state="translated">تقديم</target>
         <note>key: airtime_popup.submit.btn</note>
       </trans-unit>
       <trans-unit id="9717fa924c93123aa1f57b01a3e231670d690052" resname="airtime_popup.title">
@@ -136,9 +136,14 @@
         <target state="translated">اختر عنصر المحتوى</target>
         <note>key: config_form.widgets.schedule.udw.title</note>
       </trans-unit>
+      <trans-unit id="c10203f39abb1a16061affd65843605c3df7b880" resname="config_panel.fields_notice">
+        <source>Changes will be applied when the draft is saved.</source>
+        <target state="translated">سيتم تطبيق التغييرات عند حفظ المسودة.</target>
+        <note>key: config_panel.fields_notice</note>
+      </trans-unit>
       <trans-unit id="a9aa3e78a3043fde0dfe4b2a53704481c8258251" resname="config_panel.save_and_close">
-        <source>Save and close</source>
-        <target state="translated">حفظ وإغلاق</target>
+        <source>Submit</source>
+        <target state="translated">تقديم</target>
         <note>key: config_panel.save_and_close</note>
       </trans-unit>
       <trans-unit id="5a88a93c8b1cd819dc183fcd3b252b24acbe487b" resname="config_popup.close.label">
@@ -213,7 +218,7 @@
       </trans-unit>
       <trans-unit id="4a825e3c6cecb70c8488d232e887a76396c53022" resname="layout_selector.switch.confirm.label">
         <source>Submit</source>
-        <target state="translated">إرسال</target>
+        <target state="translated">تقديم</target>
         <note>key: layout_selector.switch.confirm.label</note>
       </trans-unit>
       <trans-unit id="e62232514d32c4702bff65aff020543ecfa920dc" resname="layout_selector.switch.title">
