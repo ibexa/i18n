@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="036566f6e3d53d974a5f077a683f2a46a8fc0a45" resname="audiences.clear_all">
+        <source>Clear all</source>
+        <target state="translated">مسح الكل</target>
+        <note>key: audiences.clear_all</note>
+      </trans-unit>
+      <trans-unit id="d8606a14d14d9ecbfba584e7e6ca28ba676432ec" resname="audiences.collapse">
+        <source>Collapse</source>
+        <target state="translated">طي</target>
+        <note>key: audiences.collapse</note>
+      </trans-unit>
+      <trans-unit id="68223455101cfb00af3ef609917198c965353e09" resname="audiences.expand">
+        <source>Expand</source>
+        <target state="translated">توسيع</target>
+        <note>key: audiences.expand</note>
+      </trans-unit>
+      <trans-unit id="d7e7022f54e19e30d381567cff6cb40e459d715d" resname="audiences.filters.chip_group">
+        <source>Group</source>
+        <target state="translated">مجموعة</target>
+        <note>key: audiences.filters.chip_group</note>
+      </trans-unit>
+      <trans-unit id="6cd64e881d9784f81152255604de02885c30fab8" resname="audiences.filters.chip_source">
+        <source>Source</source>
+        <target state="translated">المصدر</target>
+        <note>key: audiences.filters.chip_source</note>
+      </trans-unit>
+      <trans-unit id="5778376e0b155558f7b164bbbd702190dcd1d2b0" resname="audiences.filters.chip_tag">
+        <source>Tag</source>
+        <target state="translated">وسم</target>
+        <note>key: audiences.filters.chip_tag</note>
+      </trans-unit>
+      <trans-unit id="d202a07beb65d76a08cc1b900f1d409edbedcb35" resname="audiences.filters.group">
+        <source>Group</source>
+        <target state="translated">مجموعة</target>
+        <note>key: audiences.filters.group</note>
+      </trans-unit>
+      <trans-unit id="0051cc5f84598ab20df6e34ec79d48016c23e04c" resname="audiences.filters.raptor_connect_banner">
+        <source>Connect Raptor to unlock its audience targeting.</source>
+        <target state="translated">اربط Raptor لتفعيل استهداف الجمهور.</target>
+        <note>key: audiences.filters.raptor_connect_banner</note>
+      </trans-unit>
+      <trans-unit id="402c584561e72b1dae749df32628e9800c258ebd" resname="audiences.filters.search_placeholder">
+        <source>Search audiences...</source>
+        <target state="translated">ابحث عن الجماهير...</target>
+        <note>key: audiences.filters.search_placeholder</note>
+      </trans-unit>
+      <trans-unit id="b22e59a795ffac003364fceb7f89d2f6ef7d99b9" resname="audiences.filters.source">
+        <source>Source</source>
+        <target state="translated">المصدر</target>
+        <note>key: audiences.filters.source</note>
+      </trans-unit>
+      <trans-unit id="275b7470dc48ca9f566f948ffe122078a4b432a2" resname="audiences.filters.tags">
+        <source>Tags</source>
+        <target state="translated">الوسوم</target>
+        <note>key: audiences.filters.tags</note>
+      </trans-unit>
+      <trans-unit id="61b45a8ce1ec2064551d0f24ee31f2377286e326" resname="audiences.row.edited">
+        <source>Edited %relativeTime%</source>
+        <target state="translated">تم التحرير ‏%relativeTime%</target>
+        <note>key: audiences.row.edited</note>
+      </trans-unit>
+      <trans-unit id="f732881c84dcd3116991871c9d538166b2eaee61" resname="audiences.table.action">
+        <source>Action</source>
+        <target state="translated">إجراء</target>
+        <note>key: audiences.table.action</note>
+      </trans-unit>
+      <trans-unit id="bdda6253dc87e63e6f42db999e178fea579b0714" resname="audiences.table.authors_editors">
+        <source>Authors and editors</source>
+        <target state="translated">المؤلفون والمحررون</target>
+        <note>key: audiences.table.authors_editors</note>
+      </trans-unit>
+      <trans-unit id="f76c9619f740e4734571cb9c6a3a17972b83e031" resname="audiences.table.empty">
+        <source>No audiences match selected criteria.</source>
+        <target state="translated">لا توجد جماهير تطابق المعايير المحددة.</target>
+        <note>key: audiences.table.empty</note>
+      </trans-unit>
+      <trans-unit id="5fdf6dd045642a83f237cb5e734f4eec34d50700" resname="audiences.table.identifier">
+        <source>Identifier</source>
+        <target state="translated">المعرّف</target>
+        <note>key: audiences.table.identifier</note>
+      </trans-unit>
+      <trans-unit id="54c0a847e7838a28598fd65c392b1f75a4955d71" resname="audiences.table.name">
+        <source>Name</source>
+        <target state="translated">الاسم</target>
+        <note>key: audiences.table.name</note>
+      </trans-unit>
+      <trans-unit id="50d628ddd4b89d2ce0a9a61498a51c18412be962" resname="audiences.table.size">
+        <source>Size</source>
+        <target state="translated">الحجم</target>
+        <note>key: audiences.table.size</note>
+      </trans-unit>
+      <trans-unit id="97855da309f9b3e1425e506add9dd0fa83cce3ab" resname="audiences.table.tags">
+        <source>Tags</source>
+        <target state="translated">الوسوم</target>
+        <note>key: audiences.table.tags</note>
+      </trans-unit>
+      <trans-unit id="1e842734f58fc2f0e768129cdb7e9786cdb9b783" resname="audiences.table.title">
+        <source>Results (%count%)</source>
+        <target state="translated">النتائج (%count%)</target>
+        <note>key: audiences.table.title</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

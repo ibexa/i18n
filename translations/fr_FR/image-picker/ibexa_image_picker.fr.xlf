@@ -147,18 +147,18 @@
         <note>key: image_picker.module.label</note>
       </trans-unit>
       <trans-unit id="4b986e04c80b6e809895353ccfd4a1da8cb813e8" resname="image_picker_bookmarks.module.label">
-        <source>Bookmarks</source>
-        <target state="translated">Signets</target>
+        <source>Favourites</source>
+        <target state="translated">Favoris</target>
         <note>key: image_picker_bookmarks.module.label</note>
       </trans-unit>
       <trans-unit id="8550aacbecc32b8a8e9c2c300385feebb7ca0f16" resname="image_picker_bookmarks.module.no_items.action_text">
-        <source>All bookmarked assets will appear here.</source>
-        <target state="translated">Tous les actifs enregistrés dans les signets apparaîtront ici.</target>
+        <source>All assets added to favourites will appear here.</source>
+        <target state="translated">Toutes les ressources ajoutées aux favoris s’afficheront ici.</target>
         <note>key: image_picker_bookmarks.module.no_items.action_text</note>
       </trans-unit>
       <trans-unit id="ea90570c74c548a827f091a0d36ca96d67e6ede1" resname="image_picker_bookmarks.module.no_items.info_text">
-        <source>No bookmarks yet</source>
-        <target state="translated">Aucun signet pour le moment</target>
+        <source>No favourites yet</source>
+        <target state="translated">Aucun favori pour l’instant</target>
         <note>key: image_picker_bookmarks.module.no_items.info_text</note>
       </trans-unit>
       <trans-unit id="8539831cc2e86f6f8509c0e58293d4486144af97" resname="items_view.no_items.action_text">
@@ -337,8 +337,8 @@
         <note>key: snackbar.selected.multi_select_hint</note>
       </trans-unit>
       <trans-unit id="1bfde9e3ad8b3f5e1d21625b3208bafcd9cee82f" resname="top_bar.bookmarks_tab.title">
-        <source>Bookmarks</source>
-        <target state="translated">Signets</target>
+        <source>Favourites</source>
+        <target state="translated">Favoris</target>
         <note>key: top_bar.bookmarks_tab.title</note>
       </trans-unit>
       <trans-unit id="a4b16c26cb1349d85fd849abedb5d4e4b921b4ce" resname="tree.empty">

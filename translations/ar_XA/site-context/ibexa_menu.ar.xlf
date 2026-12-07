@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="5d74956777ef0b159fa712d86ebb0c0fe2177e30" resname="fullscreen_content__sidebar_right__create">
+        <source>Create content</source>
+        <target state="translated">إنشاء عنصر محتوى</target>
+        <note>key: fullscreen_content__sidebar_right__create</note>
+      </trans-unit>
+      <trans-unit id="d53f6dd5b19cf42f665f05286a08519e45ec37fb" resname="fullscreen_content__sidebar_right__edit">
+        <source>Edit</source>
+        <target state="translated">تحرير</target>
+        <note>key: fullscreen_content__sidebar_right__edit</note>
+      </trans-unit>
+      <trans-unit id="8e0f9a432834fb626c7928e2bd0116a697bfd226" resname="ibexa_brand_context_attribute_definitions">
+        <source>Attribute definitions</source>
+        <target state="translated">تعريفات السمات</target>
+        <note>key: ibexa_brand_context_attribute_definitions</note>
+      </trans-unit>
+      <trans-unit id="f59cda6e2e4ab18fa44133ce74aac1f770c0f542" resname="ibexa_brand_context_attribute_groups">
+        <source>Attribute groups</source>
+        <target state="translated">مجموعات الخصائص</target>
+        <note>key: ibexa_brand_context_attribute_groups</note>
+      </trans-unit>
+      <trans-unit id="430a1570e8b7400772eb2583125b83f844adc21a" resname="ibexa_brand_context_contexts">
+        <source>Brand context</source>
+        <target state="translated">سياق العلامة التجارية</target>
+        <note>key: ibexa_brand_context_contexts</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

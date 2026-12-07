@@ -41,6 +41,31 @@
         <target state="translated">Heute</target>
         <note>key: activity_log.block.today_label</note>
       </trans-unit>
+      <trans-unit id="1910730f4336c4a7746f6a6d1f6147a1d75471ba" resname="activity_log.data_grid.actions.bulk_translation_completed_label">
+        <source>completed bulk translation job</source>
+        <target state="translated">abgeschlossener Übersetzungsauftrag</target>
+        <note>key: activity_log.data_grid.actions.bulk_translation_completed_label</note>
+      </trans-unit>
+      <trans-unit id="6ccdd96aa707161ea6c984da1c5f0949e9fb65a6" resname="activity_log.data_grid.actions.bulk_translation_failed_label">
+        <source>failed bulk translation job</source>
+        <target state="translated">fehlgeschlagener Übersetzungsauftrag</target>
+        <note>key: activity_log.data_grid.actions.bulk_translation_failed_label</note>
+      </trans-unit>
+      <trans-unit id="3b11cf138f07a6de7de817fcdad058dba95d0a91" resname="activity_log.data_grid.actions.bulk_translation_part_removed_label">
+        <source>partially removed bulk translation job</source>
+        <target state="translated">teilweise entfernter Übersetzungsauftrag</target>
+        <note>key: activity_log.data_grid.actions.bulk_translation_part_removed_label</note>
+      </trans-unit>
+      <trans-unit id="0b85fffbb2c9471cf69e6f59804fdbf84452820b" resname="activity_log.data_grid.actions.bulk_translation_removed_label">
+        <source>removed bulk translation job</source>
+        <target state="translated">entfernter Übersetzungsauftrag</target>
+        <note>key: activity_log.data_grid.actions.bulk_translation_removed_label</note>
+      </trans-unit>
+      <trans-unit id="b90aaa1c50efbff8155daf8d95043dee0026bbcd" resname="activity_log.data_grid.actions.bulk_translation_started_label">
+        <source>started bulk translation job</source>
+        <target state="translated">gestarteter Übersetzungsauftrag</target>
+        <note>key: activity_log.data_grid.actions.bulk_translation_started_label</note>
+      </trans-unit>
       <trans-unit id="6c255472bc267c64323ded73b0f6d2949f36d047" resname="activity_log.data_grid.actions.create_content_label">
         <source>created draft</source>
         <target state="translated">Entwurf erstellt</target>
@@ -100,6 +125,16 @@
         <source>updated</source>
         <target state="translated">aktualisiert</target>
         <note>key: activity_log.data_grid.actions.update_label</note>
+      </trans-unit>
+      <trans-unit id="564698c3f9f8efff7c3976ddf039825e600d0f44" resname="activity_log.data_grid.bulk_translation_failed_items_label">
+        <source>%count% failed</source>
+        <target state="translated">%count% fehlgeschlagen</target>
+        <note>key: activity_log.data_grid.bulk_translation_failed_items_label</note>
+      </trans-unit>
+      <trans-unit id="503c95e6e933ce3dc5b58a487dc58dd8cb7d6175" resname="activity_log.data_grid.bulk_translation_remaining_items_label">
+        <source>%count% remaining</source>
+        <target state="translated">%count% verbleibend</target>
+        <note>key: activity_log.data_grid.bulk_translation_remaining_items_label</note>
       </trans-unit>
       <trans-unit id="524ef31cbfead0d1d92ad8d67b308c6d4ab01075" resname="activity_log.data_grid.in_label">
         <source>in</source>
@@ -170,6 +205,31 @@
         <source>Show more</source>
         <target state="translated">Mehr anzeigen</target>
         <note>key: activity_log.toggle_gouped_logs_btn.label</note>
+      </trans-unit>
+      <trans-unit id="2bc9b58ebf6371f7888774d34e2acb8ce661032e" resname="ibexa.activity_log.search_form.action.bulk_translation_completed">
+        <source>Bulk translation completed</source>
+        <target state="translated">Übersetzungsauftrag abgeschlossen</target>
+        <note>key: ibexa.activity_log.search_form.action.bulk_translation_completed</note>
+      </trans-unit>
+      <trans-unit id="c8ed55f31c154d0bad2bc0d9bf2604d4524bf8a0" resname="ibexa.activity_log.search_form.action.bulk_translation_failed">
+        <source>Bulk translation failed</source>
+        <target state="translated">Übersetzungsauftrag fehlgeschlagen</target>
+        <note>key: ibexa.activity_log.search_form.action.bulk_translation_failed</note>
+      </trans-unit>
+      <trans-unit id="c710b99799ca5096a7fe6b7b0877b4e9528e0dba" resname="ibexa.activity_log.search_form.action.bulk_translation_part_removed">
+        <source>Bulk translation partially removed</source>
+        <target state="translated">Übersetzungsauftrag teilweise entfernt</target>
+        <note>key: ibexa.activity_log.search_form.action.bulk_translation_part_removed</note>
+      </trans-unit>
+      <trans-unit id="bc0f106c4e81a3e14b618b8dbe6c05dd770c609c" resname="ibexa.activity_log.search_form.action.bulk_translation_removed">
+        <source>Bulk translation removed</source>
+        <target state="translated">Übersetzungsauftrag entfernt</target>
+        <note>key: ibexa.activity_log.search_form.action.bulk_translation_removed</note>
+      </trans-unit>
+      <trans-unit id="65660f27fcef828ffc9502e33a30cfe5f90772b0" resname="ibexa.activity_log.search_form.action.bulk_translation_started">
+        <source>Bulk translation started</source>
+        <target state="translated">Übersetzungsauftrag gestartet</target>
+        <note>key: ibexa.activity_log.search_form.action.bulk_translation_started</note>
       </trans-unit>
       <trans-unit id="4c79e275f1f129502c8dd02c97034e14032724fe" resname="ibexa.activity_log.search_form.action.copy">
         <source>Copy</source>
@@ -256,6 +316,11 @@
         <target state="translated">Benutzer</target>
         <note>key: ibexa.activity_log.search_form.label.users</note>
       </trans-unit>
+      <trans-unit id="71dbe4323750deaf509b1d4920fca8c54bc60d55" resname="ibexa.activity_log.search_form.object_class.bulk_translation_job">
+        <source>Bulk translation job</source>
+        <target state="translated">Übersetzungsauftrag</target>
+        <note>key: ibexa.activity_log.search_form.object_class.bulk_translation_job</note>
+      </trans-unit>
       <trans-unit id="e4b09b0fb3cb81711db1d2cc2503d480d92f7610" resname="ibexa.activity_log.search_form.object_class.content">
         <source>Content</source>
         <target state="translated">Inhalt</target>
@@ -272,7 +337,7 @@
         <note>key: ibexa.activity_log.search_form.object_class.product</note>
       </trans-unit>
       <trans-unit id="368685b87a5816440634bb7936f6e5c1c5ae51c6" resname="ibexa.activity_log.search_form.object_class.product_variant">
-        <source>Product variant</source>
+        <source>Product Variant</source>
         <target state="translated">Produktvariante</target>
         <note>key: ibexa.activity_log.search_form.object_class.product_variant</note>
       </trans-unit>

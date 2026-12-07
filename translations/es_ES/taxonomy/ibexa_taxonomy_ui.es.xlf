@@ -46,11 +46,6 @@
         <target state="translated">Tu árbol está vacío. Empieza a crear tu estructura</target>
         <note>key: taxonomy.empty</note>
       </trans-unit>
-      <trans-unit id="771c94ace72afc3a0024fb33ef5330167e976592" resname="taxonomy.in_language">
-        <source>in %languageName%</source>
-        <target state="translated">en %languageName%</target>
-        <note>key: taxonomy.in_language</note>
-      </trans-unit>
       <trans-unit id="0b0b119122a9d44a527f0561f29fe03690512411" resname="taxonomy.not_translated_info">
         <source>Not translated in %languageName% language</source>
         <target state="translated">No traducido en el idioma %languageName%</target>

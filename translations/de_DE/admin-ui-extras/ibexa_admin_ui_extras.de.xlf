@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="ce66899bbcfa98ec365dcdd27c148e5345430971" resname="dynamic_tables.empty_screen.no_items.description">
+        <source>Items will appear here once they are added.</source>
+        <target state="translated">Hier werden Elemente angezeigt, sobald sie hinzugefügt wurden.</target>
+        <note>key: dynamic_tables.empty_screen.no_items.description</note>
+      </trans-unit>
+      <trans-unit id="0faf24f368db1a418e7a96e2d07693e2b9624390" resname="dynamic_tables.empty_screen.no_items.title">
+        <source>No items to display</source>
+        <target state="translated">Keine Elemente vorhanden</target>
+        <note>key: dynamic_tables.empty_screen.no_items.title</note>
+      </trans-unit>
+      <trans-unit id="0be35dc9e806c650af2a580416f48bd30849ee87" resname="dynamic_tables.empty_screen.no_results.description">
+        <source>Try adjusting your search or filters.</source>
+        <target state="translated">Passen Sie Ihre Suche oder Filter an.</target>
+        <note>key: dynamic_tables.empty_screen.no_results.description</note>
+      </trans-unit>
+      <trans-unit id="7d3652cd64e4ba026e15889a542d6e6f21c62202" resname="dynamic_tables.empty_screen.no_results.title">
+        <source>No results found</source>
+        <target state="translated">Keine Ergebnisse gefunden</target>
+        <note>key: dynamic_tables.empty_screen.no_results.title</note>
+      </trans-unit>
+      <trans-unit id="32255a2d7e3b245dd62c09406ff7fe07bdf55bb0" resname="dynamic_tables.error_fetching_data">
+        <source>Error while fetching data</source>
+        <target state="translated">Fehler beim Laden der Daten</target>
+        <note>key: dynamic_tables.error_fetching_data</note>
+      </trans-unit>
+      <trans-unit id="56d4e1a3ed905aa4dd37de8df99ffc2a5e00a57b" resname="dynamic_tables.filter_dropdown.clear">
+        <source>Clear</source>
+        <target state="translated">Löschen</target>
+        <note>key: dynamic_tables.filter_dropdown.clear</note>
+      </trans-unit>
+      <trans-unit id="61f43408ba36c5fb465f23f58ed1917c112d89ad" resname="dynamic_tables.filters_panel.clear_filter">
+        <source>Clear Filter</source>
+        <target state="translated">Filter löschen</target>
+        <note>key: dynamic_tables.filters_panel.clear_filter</note>
+      </trans-unit>
+      <trans-unit id="2d4a077202c9e62b2ac99a4db94a4a161f0970b0" resname="dynamic_tables.filters_panel.close">
+        <source>Close</source>
+        <target state="translated">Schließen</target>
+        <note>key: dynamic_tables.filters_panel.close</note>
+      </trans-unit>
+      <trans-unit id="5a88e87f18089f88ff77c86c794b06759ce80cbc" resname="dynamic_tables.filters_panel.more_filters">
+        <source>More filters</source>
+        <target state="translated">Mehr Filter</target>
+        <note>key: dynamic_tables.filters_panel.more_filters</note>
+      </trans-unit>
+      <trans-unit id="e1fb0fc16350131a1c3e127dd63ff60c6f07376c" resname="dynamic_tables.header.actions">
+        <source>Actions</source>
+        <target state="translated">Maßnahmen</target>
+        <note>key: dynamic_tables.header.actions</note>
+      </trans-unit>
+      <trans-unit id="121af98e674d275a08a9bd1a3d467a1bb3118084" resname="dynamic_tables.header.sort">
+        <source>Sort by %column%</source>
+        <target state="translated">Sortieren nach %column%</target>
+        <note>key: dynamic_tables.header.sort</note>
+      </trans-unit>
+      <trans-unit id="0c77352665cff68a71cfff0d0139e78732a54bca" resname="dynamic_tables.pagination.first_page">
+        <source>First page</source>
+        <target state="translated">Erste Seite</target>
+        <note>key: dynamic_tables.pagination.first_page</note>
+      </trans-unit>
+      <trans-unit id="efbb4252609563e6306994e0fafc6bf64e42faa0" resname="dynamic_tables.pagination.last_page">
+        <source>Last page</source>
+        <target state="translated">Letzte Seite</target>
+        <note>key: dynamic_tables.pagination.last_page</note>
+      </trans-unit>
+      <trans-unit id="8f343600a12ae0e47f6579c7464892abca31e822" resname="dynamic_tables.pagination.next_page">
+        <source>Next page</source>
+        <target state="translated">Nächste Seite</target>
+        <note>key: dynamic_tables.pagination.next_page</note>
+      </trans-unit>
+      <trans-unit id="85558b3950e37c30adae212651156950d6447cbe" resname="dynamic_tables.pagination.previous_page">
+        <source>Previous page</source>
+        <target state="translated">Vorherige Seite</target>
+        <note>key: dynamic_tables.pagination.previous_page</note>
+      </trans-unit>
+      <trans-unit id="d11ef7f04ff68efba547b97337c24023000b374b" resname="dynamic_tables.row_actions.more_actions">
+        <source>More actions</source>
+        <target state="translated">Weitere Maßnahmen</target>
+        <note>key: dynamic_tables.row_actions.more_actions</note>
+      </trans-unit>
+      <trans-unit id="072466ff2c56f692070a9a7f5e8b094fd1111cb7" resname="dynamic_tables.search">
+        <source>Search</source>
+        <target state="translated">Suche</target>
+        <note>key: dynamic_tables.search</note>
+      </trans-unit>
+      <trans-unit id="d88943b833d2ba9bc85cd9c469eee7a1457b8405" resname="dynamic_tables.title_bar.title">
+        <source>List</source>
+        <target state="translated">Liste</target>
+        <note>key: dynamic_tables.title_bar.title</note>
+      </trans-unit>
+      <trans-unit id="7319a3b540597186dd6c274315284423e4a90fe7" resname="dynamic_tables.top_bar.clear_filters">
+        <source>Clear filters</source>
+        <target state="translated">Filter löschen</target>
+        <note>key: dynamic_tables.top_bar.clear_filters</note>
+      </trans-unit>
+      <trans-unit id="d6fae00cd939c1ece71b77541f44de77aef3488d" resname="dynamic_tables.view_settings.items_per_page">
+        <source>Items per page</source>
+        <target state="translated">Elemente pro Seite</target>
+        <note>key: dynamic_tables.view_settings.items_per_page</note>
+      </trans-unit>
+      <trans-unit id="ac94e8ac4485bcb385cc58c7b28d00b2f515b9bc" resname="dynamic_tables.view_settings.trigger">
+        <source>Table settings</source>
+        <target state="translated">Tabelleneinstellungen</target>
+        <note>key: dynamic_tables.view_settings.trigger</note>
+      </trans-unit>
+      <trans-unit id="e9fe16831efc5ca87a544e20f3e11aa0037ab563" resname="product_page.discover.user_guide">
+        <source>Go to User guide</source>
+        <target state="translated">Zur Anleitung</target>
+        <note>key: product_page.discover.user_guide</note>
+      </trans-unit>
+      <trans-unit id="1aa55c4037e33c612ec086903e53bf713bc03fcf" resname="product_page.qualifio.brand_link">
+        <source>Visit Qualifio</source>
+        <target state="translated">Qualifio besuchen</target>
+        <note>key: product_page.qualifio.brand_link</note>
+      </trans-unit>
+      <trans-unit id="9a75443538a7f2ade9d5cb51d1a5cbe7dc235237" resname="product_page.qualifio.description">
+        <source>Create quizzes, contests, polls, games and more to engage your audience, collect valuable first-party data and build stronger customer relationships.</source>
+        <target state="translated">Erstellen Sie Quizze, Wettbewerbe, Umfragen, Spiele und mehr, um Ihr Publikum zu begeistern, wertvolle First-Party-Daten zu sammeln und stärkere Kundenbeziehungen aufzubauen.</target>
+        <note>key: product_page.qualifio.description</note>
+      </trans-unit>
+      <trans-unit id="78ae7d39e148b12e765fa04a344084fc44e000c7" resname="product_page.qualifio.feature.campaigns.text">
+        <source>Engage audiences with quizzes, polls, contests and games.</source>
+        <target state="translated">Begeistern Sie Ihr Publikum mit Quizzen, Umfragen, Wettbewerben und Spielen.</target>
+        <note>key: product_page.qualifio.feature.campaigns.text</note>
+      </trans-unit>
+      <trans-unit id="2ab25fdc42438e6d39f2383691a7f3a4bc243a7c" resname="product_page.qualifio.feature.campaigns.title">
+        <source>Interactive campaigns</source>
+        <target state="translated">Interaktive Kampagnen</target>
+        <note>key: product_page.qualifio.feature.campaigns.title</note>
+      </trans-unit>
+      <trans-unit id="536e998b86af11be2a34d7ba7b83497a2f6dcdac" resname="product_page.qualifio.feature.data.text">
+        <source>Gather valuable customer insights through interactive experiences.</source>
+        <target state="translated">Sammeln Sie wertvolle Kunden-Insights durch interaktive Erlebnisse.</target>
+        <note>key: product_page.qualifio.feature.data.text</note>
+      </trans-unit>
+      <trans-unit id="b2d625af4b63a48ce0cdca5aff36af5fc8216875" resname="product_page.qualifio.feature.data.title">
+        <source>First-party data collection</source>
+        <target state="translated">First-Party-Datenerfassung</target>
+        <note>key: product_page.qualifio.feature.data.title</note>
+      </trans-unit>
+      <trans-unit id="2efcca3b16c9d94723aefcd76b78da799aaee673" resname="product_page.qualifio.feature.relationships.text">
+        <source>Build engagement and loyalty through meaningful interactions.</source>
+        <target state="translated">Stärken Sie Bindung und Loyalität durch sinnvolle Interaktionen.</target>
+        <note>key: product_page.qualifio.feature.relationships.text</note>
+      </trans-unit>
+      <trans-unit id="990629c19fbf25a4f242929ebf25c84934c6ac51" resname="product_page.qualifio.feature.relationships.title">
+        <source>Stronger customer relationships</source>
+        <target state="translated">Stärkere Kundenbeziehungen</target>
+        <note>key: product_page.qualifio.feature.relationships.title</note>
+      </trans-unit>
+      <trans-unit id="9c7650fbdf7917dd82dcd6de0cb4ae57b0a50211" resname="product_page.qualifio.illustration.contest">
+        <source>Contest</source>
+        <target state="translated">Wettbewerb</target>
+        <note>key: product_page.qualifio.illustration.contest</note>
+      </trans-unit>
+      <trans-unit id="340183791ec0e091fd25653ae99ae57403a12b5d" resname="product_page.qualifio.illustration.data">
+        <source>Trustworthy data collection</source>
+        <target state="translated">Vertrauenswürdige Datenerfassung</target>
+        <note>key: product_page.qualifio.illustration.data</note>
+      </trans-unit>
+      <trans-unit id="09ed9d4980151350ea5f32ac502e24bb520715d4" resname="product_page.qualifio.illustration.date_of_birth">
+        <source>Date of birth</source>
+        <target state="translated">Geburtsdatum</target>
+        <note>key: product_page.qualifio.illustration.date_of_birth</note>
+      </trans-unit>
+      <trans-unit id="2d7fdf539afd35ab5a09320c0e0685d6673bf28a" resname="product_page.qualifio.illustration.loyalty">
+        <source>Engagement into loyalty</source>
+        <target state="translated">Engagement wird zu Loyalität</target>
+        <note>key: product_page.qualifio.illustration.loyalty</note>
+      </trans-unit>
+      <trans-unit id="8781637e2ffd8c9b631a4bf535a0d491425722b5" resname="product_page.qualifio.illustration.memory">
+        <source>Memory</source>
+        <target state="translated">Speicher</target>
+        <note>key: product_page.qualifio.illustration.memory</note>
+      </trans-unit>
+      <trans-unit id="c7342ec82a185d2a0d8adbc8a55c7b4fea5bf1ec" resname="product_page.qualifio.illustration.smash">
+        <source>Smash it!</source>
+        <target state="translated">Los geht's!</target>
+        <note>key: product_page.qualifio.illustration.smash</note>
+      </trans-unit>
+      <trans-unit id="4d15ed9392ce7ac99cec8a610b5176fca668b867" resname="product_page.qualifio.title">
+        <source><![CDATA[Turn interactions into <em>lasting connections</em>]]></source>
+        <target state="translated"><![CDATA[Verwandeln Sie Interaktionen in <em>dauerhafte Verbindungen</em>]]></target>
+        <note>key: product_page.qualifio.title</note>
+      </trans-unit>
+      <trans-unit id="25fa40351fbceea25634bdb38d2ec58702783ee2" resname="product_page.raptor.brand_link">
+        <source>Visit Raptor</source>
+        <target state="translated">Raptor besuchen</target>
+        <note>key: product_page.raptor.brand_link</note>
+      </trans-unit>
+      <trans-unit id="c7bd4712aefefd27af3984716dbeed02a37d2025" resname="product_page.raptor.description">
+        <source>Raptor helps you deliver personalized content and product recommendations that drive engagement and conversions.</source>
+        <target state="translated">Raptor hilft Ihnen, personalisierte Inhalte und Produktempfehlungen bereitzustellen, die Engagement und Conversions fördern.</target>
+        <note>key: product_page.raptor.description</note>
+      </trans-unit>
+      <trans-unit id="e2460e91a68c1ed54884f0bdd0ad61ea722d2042" resname="product_page.raptor.feature.experiences.text">
+        <source>Use customer insights to make every interaction more meaningful.</source>
+        <target state="translated">Nutzen Sie Kunden-Insights, um jede Interaktion bedeutungsvoller zu machen.</target>
+        <note>key: product_page.raptor.feature.experiences.text</note>
+      </trans-unit>
+      <trans-unit id="190ff5a0009c16bae347a06c6ef25fc70fc986be" resname="product_page.raptor.feature.experiences.title">
+        <source>More relevant experiences</source>
+        <target state="translated">Relevantere Erlebnisse</target>
+        <note>key: product_page.raptor.feature.experiences.title</note>
+      </trans-unit>
+      <trans-unit id="d469c639f49419530b467b0de97fb1d1a0fd9924" resname="product_page.raptor.feature.recommendations.text">
+        <source>Help customers discover products that match their interests.</source>
+        <target state="translated">Helfen Sie Kund/-innen, passende Produkte zu entdecken.</target>
+        <note>key: product_page.raptor.feature.recommendations.text</note>
+      </trans-unit>
+      <trans-unit id="57ecfa922189855b4dfbc6b51ba5b8f8046052e1" resname="product_page.raptor.feature.recommendations.title">
+        <source>Personalized recommendations</source>
+        <target state="translated">Personalisierte Empfehlungen</target>
+        <note>key: product_page.raptor.feature.recommendations.title</note>
+      </trans-unit>
+      <trans-unit id="d531b2206a9de852e01061791436e46c037c9402" resname="product_page.raptor.feature.targeting.text">
+        <source>Deliver relevant content to the right audiences.</source>
+        <target state="translated">Liefern Sie relevante Inhalte an die richtigen Zielgruppen.</target>
+        <note>key: product_page.raptor.feature.targeting.text</note>
+      </trans-unit>
+      <trans-unit id="d150a808ca3373db067cf3653bcd859197b5b140" resname="product_page.raptor.feature.targeting.title">
+        <source>Audience-based targeting</source>
+        <target state="translated">Zielgruppenbasiertes Targeting</target>
+        <note>key: product_page.raptor.feature.targeting.title</note>
+      </trans-unit>
+      <trans-unit id="dda8a881844ec001e954c616ad4d7bcaddbf2c13" resname="product_page.raptor.illustration.conversion">
+        <source>conversion</source>
+        <target state="translated">Conversion</target>
+        <note>key: product_page.raptor.illustration.conversion</note>
+      </trans-unit>
+      <trans-unit id="f1baa35e00f34b190c63b3c3a399d8bc53d57aef" resname="product_page.raptor.illustration.engagement">
+        <source>Higher engagement</source>
+        <target state="translated">Höheres Engagement</target>
+        <note>key: product_page.raptor.illustration.engagement</note>
+      </trans-unit>
+      <trans-unit id="a9f73088dcdf13506088075a6a115c39b072e6fc" resname="product_page.raptor.illustration.loyal_customers">
+        <source>Loyal customers</source>
+        <target state="translated">Treue Kund/-innen</target>
+        <note>key: product_page.raptor.illustration.loyal_customers</note>
+      </trans-unit>
+      <trans-unit id="48b89ca3f8e72a27c76db77c41cd9dc9754e2f0b" resname="product_page.raptor.illustration.new_visitors">
+        <source>New visitors</source>
+        <target state="translated">Neue Besucher/-innen</target>
+        <note>key: product_page.raptor.illustration.new_visitors</note>
+      </trans-unit>
+      <trans-unit id="40d74f72e7643de0cf72a9d328f3eaf47a3ba596" resname="product_page.raptor.illustration.recommendations">
+        <source>Personalized recommendations</source>
+        <target state="translated">Personalisierte Empfehlungen</target>
+        <note>key: product_page.raptor.illustration.recommendations</note>
+      </trans-unit>
+      <trans-unit id="e2b388561a857ba53bd62d37e3022fd87d15e556" resname="product_page.raptor.title">
+        <source><![CDATA[Turn data into <em>meaningful experiences</em>]]></source>
+        <target state="translated"><![CDATA[Verwandeln Sie Daten in <em>bedeutungsvolle Erlebnisse</em>]]></target>
+        <note>key: product_page.raptor.title</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

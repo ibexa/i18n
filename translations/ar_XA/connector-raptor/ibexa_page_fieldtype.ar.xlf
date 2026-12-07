@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="35da28bd881f3026640cef327da2bb200dcd0d12" resname="ibexa.connector_raptor.block.common.attributes.category_id.name">
+        <source>Product category</source>
+        <target state="translated">فئة المنتج</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.category_id.name</note>
+      </trans-unit>
+      <trans-unit id="386f87e5049c19943570d14fe819116c0d768356" resname="ibexa.connector_raptor.block.common.attributes.content_id.name">
+        <source>Select content for recommendations</source>
+        <target state="translated">اختر المحتوى للتوصيات</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.content_id.name</note>
+      </trans-unit>
+      <trans-unit id="b88335f3a3e2bbb63a54fc124343a1d1b5b44908" resname="ibexa.connector_raptor.block.common.attributes.limit.name">
+        <source>Recommendations limit</source>
+        <target state="translated">حد التوصيات</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.limit.name</note>
+      </trans-unit>
+      <trans-unit id="06de5bd5e2ef9d3ad5251275e6efe66480acf212" resname="ibexa.connector_raptor.block.common.attributes.merchandising_campaign_id.name">
+        <source>FeedID</source>
+        <target state="translated">FeedID</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.merchandising_campaign_id.name</note>
+      </trans-unit>
+      <trans-unit id="1cf484fcdc92829e10410990a02f2469f36db4ce" resname="ibexa.connector_raptor.block.common.attributes.name.name">
+        <source>Name displayed on page</source>
+        <target state="translated">الاسم المعروض في الصفحة</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.name.name</note>
+      </trans-unit>
+      <trans-unit id="02fad4eb20db89520179c02fc0976a896bf07ccf" resname="ibexa.connector_raptor.block.common.attributes.product_code.name">
+        <source>Product code</source>
+        <target state="translated">رمز المنتج</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.product_code.name</note>
+      </trans-unit>
+      <trans-unit id="f4ed0ca1212b9789e11cd41b2840616a3880b196" resname="ibexa.connector_raptor.block.common.attributes.show_in_stock.help">
+        <source>When enabled, only products currently in stock are displayed. If not, all products are shown.</source>
+        <target state="translated">عند التفعيل، تظهر فقط المنتجات المتوفرة في المخزون حاليًا. إذا لم يتم التفعيل، تظهر جميع المنتجات.</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.show_in_stock.help</note>
+      </trans-unit>
+      <trans-unit id="62ac0ff9c830449106ffcc2989e0e21d37e38686" resname="ibexa.connector_raptor.block.common.attributes.show_in_stock.name">
+        <source>Show only available items</source>
+        <target state="translated">عرض العناصر المتوفرة فقط</target>
+        <note>key: ibexa.connector_raptor.block.common.attributes.show_in_stock.name</note>
+      </trans-unit>
+      <trans-unit id="0ed1f7e3f0fd51d00779ff02483f171716d2bf45" resname="ibexa.connector_raptor.block.common.name.help">
+        <source>Internal name for this block (not visible to visitors)</source>
+        <target state="translated">اسم داخلي لهذا المكوّن (غير ظاهر للزوار)</target>
+        <note>key: ibexa.connector_raptor.block.common.name.help</note>
+      </trans-unit>
+      <trans-unit id="6e2792f2cf45ecd75276accab3ed6d3b35b3e8ff" resname="ibexa.connector_raptor.block.raptor_content_based_on_product_category.name">
+        <source>Content for a product category</source>
+        <target state="translated">محتوى لفئة المنتج</target>
+        <note>key: ibexa.connector_raptor.block.raptor_content_based_on_product_category.name</note>
+      </trans-unit>
+      <trans-unit id="fb1aff03accbb8c2387d04b59bc214d79974574a" resname="ibexa.connector_raptor.block.raptor_content_based_on_product_category.tooltip">
+        <source>Content viewed with a category</source>
+        <target state="translated">محتوى تم عرضه مع فئة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_content_based_on_product_category.tooltip</note>
+      </trans-unit>
+      <trans-unit id="0d8a4b76ce4701cc70b2b9db13a3e7bbe26824ef" resname="ibexa.connector_raptor.block.raptor_items_based_on_content.attributes.content_id.help">
+        <source>Choose content to show associated products for. Leave empty to use current page content.</source>
+        <target state="translated">اختر المحتوى لعرض المنتجات المرتبطة به. اتركه فارغًا لاستخدام محتوى الصفحة الحالية.</target>
+        <note>key: ibexa.connector_raptor.block.raptor_items_based_on_content.attributes.content_id.help</note>
+      </trans-unit>
+      <trans-unit id="38978ca6c4b05c688b1d2afa16563c3938edc471" resname="ibexa.connector_raptor.block.raptor_items_based_on_content.name">
+        <source>Products related to content</source>
+        <target state="translated">منتجات مرتبطة بالمحتوى</target>
+        <note>key: ibexa.connector_raptor.block.raptor_items_based_on_content.name</note>
+      </trans-unit>
+      <trans-unit id="5ca800dda27d5201a279ae0d3dba89fbaf8c0987" resname="ibexa.connector_raptor.block.raptor_items_based_on_content.tooltip">
+        <source>Raptor: Items associated with the given Content</source>
+        <target state="translated">Raptor: عناصر مرتبطة بالمحتوى المحدد</target>
+        <note>key: ibexa.connector_raptor.block.raptor_items_based_on_content.tooltip</note>
+      </trans-unit>
+      <trans-unit id="820d84f4ddd2f028247bae09aa092c5e0ac80f53" resname="ibexa.connector_raptor.block.raptor_merchandising_content.name">
+        <source>Personalized content feed</source>
+        <target state="translated">تغذية محتوى مخصصة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_merchandising_content.name</note>
+      </trans-unit>
+      <trans-unit id="acd3766d1cce646bc46b6eb6900a8b036eb39313" resname="ibexa.connector_raptor.block.raptor_merchandising_content.tooltip">
+        <source>Feed content, ranked per visitor</source>
+        <target state="translated">محتوى التغذية، مصنف حسب الزائر</target>
+        <note>key: ibexa.connector_raptor.block.raptor_merchandising_content.tooltip</note>
+      </trans-unit>
+      <trans-unit id="f61fdd20636b440102b9323416ebff35e0c95793" resname="ibexa.connector_raptor.block.raptor_merchandising_items.name">
+        <source>Personalized product feed</source>
+        <target state="translated">تغذية منتجات مخصصة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_merchandising_items.name</note>
+      </trans-unit>
+      <trans-unit id="3f716133c75c9dde9c3a86b59cbcca156c3952e9" resname="ibexa.connector_raptor.block.raptor_merchandising_items.tooltip">
+        <source>Feed products, ranked per visitor</source>
+        <target state="translated">منتجات التغذية، مصنفة حسب الزائر</target>
+        <note>key: ibexa.connector_raptor.block.raptor_merchandising_items.tooltip</note>
+      </trans-unit>
+      <trans-unit id="a759e41fb95f865acd28f956ff40405944296802" resname="ibexa.connector_raptor.block.raptor_other_customers_also_purchased.name">
+        <source>Frequently bought together</source>
+        <target state="translated">يُشترى معًا كثيرًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_other_customers_also_purchased.name</note>
+      </trans-unit>
+      <trans-unit id="1fa38fbc3cfa2cc0284c7f83308719c013e4b037" resname="ibexa.connector_raptor.block.raptor_other_customers_also_purchased.tooltip">
+        <source>Raptor: Other customers have also purchased</source>
+        <target state="translated">Raptor: اشترى عملاء آخرون هذا أيضًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_other_customers_also_purchased.tooltip</note>
+      </trans-unit>
+      <trans-unit id="2d9325c1b10be553c63d22cdccb2184439cde7ce" resname="ibexa.connector_raptor.block.raptor_other_customers_also_seen.name">
+        <source>Products others also viewed</source>
+        <target state="translated">منتجات شاهدها الآخرون أيضًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_other_customers_also_seen.name</note>
+      </trans-unit>
+      <trans-unit id="9959bc1ac1c2f7468b438f548e19bf8221050494" resname="ibexa.connector_raptor.block.raptor_other_customers_also_seen.tooltip">
+        <source>Raptor: Other customers have also seen</source>
+        <target state="translated">Raptor: شاهد عملاء آخرون هذا أيضًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_other_customers_also_seen.tooltip</note>
+      </trans-unit>
+      <trans-unit id="43bd8749c782c354566e9df1b318a5af21d64600" resname="ibexa.connector_raptor.block.raptor_popular_content.name">
+        <source>Popular content</source>
+        <target state="translated">محتوى شائع</target>
+        <note>key: ibexa.connector_raptor.block.raptor_popular_content.name</note>
+      </trans-unit>
+      <trans-unit id="f1c647d032517c23e5ab638c7336b772505b311c" resname="ibexa.connector_raptor.block.raptor_popular_content.tooltip">
+        <source>Raptor: Most popular content</source>
+        <target state="translated">Raptor: أكثر المحتوى شيوعًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_popular_content.tooltip</note>
+      </trans-unit>
+      <trans-unit id="df52d3abc3a6ca49025224915e12b85a2c8cd0c0" resname="ibexa.connector_raptor.block.raptor_popular_items.name">
+        <source>Popular products</source>
+        <target state="translated">منتجات شائعة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_popular_items.name</note>
+      </trans-unit>
+      <trans-unit id="6b2d21137a359efac4e7c93153e496cec7a2ad64" resname="ibexa.connector_raptor.block.raptor_popular_items.tooltip">
+        <source>Raptor: Most popular products</source>
+        <target state="translated">Raptor: أكثر المنتجات شيوعًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_popular_items.tooltip</note>
+      </trans-unit>
+      <trans-unit id="6e4b93ce14a9c555b1a23b5b11d98c1805f44fb3" resname="ibexa.connector_raptor.block.raptor_popular_items_in_category.name">
+        <source>Popular products in category</source>
+        <target state="translated">منتجات شائعة في الفئة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_popular_items_in_category.name</note>
+      </trans-unit>
+      <trans-unit id="929cf6995a5d8eb6ba135392f0f6562656f682e4" resname="ibexa.connector_raptor.block.raptor_popular_items_in_category.tooltip">
+        <source>Raptor: Most popular products in category</source>
+        <target state="translated">Raptor: أكثر المنتجات شيوعًا في الفئة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_popular_items_in_category.tooltip</note>
+      </trans-unit>
+      <trans-unit id="5a9842ca934d13d05fd563d8e5fabb3b5d16c220" resname="ibexa.connector_raptor.block.raptor_similar_content.attributes.content_id.help">
+        <source>Choose content to show similar products for. Leave empty to use current page content.</source>
+        <target state="translated">اختر المحتوى لعرض المنتجات المشابهة له. اتركه فارغًا لاستخدام محتوى الصفحة الحالية.</target>
+        <note>key: ibexa.connector_raptor.block.raptor_similar_content.attributes.content_id.help</note>
+      </trans-unit>
+      <trans-unit id="cd0ed2c6fc13e757f81d40c66ec2b2213c5c8511" resname="ibexa.connector_raptor.block.raptor_similar_content.name">
+        <source>Content others also viewed</source>
+        <target state="translated">محتوى شاهده الآخرون أيضًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_similar_content.name</note>
+      </trans-unit>
+      <trans-unit id="2cbe52aec7e8776cb0469ea313e4ed3d683056bc" resname="ibexa.connector_raptor.block.raptor_similar_content.tooltip">
+        <source>Raptor: Other customers have also seen this content</source>
+        <target state="translated">Raptor: شاهد عملاء آخرون هذا المحتوى أيضًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_similar_content.tooltip</note>
+      </trans-unit>
+      <trans-unit id="f0dea2c1b9df33b7e8de500f64efed7d5abea8fb" resname="ibexa.connector_raptor.block.raptor_user_content_history.name">
+        <source>Recently viewed content</source>
+        <target state="translated">محتوى تم عرضه مؤخرًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_content_history.name</note>
+      </trans-unit>
+      <trans-unit id="22c1246f541630fc1c13d5b955da46776d1e1e15" resname="ibexa.connector_raptor.block.raptor_user_content_history.tooltip">
+        <source>Raptor: User’s content history</source>
+        <target state="translated">Raptor: سجل محتوى المستخدم</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_content_history.tooltip</note>
+      </trans-unit>
+      <trans-unit id="a894d35b9a1acc7646a2dc70eff1c45a78ece344" resname="ibexa.connector_raptor.block.raptor_user_content_recommendations.name">
+        <source>Content for you</source>
+        <target state="translated">محتوى لك</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_content_recommendations.name</note>
+      </trans-unit>
+      <trans-unit id="0beb865910d3489e23eabc4b02ece68175c4ffa2" resname="ibexa.connector_raptor.block.raptor_user_content_recommendations.tooltip">
+        <source>Raptor: Personalized content recommendations</source>
+        <target state="translated">Raptor: توصيات محتوى مخصصة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_content_recommendations.tooltip</note>
+      </trans-unit>
+      <trans-unit id="161abe5a54fb73a38d4219acbcadebc32f9ae7bd" resname="ibexa.connector_raptor.block.raptor_user_cross_selling.name">
+        <source>Complementary products</source>
+        <target state="translated">منتجات مكملة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_cross_selling.name</note>
+      </trans-unit>
+      <trans-unit id="bc23daed798b41d909296a3b4a58a060920fdc94" resname="ibexa.connector_raptor.block.raptor_user_cross_selling.tooltip">
+        <source>Raptor: Personal Shopping Assistant (additional sales)</source>
+        <target state="translated">Raptor: مساعد التسوق الشخصي (مبيعات إضافية)</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_cross_selling.tooltip</note>
+      </trans-unit>
+      <trans-unit id="7eb1e0a99eddeff9fe56a9d6d283d1d5a4602167" resname="ibexa.connector_raptor.block.raptor_user_item_history.name">
+        <source>Recently viewed products</source>
+        <target state="translated">منتجات تم عرضها مؤخرًا</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_item_history.name</note>
+      </trans-unit>
+      <trans-unit id="3ebe43ddf77d6f0b96e87b3aa347860af54f33e5" resname="ibexa.connector_raptor.block.raptor_user_item_history.tooltip">
+        <source>Raptor: User’s item history</source>
+        <target state="translated">Raptor: سجل منتجات المستخدم</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_item_history.tooltip</note>
+      </trans-unit>
+      <trans-unit id="c4b6557d206326f609cf012eda6ee7217435ed3a" resname="ibexa.connector_raptor.block.raptor_user_item_recommendations.attributes.product_code.name">
+        <source>Product (optional)</source>
+        <target state="translated">منتج (اختياري)</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_item_recommendations.attributes.product_code.name</note>
+      </trans-unit>
+      <trans-unit id="d0b6a1260fceab98932a323e521154c8d7575999" resname="ibexa.connector_raptor.block.raptor_user_item_recommendations.name">
+        <source>Products for you</source>
+        <target state="translated">منتجات لك</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_item_recommendations.name</note>
+      </trans-unit>
+      <trans-unit id="f2eb2a2530b14487ec56613f18e34c9ae4f3aea9" resname="ibexa.connector_raptor.block.raptor_user_item_recommendations.tooltip">
+        <source>Raptor: Personal Shopping Assistant</source>
+        <target state="translated">Raptor: مساعد التسوق الشخصي</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_item_recommendations.tooltip</note>
+      </trans-unit>
+      <trans-unit id="63606e8b4c7ffb83c20d3b902c7b93b29ce811ea" resname="ibexa.connector_raptor.block.raptor_user_look_alike.name">
+        <source>Similar alternatives</source>
+        <target state="translated">بدائل مشابهة</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_look_alike.name</note>
+      </trans-unit>
+      <trans-unit id="908c4f07ce36576d46133568bee751da3d2d19ee" resname="ibexa.connector_raptor.block.raptor_user_look_alike.tooltip">
+        <source>Raptor: Personal Shopping Assistant (conversion)</source>
+        <target state="translated">Raptor: مساعد التسوق الشخصي (تحويل)</target>
+        <note>key: ibexa.connector_raptor.block.raptor_user_look_alike.tooltip</note>
+      </trans-unit>
+      <trans-unit id="8d8ef4cec49ef4bc00fd76e95cdcac4d13bd7e93" resname="ibexa.connector_raptor.block_category.commerce">
+        <source>Purchase-based recommendations</source>
+        <target state="translated">توصيات بناءً على الشراء</target>
+        <note>key: ibexa.connector_raptor.block_category.commerce</note>
+      </trans-unit>
+      <trans-unit id="fa6612918b49230586ee560c3d1841d1353e4bff" resname="ibexa.connector_raptor.block_category.commerce.tooltip">
+        <source>Raptor recommendations based on purchases</source>
+        <target state="translated">توصيات Raptor بناءً على المشتريات</target>
+        <note>key: ibexa.connector_raptor.block_category.commerce.tooltip</note>
+      </trans-unit>
+      <trans-unit id="8ced1d127add76da1230aad447c7e03568c2ac28" resname="ibexa.connector_raptor.block_category.content">
+        <source>Recommended content</source>
+        <target state="translated">محتوى موصى به</target>
+        <note>key: ibexa.connector_raptor.block_category.content</note>
+      </trans-unit>
+      <trans-unit id="602e8b7eac16dc923d19c6f0f8dfdf0b969240e9" resname="ibexa.connector_raptor.block_category.content.tooltip">
+        <source>Raptor content recommendations</source>
+        <target state="translated">توصيات محتوى Raptor</target>
+        <note>key: ibexa.connector_raptor.block_category.content.tooltip</note>
+      </trans-unit>
+      <trans-unit id="5ace084f09d0c86f2fe605f15acbd1da99aea71f" resname="ibexa.connector_raptor.block_category.product">
+        <source>Recommended products</source>
+        <target state="translated">منتجات موصى بها</target>
+        <note>key: ibexa.connector_raptor.block_category.product</note>
+      </trans-unit>
+      <trans-unit id="480e04becac63608dd3425360d403119faca41da" resname="ibexa.connector_raptor.block_category.product.tooltip">
+        <source>Raptor product recommendations</source>
+        <target state="translated">توصيات منتجات Raptor</target>
+        <note>key: ibexa.connector_raptor.block_category.product.tooltip</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

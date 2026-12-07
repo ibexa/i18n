@@ -86,6 +86,16 @@
         <target state="translated">Description</target>
         <note>key: ibexa.action_configuration.details.column.description</note>
       </trans-unit>
+      <trans-unit id="6d32d1e944808c5d447543ff8a03c078ca0ba2ca" resname="ibexa.action_configuration.details.column.final_prompt">
+        <source>Final prompt</source>
+        <target state="translated">Invite finale</target>
+        <note>key: ibexa.action_configuration.details.column.final_prompt</note>
+      </trans-unit>
+      <trans-unit id="298200ec575e45359a0eb401a7ceb7a2b31a25a0" resname="ibexa.action_configuration.details.column.final_prompt.tooltip">
+        <source>This prompt was influenced by the AI context of the brand context selected in the top bar, language, and other settings.</source>
+        <target state="translated">Cette invite a été influencée par le contexte IA du contexte de marque sélectionné dans la barre supérieure, la langue et d’autres paramètres.</target>
+        <note>key: ibexa.action_configuration.details.column.final_prompt.tooltip</note>
+      </trans-unit>
       <trans-unit id="12e1d01793038bd69b1680af70e1dda77046f7e4" resname="ibexa.action_configuration.details.column.identifier">
         <source>Identifier</source>
         <target state="translated">Identifiant</target>
@@ -101,11 +111,6 @@
         <target state="translated">Nom</target>
         <note>key: ibexa.action_configuration.details.column.name</note>
       </trans-unit>
-      <trans-unit id="c44384c35f046e07ae1a10676895ba25e73a8611" resname="ibexa.action_configuration.details.column.prompt">
-        <source>Prompt</source>
-        <target state="translated">Prompt</target>
-        <note>key: ibexa.action_configuration.details.column.prompt</note>
-      </trans-unit>
       <trans-unit id="771b91f3b7800279886668094f834b051a777183" resname="ibexa.action_configuration.details.column.status">
         <source>Status</source>
         <target state="translated">Statut</target>
@@ -120,6 +125,11 @@
         <source>Enabled</source>
         <target state="translated">Activé</target>
         <note>key: ibexa.action_configuration.details.column.status.enabled</note>
+      </trans-unit>
+      <trans-unit id="24305e6176cb85bf058f36e35cc9f663c8e31f1e" resname="ibexa.action_configuration.details.option.prompt.tooltip">
+        <source>This is the initial prompt added when creating an AI action.</source>
+        <target state="translated">Ceci est l’invite initiale ajoutée lors de la création d’une action IA.</target>
+        <note>key: ibexa.action_configuration.details.option.prompt.tooltip</note>
       </trans-unit>
       <trans-unit id="fc3d106f08d780f5ebb226c83288044b2d357a7e" resname="ibexa.action_configuration.list.search.query.placeholder">
         <source>Search by name, identifier</source>
@@ -186,10 +196,15 @@
         <target state="translated">Action de l’IA « %name% » mise à jour.</target>
         <note>key: ibexa.action_configuration.update.success</note>
       </trans-unit>
-      <trans-unit id="0de4ea8829c528c77d685a92d8608bf9d6f9e3df" resname="ibexa.action_configuration.view.preview">
-        <source>Preview</source>
-        <target state="translated">Aperçu</target>
-        <note>key: ibexa.action_configuration.view.preview</note>
+      <trans-unit id="d1f63acd33f76cb0c064a4fd3c9f809c128378cb" resname="ibexa.action_configuration.view.display_fields_in">
+        <source>Display fields in</source>
+        <target state="translated">Afficher les champs dans</target>
+        <note>key: ibexa.action_configuration.view.display_fields_in</note>
+      </trans-unit>
+      <trans-unit id="9d7f9c580699feb663554ede8f9f0cc34bfcfe96" resname="ibexa.action_configuration.view.display_fields_in.tooltip">
+        <source>Only translatable fields will be displayed in the selected language.</source>
+        <target state="translated">Seuls les champs traduisibles s’affichent dans la langue sélectionnée.</target>
+        <note>key: ibexa.action_configuration.view.display_fields_in.tooltip</note>
       </trans-unit>
       <trans-unit id="df6b838ffa93f271d2565ea1a1a0c2a9b7a051fe" resname="ibexa.action_configuration.view.tab.global_properties.label">
         <source>Global properties</source>
@@ -220,6 +235,11 @@
         <source>Suggest taxonomy</source>
         <target state="translated">Suggérer une taxonomie</target>
         <note>key: ibexa.ai.action.suggest_taxonomy.name</note>
+      </trans-unit>
+      <trans-unit id="3e0d6a26d257fe251b3cb258eb78b8c630cc684d" resname="ibexa.connector_ai.action_configuration.action_handler_options.refresh_error">
+        <source>Cannot load the settings of the selected AI model. Try again or refresh the page.</source>
+        <target state="translated">Impossible de charger les paramètres du modèle IA sélectionné. Réessayer ou actualiser la page.</target>
+        <note>key: ibexa.connector_ai.action_configuration.action_handler_options.refresh_error</note>
       </trans-unit>
       <trans-unit id="4f37eb34c3276bc943470416a696e159c388e446" resname="ibexa.connector_ai.action_configuration.anchor_navigation.global_properties">
         <source>Global properties</source>
@@ -331,6 +351,86 @@
         <target state="translated">Oui</target>
         <note>key: ibexa.connector_ai.enabled.yes</note>
       </trans-unit>
+      <trans-unit id="5fbf49602fd7b332ad32b2060c30eb25b064b8ab" resname="ibexa.connector_ai.option.choice.unavailable">
+        <source>%choice% (no longer available)</source>
+        <target state="translated">%choice% (n’est plus disponible)</target>
+        <note>key: ibexa.connector_ai.option.choice.unavailable</note>
+      </trans-unit>
+      <trans-unit id="e7f08791d6c4757a594054edfbdb1517ebdd70db" resname="ibexa.connector_ai.option.max_tokens.help">
+        <source>Maximum number of tokens the model may generate in the response.</source>
+        <target state="translated">Nombre maximal de jetons que le modèle peut générer dans la réponse.</target>
+        <note>key: ibexa.connector_ai.option.max_tokens.help</note>
+      </trans-unit>
+      <trans-unit id="18023bf52a0120acdab540c0c787cfa9bb4dd7e1" resname="ibexa.connector_ai.option.max_tokens.label">
+        <source>Max tokens</source>
+        <target state="translated">Jetons max.</target>
+        <note>key: ibexa.connector_ai.option.max_tokens.label</note>
+      </trans-unit>
+      <trans-unit id="d4f50384accba4d85bf369e3e67822cdb8ed322f" resname="ibexa.connector_ai.option.model.label">
+        <source>Model</source>
+        <target state="translated">Modèle</target>
+        <note>key: ibexa.connector_ai.option.model.label</note>
+      </trans-unit>
+      <trans-unit id="1b8c9e9c83a641b18ce0a3a88dcf6a7e86c68860" resname="ibexa.connector_ai.option.model.unavailable">
+        <source>%model% (no longer available)</source>
+        <target state="translated">%model% (n’est plus disponible)</target>
+        <note>key: ibexa.connector_ai.option.model.unavailable</note>
+      </trans-unit>
+      <trans-unit id="25ae40621002e010b131e4f85a185cfc600400ad" resname="ibexa.connector_ai.option.prompt.help">
+        <source>System prompt sent to the model together with the input.</source>
+        <target state="translated">Invite système envoyée au modèle avec la saisie.</target>
+        <note>key: ibexa.connector_ai.option.prompt.help</note>
+      </trans-unit>
+      <trans-unit id="0b41462f943c8bcf320b8c664408d4dd616cd686" resname="ibexa.connector_ai.option.prompt.label">
+        <source>Prompt</source>
+        <target state="translated">Invite</target>
+        <note>key: ibexa.connector_ai.option.prompt.label</note>
+      </trans-unit>
+      <trans-unit id="1e5cb2a273ce89f87d455230110388bc5621b69c" resname="ibexa.connector_ai.option.reasoning_effort.choice.high">
+        <source>High</source>
+        <target state="translated">Élevé</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.choice.high</note>
+      </trans-unit>
+      <trans-unit id="1ae58bcf310d8864b3b2d707ea2239b891a7529f" resname="ibexa.connector_ai.option.reasoning_effort.choice.low">
+        <source>Low</source>
+        <target state="translated">Faible</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.choice.low</note>
+      </trans-unit>
+      <trans-unit id="b75e7b71af51b168aafea2791a268857580a78a3" resname="ibexa.connector_ai.option.reasoning_effort.choice.medium">
+        <source>Medium</source>
+        <target state="translated">Moyen</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.choice.medium</note>
+      </trans-unit>
+      <trans-unit id="febf3c032e29e254d81554c9de8a1fabd2f7da79" resname="ibexa.connector_ai.option.reasoning_effort.choice.minimal">
+        <source>Minimal</source>
+        <target state="translated">Minimal</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.choice.minimal</note>
+      </trans-unit>
+      <trans-unit id="6792c813d4956e946c123a216af3cacebc986d17" resname="ibexa.connector_ai.option.reasoning_effort.choice.none">
+        <source>None</source>
+        <target state="translated">Aucun</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.choice.none</note>
+      </trans-unit>
+      <trans-unit id="2b163cadc5238e4587f2220ade77df996aa9b0bd" resname="ibexa.connector_ai.option.reasoning_effort.help">
+        <source>How much reasoning the model spends before answering. Short text tasks rarely need more than the lowest level.</source>
+        <target state="translated">Degré de raisonnement utilisé par le modèle avant de répondre. Les tâches courtes nécessitent rarement plus que le niveau le plus bas.</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.help</note>
+      </trans-unit>
+      <trans-unit id="ef00d3be6ee94e7bf4d62de0a1f1ff077a57694b" resname="ibexa.connector_ai.option.reasoning_effort.label">
+        <source>Reasoning effort</source>
+        <target state="translated">Degré de raisonnement</target>
+        <note>key: ibexa.connector_ai.option.reasoning_effort.label</note>
+      </trans-unit>
+      <trans-unit id="6b20ddceb15d6705b8c8735a5381f3c8d04baff3" resname="ibexa.connector_ai.option.temperature.help">
+        <source>Sampling temperature. Higher values make the output more random, lower values more focused and deterministic.</source>
+        <target state="translated">Température d’échantillonnage. Des valeurs plus élevées rendent la sortie plus aléatoire, des valeurs plus faibles la rendent plus ciblée et déterministe.</target>
+        <note>key: ibexa.connector_ai.option.temperature.help</note>
+      </trans-unit>
+      <trans-unit id="5ceae8287bbdcb4c182039c975f91cba4aed49ff" resname="ibexa.connector_ai.option.temperature.label">
+        <source>Temperature</source>
+        <target state="translated">Température</target>
+        <note>key: ibexa.connector_ai.option.temperature.label</note>
+      </trans-unit>
       <trans-unit id="489cdb92cd6ad442fe28175c06d083e274ed7603" resname="ibexa.connector_ai.pre_create.title">
         <source>Create AI action</source>
         <target state="translated">Créer une action de l’IA</target>
@@ -430,6 +530,11 @@
         <source>Create a new translation</source>
         <target state="translated">Créer une nouvelle traduction</target>
         <note>key: tab.translations.add.title</note>
+      </trans-unit>
+      <trans-unit id="491db2f33e051ff2b446f9f75db3446d7854187a" resname="tab.translations.info">
+        <source>Add translations to localize AI action name and description.</source>
+        <target state="translated">Ajoutez des traductions pour localiser le nom et la description de l’action IA.</target>
+        <note>key: tab.translations.info</note>
       </trans-unit>
       <trans-unit id="d494d753de03a08f7a10792b727ec88ca74d4913" resname="tab.translations.language_code">
         <source>Language code</source>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="234ba5df9aaec2de51a299dfe9413ae5a25e39d0" resname="ibexa.segmentation.fieldtype_page.block.targeting.name">
+        <source>Audience targeting</source>
+        <target state="translated">استهداف الجمهور</target>
+        <note>key: ibexa.segmentation.fieldtype_page.block.targeting.name</note>
+      </trans-unit>
+      <trans-unit id="f454f4844e80fde3f3b11a5c024a0f66fa8dab2d" resname="ibexa.segmentation.fieldtype_page.block.targeting.tooltip">
+        <source>Different content per audience</source>
+        <target state="translated">محتوى مختلف لكل جمهور</target>
+        <note>key: ibexa.segmentation.fieldtype_page.block.targeting.tooltip</note>
+      </trans-unit>
+      <trans-unit id="6d2b4d8e49f3dce058aa95948131231bdc79fcf4" resname="ibexa.segmentation.fieldtype_page.block.targeting.tooltip_content">
+        <source>You can target specific audiences for the content you select.</source>
+        <target state="translated">يمكنك استهداف جماهير محددة للمحتوى الذي تختاره.</target>
+        <note>key: ibexa.segmentation.fieldtype_page.block.targeting.tooltip_content</note>
+      </trans-unit>
+      <trans-unit id="1b59fa6a0dd1da848e3bece89df5b1061ecb2cb6" resname="ibexa.segmentation.fieldtype_page.targeting.attribute.content_map.name">
+        <source>Content matching priority rules</source>
+        <target state="translated">مطابقة المحتوى حسب قواعد الأولوية</target>
+        <note>key: ibexa.segmentation.fieldtype_page.targeting.attribute.content_map.name</note>
+      </trans-unit>
+      <trans-unit id="6ead757e95119b2327fabc610945a6c1e60483ae" resname="ibexa.segmentation.fieldtype_page.targeting.attribute.default_content_id.name">
+        <source>Fallback content</source>
+        <target state="translated">محتوى بديل</target>
+        <note>key: ibexa.segmentation.fieldtype_page.targeting.attribute.default_content_id.name</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

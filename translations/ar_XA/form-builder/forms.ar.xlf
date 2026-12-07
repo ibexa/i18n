@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="4c74e76a4d2ca3c777cc0c465cc4ece0a27f66ba" resname="role.policy.form">
+        <source>Form</source>
+        <target state="translated">نموذج</target>
+        <note>key: role.policy.form</note>
+      </trans-unit>
+      <trans-unit id="079926fcce7e1f6e8963d0fc27045757ab820f13" resname="role.policy.form.all_functions">
+        <source>Form / All functions</source>
+        <target state="translated">نموذج / جميع الوظائف</target>
+        <note>key: role.policy.form.all_functions</note>
+      </trans-unit>
+      <trans-unit id="bfcea0cb7c230d28d8e1c9e2463b4ca9cb36b427" resname="role.policy.form.delete_submissions">
+        <source>Form / Delete submissions</source>
+        <target state="translated">نموذج / حذف الإرسالات</target>
+        <note>key: role.policy.form.delete_submissions</note>
+      </trans-unit>
+      <trans-unit id="6c01690a65ba3a3310d8c203b4a506205d26bd0c" resname="role.policy.form.read_submissions">
+        <source>Form / Read submissions</source>
+        <target state="translated">نموذج / عرض الإرسالات</target>
+        <note>key: role.policy.form.read_submissions</note>
+      </trans-unit>
+      <trans-unit id="0fd13c4496b1982032e93310dd72dd4f1213e7e7" resname="submission_remove_form.remove">
+        <source>Remove submission</source>
+        <target state="translated">إزالة الإرسال</target>
+        <note>key: submission_remove_form.remove</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

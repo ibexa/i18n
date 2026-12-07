@@ -32,69 +32,74 @@
         <note>key: authentication.credentials_expired.reset_password</note>
       </trans-unit>
       <trans-unit id="d2293b387ecddbc6173fd579abd37873fcbc5e97" resname="authentication.forgot_password">
+        <source>Forgot password</source>
+        <target state="translated">¿Olvidaste tu contraseña?</target>
+        <note>key: authentication.forgot_password</note>
+      </trans-unit>
+      <trans-unit id="0184b30db1ab5b6cede6e1122d470e7a49e2d826" resname="authentication.forgot_password.instructions">
+        <source>Enter your email. We’ll email instructions on how to reset your password.</source>
+        <target state="translated">Introduce tu correo electrónico. Te enviaremos instrucciones para restablecer tu contraseña.</target>
+        <note>key: authentication.forgot_password.instructions</note>
+      </trans-unit>
+      <trans-unit id="4d1ff50d394507d604a81017415b26d8d290e116" resname="authentication.forgot_your_password">
         <source>Forgot your password?</source>
         <target state="translated">¿Has olvidado tu contraseña?</target>
-        <note>key: authentication.forgot_password</note>
+        <note>key: authentication.forgot_your_password</note>
       </trans-unit>
       <trans-unit id="a56a6630cc335b8a63f8632263aef6625f731929" resname="authentication.login">
         <source>Login</source>
         <target state="translated">Iniciar sesión</target>
         <note>key: authentication.login</note>
       </trans-unit>
+      <trans-unit id="3bb0777089e202078ba8b41005ebe92a47b435b6" resname="authentication.login_or">
+        <source>or</source>
+        <target state="translated">o</target>
+        <note>key: authentication.login_or</note>
+      </trans-unit>
       <trans-unit id="da44d8915172b0c8a874e26956f44aa5501c7e6b" resname="authentication.password">
         <source>Password</source>
         <target state="translated">Contraseña</target>
         <note>key: authentication.password</note>
       </trans-unit>
-      <trans-unit id="7a3631c8f70b8b52f902530ad052c71609eb7177" resname="authentication.reset_your_password">
-        <source>Reset your password</source>
-        <target state="translated">Restablecer tu contraseña</target>
-        <note>key: authentication.reset_your_password</note>
-      </trans-unit>
-      <trans-unit id="f7771b5d011f529e37d3b4c94319f52e709256c3" resname="authentication.reset_your_password.back">
-        <source>Back</source>
-        <target state="translated">Volver</target>
-        <note>key: authentication.reset_your_password.back</note>
-      </trans-unit>
       <trans-unit id="930de05604c9de549497278656b63f7721e65ce5" resname="authentication.reset_your_password.back_to_sign_in">
-        <source>Go back to Sign in</source>
-        <target state="translated">Volver a Iniciar sesión</target>
+        <source>Back to sign in page</source>
+        <target state="translated">Volver a la página de inicio de sesión</target>
         <note>key: authentication.reset_your_password.back_to_sign_in</note>
       </trans-unit>
-      <trans-unit id="9143793289ea0e20c3dc9f752d43cc727f2dba01" resname="authentication.username">
-        <source>Username</source>
-        <target state="translated">Nombre de usuario</target>
-        <note>key: authentication.username</note>
+      <trans-unit id="daab336a9cb12d2d04146c55228268227cf1017a" resname="authentication.sign_in">
+        <source>Sign in</source>
+        <target state="translated">Iniciar sesión</target>
+        <note>key: authentication.sign_in</note>
+      </trans-unit>
+      <trans-unit id="f9df7877227a2ccf91924ca73897935e89ca5877" resname="authentication.sso">
+        <source>Sign in with SSO</source>
+        <target state="translated">Iniciar sesión con SSO</target>
+        <note>key: authentication.sso</note>
       </trans-unit>
       <trans-unit id="b84cc93e7b7f2a9eb0be3e95db4ffde11a97a520" resname="back.to.top">
         <source>Go to top</source>
         <target state="translated">Ir a la parte superior</target>
         <note>key: back.to.top</note>
       </trans-unit>
-      <trans-unit id="4daaec218376e009b83ec7f46efed4f0db0bc776" resname="base.get_started">
-        <source>Get started</source>
-        <target state="translated">Empezar</target>
-        <note>key: base.get_started</note>
-      </trans-unit>
-      <trans-unit id="c82a33e6a2272aab44ff7b78c90817c0fc8768cb" resname="base.need_assistance">
-        <source>Get to know Ibexa DXP</source>
-        <target state="translated">Conocer a Ibexa DXP</target>
-        <note>key: base.need_assistance</note>
+      <trans-unit id="db18bf896c4960a418c58ab3f74d69d3408f8f5c" resname="base.documentation">
+        <source>Documentation</source>
+        <target state="translated">Documentación</target>
+        <note>key: base.documentation</note>
       </trans-unit>
       <trans-unit id="2db35ee6d4dcf83edd936a8a8a6baabd1e4ffd76" resname="base.registration">
         <source>Registration</source>
         <target state="translated">Registro</target>
         <note>key: base.registration</note>
       </trans-unit>
-      <trans-unit id="34e898c4a61c4925b523416b0c7ecd9574d8e48b" resname="base.visit_support">
-        <source><![CDATA[See the %ibexa_documentation_link%<br/>or %ibexa_contact_link%]]></source>
-        <target state="translated"><![CDATA[Consulta la documentación %ibexa_documentation_link%<br/>o %ibexa_contact_link%]]></target>
-        <note>key: base.visit_support</note>
+      <trans-unit id="b5305384fa0fd949ec756891f50f093fd26dd06c" resname="base.sign_in">
+        <source>Sign in to Cohesivo</source>
+        <target state="translated">Inicia sesión en Cohesivo</target>
+        <note>key: base.sign_in</note>
       </trans-unit>
-      <trans-unit id="59c7ae16de21fe5b4f16ac740a708e72fff4654a" resname="base.welcome">
-        <source><![CDATA[Welcome to<br/> Ibexa DXP]]></source>
-        <target state="translated"><![CDATA[Te damos la bienvenida a<br/> Ibexa DXP]]></target>
-        <note>key: base.welcome</note>
+      <trans-unit id="88a1ca3feeca0c47f32329bac911563a1120b8eb" resname="base.support">
+        <source>Support</source>
+        <target state="translated">Soporte</target>
+        <note>key: base.support</note>
       </trans-unit>
       <trans-unit id="d21d07085caa55b0fee2fc054a6878bbdb24ae78" resname="breadcrumb.admin">
         <source>Admin</source>
@@ -140,11 +145,6 @@
         <source>This content is used by other Content item(s). To avoid errors, update or remove all related content listed in the Relations tab.</source>
         <target state="translated">Este contenido es utilizado por otros ítems de contenido. Para evitar errores, actualiza o elimina todo el contenido relacionado que figura en la pestaña Relaciones.</target>
         <note>key: content.hide.modal.warning_content_used_by_other_content</note>
-      </trans-unit>
-      <trans-unit id="fb19ae886e63bac3aa3b851ac00aae8a3b777992" resname="content.in_trash">
-        <source>In Trash</source>
-        <target state="translated">En la Papelera</target>
-        <note>key: content.in_trash</note>
       </trans-unit>
       <trans-unit id="02f6ddfcdd8bbd05cdd1b954503a3801288b74eb" resname="content_type.modal.message">
         <source>Do you want to delete the content type?</source>
@@ -256,6 +256,21 @@
         <target state="translated">Lo sentimos, esta página no está disponible</target>
         <note>key: error.page.404.title</note>
       </trans-unit>
+      <trans-unit id="09bb755e1c17c18536fc7b0dc258ca692e4a17ab" resname="error.page.405.actions">
+        <source><![CDATA[Go back to the <a href="%dashboard%">dashboard</a> or <a href="%search%">search</a> for another item.]]></source>
+        <target state="translated"><![CDATA[Volver al <a href="%dashboard%">panel</a> o <a href="%search%">buscar</a> otro elemento.]]></target>
+        <note>key: error.page.405.actions</note>
+      </trans-unit>
+      <trans-unit id="d4ab8cd5c5505500d4b650eb4b757b0a1761c32e" resname="error.page.405.sub_title">
+        <source>The requested method is not allowed for this page.</source>
+        <target state="translated">El método solicitado no está permitido para esta página.</target>
+        <note>key: error.page.405.sub_title</note>
+      </trans-unit>
+      <trans-unit id="95ee0da0a43116ba2d3252675d6afcd38a77d084" resname="error.page.405.title">
+        <source>This action isn't available</source>
+        <target state="translated">Esta acción no está disponible</target>
+        <note>key: error.page.405.title</note>
+      </trans-unit>
       <trans-unit id="a599d59a63814826906caa9842f0b3c33db24d09" resname="error.page.default.actions">
         <source><![CDATA[Contact you Administrator to report the problem.<br/>Go back to the <a href="%dashboard%">dashboard</a> or reload the application.]]></source>
         <target state="translated"><![CDATA[Ponte en contacto con tu administrador para notificar el problema.<br/>Volver al <a href="%dashboard%">panel</a> o volver a cargar la aplicación.]]></target>
@@ -302,8 +317,8 @@
         <note>key: ezplatform.registration_confirmation.message</note>
       </trans-unit>
       <trans-unit id="40dd2934190789b016771a0fc3b41dcdfe0bb920" resname="ezplatform.reset_user_password.change_password">
-        <source>Change password</source>
-        <target state="translated">Cambiar contraseña</target>
+        <source>Set new password</source>
+        <target state="translated">Establecer nueva contraseña</target>
         <note>key: ezplatform.reset_user_password.change_password</note>
       </trans-unit>
       <trans-unit id="8359e9b6409139537d0eaeeacaedbc4d0912a105" resname="ezplatform.reset_user_password.link_is_not_valid">
@@ -311,34 +326,24 @@
         <target state="translated"><![CDATA[Este enlace ya no es válido, puedes <a href="%forgot_user_password%">generar un nuevo enlace</a> para restablecer tu contraseña.]]></target>
         <note>key: ezplatform.reset_user_password.link_is_not_valid</note>
       </trans-unit>
+      <trans-unit id="63bb0b41d6faeb69ac9495fa5b0e0244a95b5ccb" resname="ezplatform.reset_user_password.requirements_intro">
+        <source>To keep your account secure, your password must meet the following requirements:</source>
+        <target state="translated">Para mantener tu cuenta segura, tu contraseña debe cumplir los siguientes requisitos:</target>
+        <note>key: ezplatform.reset_user_password.requirements_intro</note>
+      </trans-unit>
       <trans-unit id="5149c594d64197e519d38a1a2e7368140716bb81" resname="ezplatform.reset_user_password.success">
-        <source><![CDATA[Your password has been changed. You can <a href="%login%">log in</a> to Ibexa DXP.]]></source>
-        <target state="translated"><![CDATA[Se ha cambiado tu contraseña. Puedes <a href="%login%">iniciar sesión</a> en Ibexa DXP.]]></target>
+        <source><![CDATA[Your password has been changed. You can <a class="ibexa-login__reset-password-alert-link" href="%login%">log in</a> to Cohesivo.]]></source>
+        <target state="translated"><![CDATA[Tu contraseña ha sido cambiada. Puedes <a class="ibexa-login__reset-password-alert-link" href="%login%">iniciar sesión</a> en Cohesivo.]]></target>
         <note>key: ezplatform.reset_user_password.success</note>
-      </trans-unit>
-      <trans-unit id="bd5ae6bdfe2b60c317c3b47f27c5bf5a264b71ba" resname="fieldview.toggler.hide">
-        <source>Hide</source>
-        <target state="translated">Ocultar</target>
-        <note>key: fieldview.toggler.hide</note>
-      </trans-unit>
-      <trans-unit id="b42fcb4c20b25c6bf6a9144cde8df1167b915bb5" resname="fieldview.toggler.show">
-        <source>Show</source>
-        <target state="translated">Mostrar</target>
-        <note>key: fieldview.toggler.show</note>
       </trans-unit>
       <trans-unit id="5cf420af18fd4a8d856fd30bc13aea5039369f9b" resname="form.cancel">
         <source>Cancel</source>
         <target state="translated">Cancelar</target>
         <note>key: form.cancel</note>
       </trans-unit>
-      <trans-unit id="1c83b9fb831b59adffc151e074e3940afb422d59" resname="ibexa.forgot_user_password.reset_your_password">
-        <source>Reset your password</source>
-        <target state="translated">Restablecer tu contraseña</target>
-        <note>key: ibexa.forgot_user_password.reset_your_password</note>
-      </trans-unit>
       <trans-unit id="621bf74d73c79b7c57b8a0ce6f46e3069e237ba6" resname="ibexa.forgot_user_password.success">
-        <source><![CDATA[<p>If you don’t receive the email, double check that you entered the correct email address and check your spam folder.</p>]]></source>
-        <target state="translated"><![CDATA[<p>En caso de no recibir el correo electrónico, comprueba que hayas introducido la dirección de correo electrónico correcta y revisa tu carpeta de correo no deseado.</p>]]></target>
+        <source><![CDATA[<p>If you don’t receive the email, double-check your email address and spam folder.</p>]]></source>
+        <target state="translated"><![CDATA[<p>Si no recibes el correo electrónico, revisa tu dirección de correo y la carpeta de spam.</p>]]></target>
         <note>key: ibexa.forgot_user_password.success</note>
       </trans-unit>
       <trans-unit id="7c3724a02caf347d184892eab61db61ec54c1439" resname="ibexa.forgot_user_password.success.alert">
@@ -551,20 +556,15 @@
         <target state="translated">Intercambiar el ítem de contenido en esta ubicación por otro</target>
         <note>key: tab.locations.swap_with_another</note>
       </trans-unit>
-      <trans-unit id="a602612589c6e902caaf8acf1fd51fcd215955f1" resname="tab.versions.table.author.not_found">
-        <source>Can't fetch contributor</source>
-        <target state="translated">No se puede recuperar el contribuidor</target>
-        <note>key: tab.versions.table.author.not_found</note>
+      <trans-unit id="3d4e361d043249c5ff2cd7decc8928da3f3f41ff" resname="tab.view.details">
+        <source>Details</source>
+        <target state="translated">Detalles</target>
+        <note>key: tab.view.details</note>
       </trans-unit>
-      <trans-unit id="f776c84d19e4a757aecdf2cc52aef393a60f7a38" resname="tab.view.descriptions">
-        <source>Descriptions</source>
-        <target state="translated">Descripciones</target>
-        <note>key: tab.view.descriptions</note>
-      </trans-unit>
-      <trans-unit id="1246bcf8752e249bdec2067d43cfae2a5103bc5f" resname="tab.view.preview">
-        <source>Preview</source>
-        <target state="translated">Previsualización</target>
-        <note>key: tab.view.preview</note>
+      <trans-unit id="0c8a1d712272045378f455cf7a90795152fbfb92" resname="tab.view.display_fields_in">
+        <source>Display fields in</source>
+        <target state="translated">Mostrar campos en</target>
+        <note>key: tab.view.display_fields_in</note>
       </trans-unit>
       <trans-unit id="021066e1b5ed5c74ef8d23b0a14f9f6038280f56" resname="tag_view_select.change">
         <source>Change %type%</source>
@@ -680,11 +680,6 @@
         <source>Are you sure you want to delete selected URL wildcard(s)?</source>
         <target state="translated">¿Seguro que quieres eliminar los comodines de URL seleccionados?</target>
         <note>key: url_wildcard.modal.message</note>
-      </trans-unit>
-      <trans-unit id="cc411f80de934035a8572d79cb383398775f3cde" resname="user_menu.popup_menu.title">
-        <source>Logged as %userName%</source>
-        <target state="translated">Registrado como %userName%</target>
-        <note>key: user_menu.popup_menu.title</note>
       </trans-unit>
     </body>
   </file>

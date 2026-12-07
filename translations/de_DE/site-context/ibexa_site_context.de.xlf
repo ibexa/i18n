@@ -6,10 +6,1150 @@
       <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
     </header>
     <body>
+      <trans-unit id="8b71654474e718dd23bc5cd4b8a82369c4352241" resname="attribute_definition.breadcrumb.list">
+        <source>Attribute definitions</source>
+        <target state="translated">Attributdefinitionen</target>
+        <note>key: attribute_definition.breadcrumb.list</note>
+      </trans-unit>
+      <trans-unit id="f2642a60b08f8f025cef73f626ddc8bb0ea0d8de" resname="attribute_definition.create.action_name">
+        <source>Creating</source>
+        <target state="translated">Wird erstellt</target>
+        <note>key: attribute_definition.create.action_name</note>
+      </trans-unit>
+      <trans-unit id="a176cd086968179583a7c18d6e30056f3baba7b6" resname="attribute_definition.create.title">
+        <source>New attribute definition</source>
+        <target state="translated">Neue Attributdefinition</target>
+        <note>key: attribute_definition.create.title</note>
+      </trans-unit>
+      <trans-unit id="044efae053653ec1062c976624e43f5665ed2898" resname="attribute_definition.delete.bulk.confirm.message">
+        <source>Delete the selected attribute definitions permanently?</source>
+        <target state="translated">Ausgewählte Attributdefinitionen dauerhaft löschen?</target>
+        <note>key: attribute_definition.delete.bulk.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="dbcfc69413dd5517a839f97929d5fe395eac70b2" resname="attribute_definition.delete.confirm.message">
+        <source>Delete the attribute definition?</source>
+        <target state="translated">Attributdefinition löschen?</target>
+        <note>key: attribute_definition.delete.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="9ddab215318bfa8f20971fdb3e066aadcaa25a89" resname="attribute_definition.delete.error">
+        <source>Attribute definition '%identifier%' cannot be deleted.</source>
+        <target state="translated">Attributdefinition '%identifier%' kann nicht gelöscht werden.</target>
+        <note>key: attribute_definition.delete.error</note>
+      </trans-unit>
+      <trans-unit id="d61f38a2f05358a6b6ae9a8575336fa35c9e9e44" resname="attribute_definition.delete.success">
+        <source>{1}Attribute definition '%deletedIdentifiers%' deleted.|]1,Inf[ Attribute definitions '%deletedIdentifiers%' deleted.</source>
+        <target state="translated">{1}Attributdefinition '%deletedIdentifiers%' gelöscht.|]1,Inf[ Attributdefinitionen '%deletedIdentifiers%' gelöscht.</target>
+        <note>key: attribute_definition.delete.success</note>
+      </trans-unit>
+      <trans-unit id="7c9b5d83c5e2ae50eb0958fdea57805d3deca6c8" resname="attribute_definition.details.attribute_group">
+        <source>Attribute group</source>
+        <target state="translated">Attributgruppe</target>
+        <note>key: attribute_definition.details.attribute_group</note>
+      </trans-unit>
+      <trans-unit id="7db2a51618293df59b9fcae9f1eaff16e7e62556" resname="attribute_definition.details.description">
+        <source>Description</source>
+        <target state="translated">Beschreibung</target>
+        <note>key: attribute_definition.details.description</note>
+      </trans-unit>
+      <trans-unit id="29d508b6272ba950d3c9f0a5dc77554382d9e10f" resname="attribute_definition.details.headline">
+        <source>Attribute definition information</source>
+        <target state="translated">Informationen zur Attributdefinition</target>
+        <note>key: attribute_definition.details.headline</note>
+      </trans-unit>
+      <trans-unit id="992234613187e75dcf6428185ae62777e18afe49" resname="attribute_definition.details.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: attribute_definition.details.identifier</note>
+      </trans-unit>
+      <trans-unit id="98d3d3b7e6c1873a0d852f28b18ceaeec38d2cb9" resname="attribute_definition.details.languages">
+        <source>Available languages</source>
+        <target state="translated">Verfügbare Sprachen</target>
+        <note>key: attribute_definition.details.languages</note>
+      </trans-unit>
+      <trans-unit id="ac4c98d3883aa5330f797675942b7af040ff9216" resname="attribute_definition.details.options.choices">
+        <source>Choices</source>
+        <target state="translated">Auswahlen</target>
+        <note>key: attribute_definition.details.options.choices</note>
+      </trans-unit>
+      <trans-unit id="add85b67ca8c57d71d85b109478495d9d1916084" resname="attribute_definition.details.options.headline">
+        <source>Options</source>
+        <target state="translated">Optionen</target>
+        <note>key: attribute_definition.details.options.headline</note>
+      </trans-unit>
+      <trans-unit id="16304c0fe4f7cce23111c16ed0cd1d9d58d57dbb" resname="attribute_definition.details.options.multiple">
+        <source>Multiple selection</source>
+        <target state="translated">Mehrfachauswahl</target>
+        <note>key: attribute_definition.details.options.multiple</note>
+      </trans-unit>
+      <trans-unit id="1dbf70cde148e0b8f1e08d0f7f495234786747ad" resname="attribute_definition.details.position">
+        <source>Position</source>
+        <target state="translated">Position</target>
+        <note>key: attribute_definition.details.position</note>
+      </trans-unit>
+      <trans-unit id="cb8ce01fb70caf2f16243d6655c109dc3d773af9" resname="attribute_definition.details.required">
+        <source>Required</source>
+        <target state="translated">Erforderlich</target>
+        <note>key: attribute_definition.details.required</note>
+      </trans-unit>
+      <trans-unit id="28f2a6803f0b7680c908dab446aa9f46e844464d" resname="attribute_definition.details.translatable">
+        <source>Translatable</source>
+        <target state="translated">Übersetzbar</target>
+        <note>key: attribute_definition.details.translatable</note>
+      </trans-unit>
+      <trans-unit id="93e14c6f6ce288a8a7a772c900382f3ad80558f4" resname="attribute_definition.details.type_identifier">
+        <source>Type identifier</source>
+        <target state="translated">Typ-Bezeichner</target>
+        <note>key: attribute_definition.details.type_identifier</note>
+      </trans-unit>
+      <trans-unit id="764ab10247be5f35c0a8a7145c54838b25d6c956" resname="attribute_definition.details.value.no">
+        <source>No</source>
+        <target state="translated">Nein</target>
+        <note>key: attribute_definition.details.value.no</note>
+      </trans-unit>
+      <trans-unit id="b76d7c1afd2b4a019781cf20d812a8c8258f3dcd" resname="attribute_definition.details.value.yes">
+        <source>Yes</source>
+        <target state="translated">Ja</target>
+        <note>key: attribute_definition.details.value.yes</note>
+      </trans-unit>
+      <trans-unit id="3958a161fc6e643954d3015893d5c4163bea8bdc" resname="attribute_definition.edit.action_name">
+        <source>Editing</source>
+        <target state="translated">Wird bearbeitet</target>
+        <note>key: attribute_definition.edit.action_name</note>
+      </trans-unit>
+      <trans-unit id="70c26447a0be20a43b0432bf53b10a0a7709a3e3" resname="attribute_definition.form.attribute_group">
+        <source>Attribute group</source>
+        <target state="translated">Attributgruppe</target>
+        <note>key: attribute_definition.form.attribute_group</note>
+      </trans-unit>
+      <trans-unit id="259cab09b1b87b809f8cd608b76d2295904cf36c" resname="attribute_definition.form.attribute_group.none">
+        <source>Not selected</source>
+        <target state="translated">Nicht ausgewählt</target>
+        <note>key: attribute_definition.form.attribute_group.none</note>
+      </trans-unit>
+      <trans-unit id="cbf26c204f3d71ed357adf558bfcdfa69d6840e4" resname="attribute_definition.form.description">
+        <source>Description</source>
+        <target state="translated">Beschreibung</target>
+        <note>key: attribute_definition.form.description</note>
+      </trans-unit>
+      <trans-unit id="ea044c9e2d5c2756f4a7f0d4e5e7695115096632" resname="attribute_definition.form.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: attribute_definition.form.identifier</note>
+      </trans-unit>
+      <trans-unit id="0fa1d4cfcaf060abc7747b2cba1352da26231935" resname="attribute_definition.form.language">
+        <source>Language</source>
+        <target state="translated">Sprache</target>
+        <note>key: attribute_definition.form.language</note>
+      </trans-unit>
+      <trans-unit id="3863bd1e25af2d7563dfe0bf83a5956bff883b7c" resname="attribute_definition.form.position">
+        <source>Position</source>
+        <target state="translated">Position</target>
+        <note>key: attribute_definition.form.position</note>
+      </trans-unit>
+      <trans-unit id="72b737f9c6f7e5c9ff8a872da08a6d9009dcc1fa" resname="attribute_definition.form.required">
+        <source>Required</source>
+        <target state="translated">Erforderlich</target>
+        <note>key: attribute_definition.form.required</note>
+      </trans-unit>
+      <trans-unit id="6cac5cf52481745a0116b16d4e220d1189aacb48" resname="attribute_definition.form.translatable">
+        <source>Translatable</source>
+        <target state="translated">Übersetzbar</target>
+        <note>key: attribute_definition.form.translatable</note>
+      </trans-unit>
+      <trans-unit id="6c5fe1fb9bc86433c3752e41b30fcc9321a6bf1f" resname="attribute_definition.form.type_identifier">
+        <source>Type identifier</source>
+        <target state="translated">Typ-Bezeichner</target>
+        <note>key: attribute_definition.form.type_identifier</note>
+      </trans-unit>
+      <trans-unit id="db823b8638915546f943cbfdf7a0c1127a81916e" resname="attribute_definition.form.type_identifier.none">
+        <source>Choose an option</source>
+        <target state="translated">Wählen Sie eine Option</target>
+        <note>key: attribute_definition.form.type_identifier.none</note>
+      </trans-unit>
+      <trans-unit id="c23f1e44c0b07d801496c902e2cc02e13baa1a69" resname="attribute_definition.list.action.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: attribute_definition.list.action.create</note>
+      </trans-unit>
+      <trans-unit id="872e12b6f0de6d7fd282e064cfdeb202d3c98b69" resname="attribute_definition.list.action.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_definition.list.action.delete</note>
+      </trans-unit>
+      <trans-unit id="5cf8cb97f4af2ecbec7ca4e7c868775ca8388887" resname="attribute_definition.list.column.attribute_group">
+        <source>Attribute group</source>
+        <target state="translated">Attributgruppe</target>
+        <note>key: attribute_definition.list.column.attribute_group</note>
+      </trans-unit>
+      <trans-unit id="6e753713190e9767944a16fe7a3a2e6d0a30404e" resname="attribute_definition.list.column.description">
+        <source>Description</source>
+        <target state="translated">Beschreibung</target>
+        <note>key: attribute_definition.list.column.description</note>
+      </trans-unit>
+      <trans-unit id="ca1ef7ad45f0c2fa70abd4b0ef24e47a551a4dc2" resname="attribute_definition.list.column.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: attribute_definition.list.column.identifier</note>
+      </trans-unit>
+      <trans-unit id="a1cec4bdf687750b84989eab8b3f82e55724da7f" resname="attribute_definition.list.column.position">
+        <source>Position</source>
+        <target state="translated">Position</target>
+        <note>key: attribute_definition.list.column.position</note>
+      </trans-unit>
+      <trans-unit id="09a285870054fea135ba0ae4c902e7dd2ae43f77" resname="attribute_definition.list.column.required">
+        <source>Required</source>
+        <target state="translated">Erforderlich</target>
+        <note>key: attribute_definition.list.column.required</note>
+      </trans-unit>
+      <trans-unit id="81fa20f42fa9300ff31ba8e94f8ea58d767af28b" resname="attribute_definition.list.column.translatable">
+        <source>Translatable</source>
+        <target state="translated">Übersetzbar</target>
+        <note>key: attribute_definition.list.column.translatable</note>
+      </trans-unit>
+      <trans-unit id="98eb7823f774a3b9ecee5fa20029a65061f34717" resname="attribute_definition.list.column.type_identifier">
+        <source>Type identifier</source>
+        <target state="translated">Typ-Bezeichner</target>
+        <note>key: attribute_definition.list.column.type_identifier</note>
+      </trans-unit>
+      <trans-unit id="9f0c6c4c7905a9fc0d9287cd56889b3403cce50f" resname="attribute_definition.list.empty.action">
+        <source>Try different search criteria.</source>
+        <target state="translated">Probieren Sie es mit anderen Suchkriterien.</target>
+        <note>key: attribute_definition.list.empty.action</note>
+      </trans-unit>
+      <trans-unit id="f86aec073df655c47b8b58e02981b8288a9401e3" resname="attribute_definition.list.empty.info">
+        <source>No attribute definitions found.</source>
+        <target state="translated">Keine Attributdefinitionen gefunden.</target>
+        <note>key: attribute_definition.list.empty.info</note>
+      </trans-unit>
+      <trans-unit id="2748c3e607a4ee0656295cb6c88fad797eef100b" resname="attribute_definition.list.title">
+        <source>Attribute definitions</source>
+        <target state="translated">Attributdefinitionen</target>
+        <note>key: attribute_definition.list.title</note>
+      </trans-unit>
+      <trans-unit id="2b05f04fa81faa15e355c35d3d0e65f350bd7f77" resname="attribute_definition.list.value.no">
+        <source>No</source>
+        <target state="translated">Nein</target>
+        <note>key: attribute_definition.list.value.no</note>
+      </trans-unit>
+      <trans-unit id="e48faccdc4a45efd3e04d1dcfdbc1e31595883da" resname="attribute_definition.list.value.yes">
+        <source>Yes</source>
+        <target state="translated">Ja</target>
+        <note>key: attribute_definition.list.value.yes</note>
+      </trans-unit>
+      <trans-unit id="4c8fb0cc7749bb3f52806014ea8fc11484be1061" resname="attribute_definition.options.select.choice.label">
+        <source>Label</source>
+        <target state="translated">Kennzeichnung</target>
+        <note>key: attribute_definition.options.select.choice.label</note>
+      </trans-unit>
+      <trans-unit id="712447259a292853131a2c83beae8fa66491f690" resname="attribute_definition.options.select.choice.value">
+        <source>Value</source>
+        <target state="translated">Wert</target>
+        <note>key: attribute_definition.options.select.choice.value</note>
+      </trans-unit>
+      <trans-unit id="70582197e33e2d1783a2130e746c6473a5d744b4" resname="attribute_definition.options.select.choices">
+        <source>Choices</source>
+        <target state="translated">Auswahlen</target>
+        <note>key: attribute_definition.options.select.choices</note>
+      </trans-unit>
+      <trans-unit id="d05e19e5cb2c6623c05e1c043f633f59716e2f96" resname="attribute_definition.options.select.choices.add">
+        <source>Add</source>
+        <target state="translated">Hinzufügen</target>
+        <note>key: attribute_definition.options.select.choices.add</note>
+      </trans-unit>
+      <trans-unit id="7f5c26d43930e8952c0af019a113131f4e8746b7" resname="attribute_definition.options.select.choices.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_definition.options.select.choices.delete</note>
+      </trans-unit>
+      <trans-unit id="8093f96e2df7d8115aecdbf1cb7b6264b631772b" resname="attribute_definition.options.select.choices.label">
+        <source>Label</source>
+        <target state="translated">Kennzeichnung</target>
+        <note>key: attribute_definition.options.select.choices.label</note>
+      </trans-unit>
+      <trans-unit id="603ac94ab76451d297c3afcd14879c6cf466d42c" resname="attribute_definition.options.select.choices.title">
+        <source>List of choices</source>
+        <target state="translated">Auswahlliste</target>
+        <note>key: attribute_definition.options.select.choices.title</note>
+      </trans-unit>
+      <trans-unit id="1c01ff72df99ddbbce000aeb369ecd22ad4eb6ab" resname="attribute_definition.options.select.choices.value">
+        <source>Value</source>
+        <target state="translated">Wert</target>
+        <note>key: attribute_definition.options.select.choices.value</note>
+      </trans-unit>
+      <trans-unit id="458a099a845925e33e55a7378c3987e4248a5ab1" resname="attribute_definition.options.select.multiple">
+        <source>Multiple selection</source>
+        <target state="translated">Mehrfachauswahl</target>
+        <note>key: attribute_definition.options.select.multiple</note>
+      </trans-unit>
+      <trans-unit id="8737bf7b12def2eadd356776068bb73901ea997f" resname="attribute_definition.pre_create.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: attribute_definition.pre_create.create</note>
+      </trans-unit>
+      <trans-unit id="9098662f5710e7a75426fc41ebeef4c48c5f62d1" resname="attribute_definition.pre_create.discard">
+        <source>Discard</source>
+        <target state="translated">Verwerfen</target>
+        <note>key: attribute_definition.pre_create.discard</note>
+      </trans-unit>
+      <trans-unit id="0dd637623f18e3b16faa51733735e5e35da99cd0" resname="attribute_definition.pre_create.title">
+        <source>Create attribute definition</source>
+        <target state="translated">Attributdefinition erstellen</target>
+        <note>key: attribute_definition.pre_create.title</note>
+      </trans-unit>
+      <trans-unit id="f0aeb2b5636566267e8131690cca8971f0b37ad3" resname="attribute_definition.pre_create.type_identifier.required">
+        <source>Type identifier is required.</source>
+        <target state="translated">Typ-Bezeichner ist erforderlich.</target>
+        <note>key: attribute_definition.pre_create.type_identifier.required</note>
+      </trans-unit>
+      <trans-unit id="f250f1d3be82bb6da8a179fee05b1b72c780db2c" resname="attribute_definition.search.placeholder">
+        <source>Search by identifier...</source>
+        <target state="translated">Nach Bezeichner suchen...</target>
+        <note>key: attribute_definition.search.placeholder</note>
+      </trans-unit>
+      <trans-unit id="50d5641f7d30f351bf8517753e50695eca8a63d9" resname="attribute_definition.tab.details.name">
+        <source>Details</source>
+        <target state="translated">Details</target>
+        <note>key: attribute_definition.tab.details.name</note>
+      </trans-unit>
+      <trans-unit id="23694475870fa8a1bec413ea1c97eade1c1c1d7e" resname="attribute_definition.tab.translations.name">
+        <source>Translations</source>
+        <target state="translated">Übersetzungen</target>
+        <note>key: attribute_definition.tab.translations.name</note>
+      </trans-unit>
+      <trans-unit id="e4bcfd792143d8bc624008a22dc753da3f32edce" resname="attribute_definition.translation.action.add">
+        <source>Add</source>
+        <target state="translated">Hinzufügen</target>
+        <note>key: attribute_definition.translation.action.add</note>
+      </trans-unit>
+      <trans-unit id="54d854d13df7212489b15bd5c0252d02d178a4bc" resname="attribute_definition.translation.action.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_definition.translation.action.delete</note>
+      </trans-unit>
+      <trans-unit id="4244eb5089b78a1e095c2d9cdc786e806ad64063" resname="attribute_definition.translation.action.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: attribute_definition.translation.action.edit</note>
+      </trans-unit>
+      <trans-unit id="b75841767f131d5a9f0108ae7fe7fbe87542d450" resname="attribute_definition.translation.add.cancel">
+        <source>Cancel</source>
+        <target state="translated">Abbrechen</target>
+        <note>key: attribute_definition.translation.add.cancel</note>
+      </trans-unit>
+      <trans-unit id="bfca03d086d57a9cc0c45d82d12206f85374dd4a" resname="attribute_definition.translation.add.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: attribute_definition.translation.add.create</note>
+      </trans-unit>
+      <trans-unit id="68d08fed0c8a8535a87c21dc51efdd68b9404844" resname="attribute_definition.translation.add.title">
+        <source>Create a new translation</source>
+        <target state="translated">Eine neue Übersetzung erstellen</target>
+        <note>key: attribute_definition.translation.add.title</note>
+      </trans-unit>
+      <trans-unit id="913883724dbe03be8eef061aa6f39604ba50fdd8" resname="attribute_definition.translation.base_language">
+        <source>Base translation</source>
+        <target state="translated">Basistranslation</target>
+        <note>key: attribute_definition.translation.base_language</note>
+      </trans-unit>
+      <trans-unit id="a7d492fc9e04aeacd5946a558480ad6649c060c3" resname="attribute_definition.translation.base_language.none">
+        <source>Not selected</source>
+        <target state="translated">Nicht ausgewählt</target>
+        <note>key: attribute_definition.translation.base_language.none</note>
+      </trans-unit>
+      <trans-unit id="2598b355abb97f1ce59ae490edd98a4f658952ca" resname="attribute_definition.translation.delete.confirm.message">
+        <source>Delete the translations permanently?</source>
+        <target state="translated">Die Übersetzungen endgültig löschen?</target>
+        <note>key: attribute_definition.translation.delete.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="5bd0ba6cb90f07ce12e6a80287b0296b1f2edd14" resname="attribute_definition.translation.delete.remove">
+        <source>Remove translation</source>
+        <target state="translated">Übersetzung entfernen</target>
+        <note>key: attribute_definition.translation.delete.remove</note>
+      </trans-unit>
+      <trans-unit id="d710afc3f10e75a1a6473c8a93881453250eef67" resname="attribute_definition.translation.delete.success">
+        <source>{1}Translation in '%languageCodes%' of attribute definition '%identifier%' deleted.|]1,Inf[ Translations in '%languageCodes%' of attribute definition '%identifier%' deleted.</source>
+        <target state="translated">{1}Übersetzung in '%languageCodes%' der Attributdefinition '%identifier%' gelöscht.|]1,Inf[ Übersetzungen in '%languageCodes%' der Attributdefinition '%identifier%' gelöscht.</target>
+        <note>key: attribute_definition.translation.delete.success</note>
+      </trans-unit>
+      <trans-unit id="521a1902c64b4f5b20f9dfa7cb96d6a7e0929cc5" resname="attribute_definition.translation.description">
+        <source>Description</source>
+        <target state="translated">Beschreibung</target>
+        <note>key: attribute_definition.translation.description</note>
+      </trans-unit>
+      <trans-unit id="8fe14e39ead3f54c79f3096820e346de2056426c" resname="attribute_definition.translation.headline">
+        <source>Translation manager</source>
+        <target state="translated">Übersetzungsmanager</target>
+        <note>key: attribute_definition.translation.headline</note>
+      </trans-unit>
+      <trans-unit id="61d02f0fc520e34284ec3f0424dca126b4cb52d1" resname="attribute_definition.translation.language">
+        <source>New translation language</source>
+        <target state="translated">Neue Übersetzungssprache</target>
+        <note>key: attribute_definition.translation.language</note>
+      </trans-unit>
+      <trans-unit id="58baa5ee94d733e1315d28f3b2690680c68fd43c" resname="attribute_definition.translation.language_code">
+        <source>Language code</source>
+        <target state="translated">Sprachcode</target>
+        <note>key: attribute_definition.translation.language_code</note>
+      </trans-unit>
+      <trans-unit id="e8d7715cf7960b010b6ab930268a637a63c83487" resname="attribute_definition.translation.language_name">
+        <source>Language name</source>
+        <target state="translated">Name der Sprache</target>
+        <note>key: attribute_definition.translation.language_name</note>
+      </trans-unit>
+      <trans-unit id="cb20e83dc6de6a46dad783842bc69bfada1d1ef7" resname="attribute_definition.view.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_definition.view.delete</note>
+      </trans-unit>
+      <trans-unit id="a2ccdf7fe7d85454f07c8a1db39d8fd0b0cf4cd5" resname="attribute_definition.view.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: attribute_definition.view.edit</note>
+      </trans-unit>
+      <trans-unit id="ef198a76186df8b1d52f5062698715d6130932fe" resname="attribute_group.breadcrumb.list">
+        <source>Attribute groups</source>
+        <target state="translated">Attributgruppen</target>
+        <note>key: attribute_group.breadcrumb.list</note>
+      </trans-unit>
+      <trans-unit id="bdcf27f7fc315dfe20cc9560b2156685c8ab2842" resname="attribute_group.create.action_name">
+        <source>Creating</source>
+        <target state="translated">Wird erstellt</target>
+        <note>key: attribute_group.create.action_name</note>
+      </trans-unit>
+      <trans-unit id="c4730f41050834da71dd2fa4f384ceecfa68203d" resname="attribute_group.create.title">
+        <source>New attribute group</source>
+        <target state="translated">Neue Attributgruppe</target>
+        <note>key: attribute_group.create.title</note>
+      </trans-unit>
+      <trans-unit id="f073886551bab562fd0ebf403bf1839232b326fe" resname="attribute_group.delete.bulk.confirm.message">
+        <source>Delete the selected attribute groups permanently?</source>
+        <target state="translated">Die ausgewählten Attributgruppen endgültig löschen?</target>
+        <note>key: attribute_group.delete.bulk.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="3976a113c92039b184972da009aee9a610a3b273" resname="attribute_group.delete.confirm.message">
+        <source>Delete the attribute group?</source>
+        <target state="translated">Die Attributgruppe löschen?</target>
+        <note>key: attribute_group.delete.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="30552733277a6898cd2caa45845f8118d645d2ee" resname="attribute_group.delete.error">
+        <source>Attribute group '%name%' cannot be deleted.</source>
+        <target state="translated">Attributgruppe '%name%' kann nicht gelöscht werden.</target>
+        <note>key: attribute_group.delete.error</note>
+      </trans-unit>
+      <trans-unit id="26fe3e0dccbca7e764dcbe65ae03ba58c9497fb4" resname="attribute_group.delete.success">
+        <source>{1}Attribute group '%deletedNames%' deleted.|]1,Inf[ Attribute groups '%deletedNames%' deleted.</source>
+        <target state="translated">{1}Die Attributgruppe „%deletedNames%“ wurde gelöscht.|]1,Inf[ Die Attributgruppen „%deletedNames%“ wurden gelöscht.</target>
+        <note>key: attribute_group.delete.success</note>
+      </trans-unit>
+      <trans-unit id="3823cce8a606f25ec77a9198d0a1d5c2673fe291" resname="attribute_group.details.headline">
+        <source>Attribute group information</source>
+        <target state="translated">Informationen zur Attributgruppe</target>
+        <note>key: attribute_group.details.headline</note>
+      </trans-unit>
+      <trans-unit id="62c8ee64dd955b7915c36bce44d47de5dae2397b" resname="attribute_group.details.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: attribute_group.details.identifier</note>
+      </trans-unit>
+      <trans-unit id="fc742d05059d20e144be5359b014e3fc62b0e7b8" resname="attribute_group.details.label">
+        <source>Label</source>
+        <target state="translated">Kennzeichnung</target>
+        <note>key: attribute_group.details.label</note>
+      </trans-unit>
+      <trans-unit id="9ecbb9c944d1036617e805f0c785aaed84fcf01d" resname="attribute_group.details.languages">
+        <source>Languages</source>
+        <target state="translated">Sprachen</target>
+        <note>key: attribute_group.details.languages</note>
+      </trans-unit>
+      <trans-unit id="27b6abd5e76b68ca068f0910008d8b8940d221e5" resname="attribute_group.edit.action_name">
+        <source>Editing</source>
+        <target state="translated">Wird bearbeitet</target>
+        <note>key: attribute_group.edit.action_name</note>
+      </trans-unit>
+      <trans-unit id="9a9733a3e4106f35af844e919feac8eba777b98e" resname="attribute_group.form.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: attribute_group.form.identifier</note>
+      </trans-unit>
+      <trans-unit id="b1d01bf22d3804ad81de859504592bc35213dafb" resname="attribute_group.form.label">
+        <source>Label</source>
+        <target state="translated">Kennzeichnung</target>
+        <note>key: attribute_group.form.label</note>
+      </trans-unit>
+      <trans-unit id="9016dece1d2ed38eed379144facc98acebbcddc8" resname="attribute_group.form.language">
+        <source>Language</source>
+        <target state="translated">Sprache</target>
+        <note>key: attribute_group.form.language</note>
+      </trans-unit>
+      <trans-unit id="6b3254aaa47032105920c16b2bbe6365f19e197b" resname="attribute_group.list.action.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: attribute_group.list.action.create</note>
+      </trans-unit>
+      <trans-unit id="e197913ed2aee57255004f4b4126ea07f99b9ede" resname="attribute_group.list.action.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_group.list.action.delete</note>
+      </trans-unit>
+      <trans-unit id="30312f90a8509d0f1768ceff1d2cfe8e9a03129d" resname="attribute_group.list.column.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: attribute_group.list.column.identifier</note>
+      </trans-unit>
+      <trans-unit id="3d7c6dcca2758727a3ea456aa8ff3cba16736c8f" resname="attribute_group.list.column.label">
+        <source>Label</source>
+        <target state="translated">Kennzeichnung</target>
+        <note>key: attribute_group.list.column.label</note>
+      </trans-unit>
+      <trans-unit id="e88060e56e93d77642c60b05ef5924986ed008a3" resname="attribute_group.list.empty.action">
+        <source>Try different search criteria.</source>
+        <target state="translated">Probieren Sie es mit anderen Suchkriterien.</target>
+        <note>key: attribute_group.list.empty.action</note>
+      </trans-unit>
+      <trans-unit id="caca66dfe6d20009255e8c8cfec6fcacdf452826" resname="attribute_group.list.empty.info">
+        <source>No attribute groups found.</source>
+        <target state="translated">Keine Attributgruppen gefunden.</target>
+        <note>key: attribute_group.list.empty.info</note>
+      </trans-unit>
+      <trans-unit id="99eb3af4dc09dcb2883296ac4187137c858ddfe1" resname="attribute_group.list.title">
+        <source>Attribute groups</source>
+        <target state="translated">Attributgruppen</target>
+        <note>key: attribute_group.list.title</note>
+      </trans-unit>
+      <trans-unit id="1d5e82bbb54cf9c44fc7f9abf7624f0e4a3f240e" resname="attribute_group.search.placeholder">
+        <source>Search by label...</source>
+        <target state="translated">Nach Kennzeichnung suchen...</target>
+        <note>key: attribute_group.search.placeholder</note>
+      </trans-unit>
+      <trans-unit id="9f7edee00411c5caee1825cdff0c59f4829f79a2" resname="attribute_group.tab.details.name">
+        <source>Details</source>
+        <target state="translated">Details</target>
+        <note>key: attribute_group.tab.details.name</note>
+      </trans-unit>
+      <trans-unit id="ce6a4935bc3b09273cf997a7cb6baad0301a0852" resname="attribute_group.tab.translations.name">
+        <source>Translations</source>
+        <target state="translated">Übersetzungen</target>
+        <note>key: attribute_group.tab.translations.name</note>
+      </trans-unit>
+      <trans-unit id="ccbd49590107da1435c956e6513af56cac76017d" resname="attribute_group.translation.action.add">
+        <source>Add</source>
+        <target state="translated">Hinzufügen</target>
+        <note>key: attribute_group.translation.action.add</note>
+      </trans-unit>
+      <trans-unit id="ec793a0217b54dd94bca364901f163e918581fd6" resname="attribute_group.translation.action.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_group.translation.action.delete</note>
+      </trans-unit>
+      <trans-unit id="3169615ac349dee2b96fae640f54248de2986604" resname="attribute_group.translation.action.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: attribute_group.translation.action.edit</note>
+      </trans-unit>
+      <trans-unit id="ba8d979a2580e7631dcdab9864cb9828164869f6" resname="attribute_group.translation.add.cancel">
+        <source>Cancel</source>
+        <target state="translated">Abbrechen</target>
+        <note>key: attribute_group.translation.add.cancel</note>
+      </trans-unit>
+      <trans-unit id="6ebe816046677621b39d6be34eef0ba7d51668c1" resname="attribute_group.translation.add.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: attribute_group.translation.add.create</note>
+      </trans-unit>
+      <trans-unit id="7cf9a6d3e69328ca8c4d8d071a4ea68608f492ff" resname="attribute_group.translation.add.title">
+        <source>Create a new translation</source>
+        <target state="translated">Eine neue Übersetzung erstellen</target>
+        <note>key: attribute_group.translation.add.title</note>
+      </trans-unit>
+      <trans-unit id="2dab3eaf2ae1cdca836203f5ec4e8875648c9835" resname="attribute_group.translation.base_language">
+        <source>Base translation</source>
+        <target state="translated">Basistranslation</target>
+        <note>key: attribute_group.translation.base_language</note>
+      </trans-unit>
+      <trans-unit id="ddbf06c23bf61612f4f71546fa47a55571950e46" resname="attribute_group.translation.base_language.none">
+        <source>Not selected</source>
+        <target state="translated">Nicht ausgewählt</target>
+        <note>key: attribute_group.translation.base_language.none</note>
+      </trans-unit>
+      <trans-unit id="1ef18bd3ea1e42b862bf56b930a7e9e3c13c5c23" resname="attribute_group.translation.delete.confirm.message">
+        <source>Delete the translations permanently?</source>
+        <target state="translated">Die Übersetzungen endgültig löschen?</target>
+        <note>key: attribute_group.translation.delete.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="4ec732c3c51b70fa02b0d4f5f271af4ef2478f53" resname="attribute_group.translation.delete.remove">
+        <source>Remove translation</source>
+        <target state="translated">Übersetzung entfernen</target>
+        <note>key: attribute_group.translation.delete.remove</note>
+      </trans-unit>
+      <trans-unit id="06c1d74547eab9d475ca8296e0258a17a6d33889" resname="attribute_group.translation.delete.success">
+        <source>{1}Translation in '%languageCodes%' of attribute group '%name%' deleted.|]1,Inf[ Translations in '%languageCodes%' of attribute group '%name%' deleted.</source>
+        <target state="translated">{1}Übersetzung in '%languageCodes%' der Attributgruppe '%name%' gelöscht.|]1,Inf[ Übersetzungen in '%languageCodes%' der Attributgruppe '%name%' gelöscht.</target>
+        <note>key: attribute_group.translation.delete.success</note>
+      </trans-unit>
+      <trans-unit id="d92add711b7c6ef33d089eeea47639874d9f3f63" resname="attribute_group.translation.headline">
+        <source>Translation manager</source>
+        <target state="translated">Übersetzungsmanager</target>
+        <note>key: attribute_group.translation.headline</note>
+      </trans-unit>
+      <trans-unit id="73fdc368e503d16c69e1efc6bdef660c12776eed" resname="attribute_group.translation.label">
+        <source>Label</source>
+        <target state="translated">Kennzeichnung</target>
+        <note>key: attribute_group.translation.label</note>
+      </trans-unit>
+      <trans-unit id="7e85eb15e39a1350190b90b96e3acfdd2185ad92" resname="attribute_group.translation.language">
+        <source>New translation language</source>
+        <target state="translated">Neue Übersetzungssprache</target>
+        <note>key: attribute_group.translation.language</note>
+      </trans-unit>
+      <trans-unit id="02751601cb5f75dc53608044c1df643f94b2c3ec" resname="attribute_group.translation.language_code">
+        <source>Language code</source>
+        <target state="translated">Sprachcode</target>
+        <note>key: attribute_group.translation.language_code</note>
+      </trans-unit>
+      <trans-unit id="c0c775f544cf1a1d0c33ff5daed391c0e3aed637" resname="attribute_group.translation.language_name">
+        <source>Language name</source>
+        <target state="translated">Name der Sprache</target>
+        <note>key: attribute_group.translation.language_name</note>
+      </trans-unit>
+      <trans-unit id="dcad18dc479ae4a941cc430cece3ba419a2e88d1" resname="attribute_group.view.ai_system.info">
+        <source>This is a required, system attribute group that can not be removed.</source>
+        <target state="translated">Dies ist eine erforderliche System-Attributgruppe, die nicht entfernt werden kann.</target>
+        <note>key: attribute_group.view.ai_system.info</note>
+      </trans-unit>
+      <trans-unit id="592b7f7b39973e8d577fb8ceddf3002be195af8d" resname="attribute_group.view.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: attribute_group.view.delete</note>
+      </trans-unit>
+      <trans-unit id="d8b7b9089b8352da099325a822eb6a63154d810a" resname="attribute_group.view.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: attribute_group.view.edit</note>
+      </trans-unit>
+      <trans-unit id="6d8896dca49f5af8ace854d0e22387d55cd1ca7c" resname="brand_context.assignments.action.assign">
+        <source>Assign</source>
+        <target state="translated">Zuweisen</target>
+        <note>key: brand_context.assignments.action.assign</note>
+      </trans-unit>
+      <trans-unit id="f416669100ebf826fff5eb89218130c8e05d3488" resname="brand_context.assignments.action.assign_sites">
+        <source>Assign sites</source>
+        <target state="translated">Sites zuweisen</target>
+        <note>key: brand_context.assignments.action.assign_sites</note>
+      </trans-unit>
+      <trans-unit id="4462ce32cbdcbb9c81da4ee7e87be584b84465f2" resname="brand_context.assignments.action.unassign">
+        <source>Unassign</source>
+        <target state="translated">Zuweisung aufheben</target>
+        <note>key: brand_context.assignments.action.unassign</note>
+      </trans-unit>
+      <trans-unit id="8eed7a50483f0c112c5b22eb68741c0a16936828" resname="brand_context.assignments.headline">
+        <source>Assigned sites</source>
+        <target state="translated">Zugewiesene Sites</target>
+        <note>key: brand_context.assignments.headline</note>
+      </trans-unit>
+      <trans-unit id="415a60bbffa4f07b5c3e55299ce3b5f267978e39" resname="brand_context.assignments.modal.all_languages">
+        <source>All languages</source>
+        <target state="translated">Alle Sprachen</target>
+        <note>key: brand_context.assignments.modal.all_languages</note>
+      </trans-unit>
+      <trans-unit id="df5fed5e6cec1448a9c57ae3ff7245d548723158" resname="brand_context.assignments.modal.discard">
+        <source>Discard</source>
+        <target state="translated">Verwerfen</target>
+        <note>key: brand_context.assignments.modal.discard</note>
+      </trans-unit>
+      <trans-unit id="44122b36a42de5329918103a5289e73cf1f33492" resname="brand_context.assignments.modal.language">
+        <source>Language</source>
+        <target state="translated">Sprache</target>
+        <note>key: brand_context.assignments.modal.language</note>
+      </trans-unit>
+      <trans-unit id="709da5dc8cb3a0569dd7c1a006d151cba5fec93d" resname="brand_context.assignments.modal.search">
+        <source>Search...</source>
+        <target state="translated">Suche ...</target>
+        <note>key: brand_context.assignments.modal.search</note>
+      </trans-unit>
+      <trans-unit id="72e40a2178aa9c340e421b90de2ed79027b0496f" resname="brand_context.assignments.modal.taken_info">
+        <source>Some sites are already assigned to another brand context. To assign them here, first remove them from their current brand context.</source>
+        <target state="translated">Einige Sites sind bereits einem anderen Markenkontext zugewiesen. Um sie hier zuzuweisen, entfernen Sie sie zuerst aus ihrem aktuellen Markenkontext.</target>
+        <note>key: brand_context.assignments.modal.taken_info</note>
+      </trans-unit>
+      <trans-unit id="4a9d8b86f6bde5ae0d5f981cac433be99e4b7a1a" resname="brand_context.assignments.modal.title">
+        <source>Assign sites</source>
+        <target state="translated">Sites zuweisen</target>
+        <note>key: brand_context.assignments.modal.title</note>
+      </trans-unit>
+      <trans-unit id="38be9c501ad33d8ec4adb4b9edf91112a471bf75" resname="brand_context.assignments.remove.not_assigned">
+        <source>Site '%site%' is not assigned to brand context '%name%'.</source>
+        <target state="translated">Site '%site%' ist nicht dem Markenkontext '%name%' zugewiesen.</target>
+        <note>key: brand_context.assignments.remove.not_assigned</note>
+      </trans-unit>
+      <trans-unit id="6ca53b22b3d4d82ef809994c50c2c19fa69aaf9f" resname="brand_context.assignments.remove.success">
+        <source>Site '%site%' unassigned from brand context '%name%'.</source>
+        <target state="translated">Site '%site%' wurde vom Markenkontext '%name%' entfernt.</target>
+        <note>key: brand_context.assignments.remove.success</note>
+      </trans-unit>
+      <trans-unit id="f9f6f3f4eeba12b00e9998f07147b0407b890863" resname="brand_context.assignments.unassign.assigned_to">
+        <source>%site% is assigned to %name%.</source>
+        <target state="translated">%site% ist %name% zugewiesen.</target>
+        <note>key: brand_context.assignments.unassign.assigned_to</note>
+      </trans-unit>
+      <trans-unit id="823581939be866df077ae03e1bd2ca183b77d6ce" resname="brand_context.assignments.unassign.question">
+        <source>Unassign this site?</source>
+        <target state="translated">Zuweisung dieser Site aufheben?</target>
+        <note>key: brand_context.assignments.unassign.question</note>
+      </trans-unit>
+      <trans-unit id="dcc88348abffa35d10672b592d81707152ee142a" resname="brand_context.assignments.unassign.submit">
+        <source>Unassign</source>
+        <target state="translated">Zuweisung aufheben</target>
+        <note>key: brand_context.assignments.unassign.submit</note>
+      </trans-unit>
+      <trans-unit id="c09f60bf61f8e8ce5a4c91a9f26c916aa8906f20" resname="brand_context.assignments.unassign.title">
+        <source>Unassign</source>
+        <target state="translated">Zuweisung aufheben</target>
+        <note>key: brand_context.assignments.unassign.title</note>
+      </trans-unit>
+      <trans-unit id="d7fa0b02ba70d270fa6ddc846c7cf8d97e85ec32" resname="brand_context.assignments.update.save">
+        <source>Save</source>
+        <target state="translated">Speichern</target>
+        <note>key: brand_context.assignments.update.save</note>
+      </trans-unit>
+      <trans-unit id="5cb0430b60a5eda2aed6ae65dfa70ef97ede79eb" resname="brand_context.assignments.update.success">
+        <source>Site assignments of brand context '%name%' updated.</source>
+        <target state="translated">Site-Zuweisungen des Markenkontexts '%name%' aktualisiert.</target>
+        <note>key: brand_context.assignments.update.success</note>
+      </trans-unit>
+      <trans-unit id="2f835ae7b29086e6d23c7a45c5ff04df9c610522" resname="brand_context.breadcrumb.list">
+        <source>Brand context</source>
+        <target state="translated">Markenkontext</target>
+        <note>key: brand_context.breadcrumb.list</note>
+      </trans-unit>
+      <trans-unit id="c0c78e8b2bb215d50a189b927e70e6a199184833" resname="brand_context.breadcrumb.site_management">
+        <source>Sites</source>
+        <target state="translated">Sites</target>
+        <note>key: brand_context.breadcrumb.site_management</note>
+      </trans-unit>
+      <trans-unit id="9eaf03a50cade84ac152450f8cb485e5121c130b" resname="brand_context.create.action_name">
+        <source>Creating</source>
+        <target state="translated">Wird erstellt</target>
+        <note>key: brand_context.create.action_name</note>
+      </trans-unit>
+      <trans-unit id="192681894772742248d2f5013af49387a4844223" resname="brand_context.create.subtitle">
+        <source>in %language_name%</source>
+        <target state="translated">auf %language_name%</target>
+        <note>key: brand_context.create.subtitle</note>
+      </trans-unit>
+      <trans-unit id="d1a700e5ef7f61bc040ccb42934202f40dc8fc02" resname="brand_context.create.title">
+        <source>New Brand Context</source>
+        <target state="translated">Neuer Markenkontext</target>
+        <note>key: brand_context.create.title</note>
+      </trans-unit>
+      <trans-unit id="d7161069485131575f0f538754d90ab1fc57769a" resname="brand_context.delete.confirm.assigned_sites">
+        <source>Brand context %name% has assigned sites:</source>
+        <target state="translated">Markenkontext %name% hat zugewiesene Sites:</target>
+        <note>key: brand_context.delete.confirm.assigned_sites</note>
+      </trans-unit>
+      <trans-unit id="97edf35bd8df384dac58fbdc25c5673cae1f4e34" resname="brand_context.delete.confirm.message">
+        <source>Delete this brand context?</source>
+        <target state="translated">Diesen Markenkontext löschen?</target>
+        <note>key: brand_context.delete.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="3f0ea6aa98b8c1afbda454150d833142f30d7ce3" resname="brand_context.delete.success">
+        <source>{1}Brand context '%deletedNames%' deleted.|]1,Inf[ Brand contexts '%deletedNames%' deleted.</source>
+        <target state="translated">{1}Markenkontext '%deletedNames%' gelöscht.|]1,Inf[ Markenkontexte '%deletedNames%' gelöscht.</target>
+        <note>key: brand_context.delete.success</note>
+      </trans-unit>
+      <trans-unit id="f2e88c671129bcb9f0944a2e7b1fdb04ea228a14" resname="brand_context.edit.action_name">
+        <source>Editing</source>
+        <target state="translated">Wird bearbeitet</target>
+        <note>key: brand_context.edit.action_name</note>
+      </trans-unit>
+      <trans-unit id="66063c363536e8308cf65458a4f9147d68dcded1" resname="brand_context.form.color">
+        <source>Primary color</source>
+        <target state="translated">Primärfarbe</target>
+        <note>key: brand_context.form.color</note>
+      </trans-unit>
+      <trans-unit id="a3df9c92385bb9f7e999da5bc00f6c1e1b518719" resname="brand_context.form.color.help">
+        <source>Choose color from palette on the left side or fill in HEX value.</source>
+        <target state="translated">Wählen Sie eine Farbe aus der Palette links oder geben Sie einen HEX-Wert ein.</target>
+        <note>key: brand_context.form.color.help</note>
+      </trans-unit>
+      <trans-unit id="2e548aa9b2ca51dfc6e280c57de45d004307d137" resname="brand_context.form.color.swatch_label">
+        <source>Choose color from palette</source>
+        <target state="translated">Farbe aus Palette wählen</target>
+        <note>key: brand_context.form.color.swatch_label</note>
+      </trans-unit>
+      <trans-unit id="c80ae25277453ab5da480462c765b4f7657a30dd" resname="brand_context.form.content.udw_title">
+        <source>Select content</source>
+        <target state="translated">Inhalt auswählen</target>
+        <note>key: brand_context.form.content.udw_title</note>
+      </trans-unit>
+      <trans-unit id="d84cf2a8de1f9088dcea06f2a6e96f96d876eb79" resname="brand_context.form.content.unavailable">
+        <source>Content unavailable (#%id%)</source>
+        <target state="translated">Inhalt nicht verfügbar (#%id%)</target>
+        <note>key: brand_context.form.content.unavailable</note>
+      </trans-unit>
+      <trans-unit id="becc0200ac75959c5b4ef2138712dce32852ace1" resname="brand_context.form.description">
+        <source>Description</source>
+        <target state="translated">Beschreibung</target>
+        <note>key: brand_context.form.description</note>
+      </trans-unit>
+      <trans-unit id="b397bf349817e36e99f817109eac3103b2527527" resname="brand_context.form.identifier">
+        <source>Identifier</source>
+        <target state="translated">Bezeichner</target>
+        <note>key: brand_context.form.identifier</note>
+      </trans-unit>
+      <trans-unit id="20ac00273c1009ec7ee7c9a4fdd383d6f79e4baa" resname="brand_context.form.language">
+        <source>Language</source>
+        <target state="translated">Sprache</target>
+        <note>key: brand_context.form.language</note>
+      </trans-unit>
+      <trans-unit id="d0d248a5455e41976a883a5186e84c9059098110" resname="brand_context.form.logo">
+        <source>Logo</source>
+        <target state="translated">Logo</target>
+        <note>key: brand_context.form.logo</note>
+      </trans-unit>
+      <trans-unit id="f29e5266a4cfd5574762d2a992184c8afe562634" resname="brand_context.form.logo.drag_drop">
+        <source><![CDATA[Drag and drop image here or <br /><button class="ibexa-data-source__btn-add">Browse</button> to choose a file]]></source>
+        <target state="translated"><![CDATA[Bild per Drag-and-Drop hierher ziehen und ablegen oder <br /><button class="ibexa-data-source__btn-add">Durchsuchen</button>, um eine Datei auszuwählen]]></target>
+        <note>key: brand_context.form.logo.drag_drop</note>
+      </trans-unit>
+      <trans-unit id="09c223de3d80de130c8b2c401af90feb6755e2aa" resname="brand_context.form.logo.file_name">
+        <source>File name</source>
+        <target state="translated">Dateiname</target>
+        <note>key: brand_context.form.logo.file_name</note>
+      </trans-unit>
+      <trans-unit id="4a3cdad260c130a3ee069607ef035be9e4b1b3e7" resname="brand_context.form.logo.udw_title">
+        <source>Select image</source>
+        <target state="translated">Bild auswählen</target>
+        <note>key: brand_context.form.logo.udw_title</note>
+      </trans-unit>
+      <trans-unit id="c9b51b84d1a478f54d9184cb07c636f60873e311" resname="brand_context.form.logo.upload_error">
+        <source>Error while uploading image: %error%</source>
+        <target state="translated">Fehler beim Hochladen des Bildes: %error%</target>
+        <note>key: brand_context.form.logo.upload_error</note>
+      </trans-unit>
+      <trans-unit id="41659e5fb5bbc150d98b4ad7fea70b5414c7a80a" resname="brand_context.form.name">
+        <source>Name</source>
+        <target state="translated">Name</target>
+        <note>key: brand_context.form.name</note>
+      </trans-unit>
+      <trans-unit id="700f67f570ee25c443ac1769a169b3a3ba5f1bd1" resname="brand_context.form.picker.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: brand_context.form.picker.delete</note>
+      </trans-unit>
+      <trans-unit id="0b4969cc2bc10a799b2b065b3d55127b35c01f97" resname="brand_context.form.picker.drag_drop.or">
+        <source>or</source>
+        <target state="translated">oder</target>
+        <note>key: brand_context.form.picker.drag_drop.or</note>
+      </trans-unit>
+      <trans-unit id="e6bd10ffa884ec70f89db8ff1d6e0ce64666614b" resname="brand_context.form.picker.preview">
+        <source>Preview</source>
+        <target state="translated">Vorschau</target>
+        <note>key: brand_context.form.picker.preview</note>
+      </trans-unit>
+      <trans-unit id="7e2a8b04ae17f49aa5b262e01a0291e5192e7505" resname="brand_context.form.picker.select">
+        <source>Select from library</source>
+        <target state="translated">Aus Bibliothek auswählen</target>
+        <note>key: brand_context.form.picker.select</note>
+      </trans-unit>
+      <trans-unit id="2c368be9abebfbf69f1b88b489a136d929542a33" resname="brand_context.form.region">
+        <source>Region</source>
+        <target state="translated">Region</target>
+        <note>key: brand_context.form.region</note>
+      </trans-unit>
+      <trans-unit id="455e7a2264a0896700e21fdc24e403ce83df6e3d" resname="brand_context.form.section.basic_information">
+        <source>Basic information</source>
+        <target state="translated">Grundlegende Informationen</target>
+        <note>key: brand_context.form.section.basic_information</note>
+      </trans-unit>
+      <trans-unit id="ed1e0dddaabe10c22a629f73c8a2b303cb2cb19a" resname="brand_context.list.action.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: brand_context.list.action.create</note>
+      </trans-unit>
+      <trans-unit id="4b287d81b0bf032aab091af0e3796c7eee30fd31" resname="brand_context.list.action.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: brand_context.list.action.edit</note>
+      </trans-unit>
+      <trans-unit id="bde3022e6e9d173904ca425b7062cbb9cb73493c" resname="brand_context.list.empty.action">
+        <source>Create your first Brand Context to get started.</source>
+        <target state="translated">Erstellen Sie Ihren ersten Markenkontext, um zu starten.</target>
+        <note>key: brand_context.list.empty.action</note>
+      </trans-unit>
+      <trans-unit id="306a12bed657071a6f2c5271b338959384e2eb0d" resname="brand_context.list.empty.info">
+        <source>No Brand Contexts yet.</source>
+        <target state="translated">Noch keine Markenkontexte.</target>
+        <note>key: brand_context.list.empty.info</note>
+      </trans-unit>
+      <trans-unit id="b4360bf3157f2748bc1379d76ef6a844e7b7637a" resname="brand_context.list.modified">
+        <source>Modified %date%</source>
+        <target state="translated">Geändert %date%</target>
+        <note>key: brand_context.list.modified</note>
+      </trans-unit>
+      <trans-unit id="782cbe1188e3ffb79864906cbc8327b4a347921f" resname="brand_context.list.percent">
+        <source>%percent%%</source>
+        <target state="translated">%percent%%</target>
+        <note>key: brand_context.list.percent</note>
+      </trans-unit>
+      <trans-unit id="b5c260e6cb2724079155bbdb59adf05d84e7fa5f" resname="brand_context.list.title">
+        <source>Brand context</source>
+        <target state="translated">Markenkontext</target>
+        <note>key: brand_context.list.title</note>
+      </trans-unit>
+      <trans-unit id="daeb29074dbb2df09f7b8785013400d3041d022b" resname="brand_context.list.unassigned_sites.count">
+        <source>1 site|%count% sites</source>
+        <target state="translated">1 Website|%count% Websites</target>
+        <note>key: brand_context.list.unassigned_sites.count</note>
+      </trans-unit>
+      <trans-unit id="de7befe4af0cb20cdf13e26db3672e72d9caa72c" resname="brand_context.list.unassigned_sites.message">
+        <source>You have %sites% not assigned to any brand context.</source>
+        <target state="translated">Sie haben %sites%, die keinem Markenkontext zugewiesen sind.</target>
+        <note>key: brand_context.list.unassigned_sites.message</note>
+      </trans-unit>
+      <trans-unit id="ff1d3a0619692a7b88bfcb7c4bb95cac42349511" resname="brand_context.pre_create.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: brand_context.pre_create.create</note>
+      </trans-unit>
+      <trans-unit id="1ffe8f059d836bcce16891e4c7b4a49fc57c178b" resname="brand_context.pre_create.discard">
+        <source>Discard</source>
+        <target state="translated">Verwerfen</target>
+        <note>key: brand_context.pre_create.discard</note>
+      </trans-unit>
+      <trans-unit id="b6a2946759a3c5f33be675929c0bacb4953a8e3c" resname="brand_context.pre_create.title">
+        <source>Create brand context</source>
+        <target state="translated">Markenkontext erstellen</target>
+        <note>key: brand_context.pre_create.title</note>
+      </trans-unit>
+      <trans-unit id="111b8404a4a5af62be8ec42d92144ed92f830ca3" resname="brand_context.pre_edit.discard">
+        <source>Discard</source>
+        <target state="translated">Verwerfen</target>
+        <note>key: brand_context.pre_edit.discard</note>
+      </trans-unit>
+      <trans-unit id="f319afedc010b0aff7a5e088d9d5019a9ccc065a" resname="brand_context.pre_edit.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: brand_context.pre_edit.edit</note>
+      </trans-unit>
+      <trans-unit id="a5ee316568b23383c464dce4fa91538e187c51f4" resname="brand_context.pre_edit.language">
+        <source>Language</source>
+        <target state="translated">Sprache</target>
+        <note>key: brand_context.pre_edit.language</note>
+      </trans-unit>
+      <trans-unit id="d3f2193ffd662dbc994f1e3c5624361cb456a2d0" resname="brand_context.pre_edit.title">
+        <source>Edit brand context</source>
+        <target state="translated">Markenkontext bearbeiten</target>
+        <note>key: brand_context.pre_edit.title</note>
+      </trans-unit>
+      <trans-unit id="93eec225acc1612f9c2e55fb964feb1550939a93" resname="brand_context.tab.assignments.name">
+        <source>Assignments</source>
+        <target state="translated">Zuweisungen</target>
+        <note>key: brand_context.tab.assignments.name</note>
+      </trans-unit>
+      <trans-unit id="546e8ceeed3e178150e0c1746b4a3990879ddd5e" resname="brand_context.tab.translations.name">
+        <source>Translations</source>
+        <target state="translated">Übersetzungen</target>
+        <note>key: brand_context.tab.translations.name</note>
+      </trans-unit>
+      <trans-unit id="9f34fafbdc8ddb28e3cc58fe444d2c421972b659" resname="brand_context.translation.action.add">
+        <source>Add</source>
+        <target state="translated">Hinzufügen</target>
+        <note>key: brand_context.translation.action.add</note>
+      </trans-unit>
+      <trans-unit id="cadb1c17a0d877ac4c2eb5f70065012efbff150f" resname="brand_context.translation.action.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: brand_context.translation.action.delete</note>
+      </trans-unit>
+      <trans-unit id="5c43017adefb088e472938acc3ef857018c4cfd4" resname="brand_context.translation.action.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: brand_context.translation.action.edit</note>
+      </trans-unit>
+      <trans-unit id="9e6f00762a1d3e147e3c82b2a646da8a9084d4a0" resname="brand_context.translation.add.cancel">
+        <source>Cancel</source>
+        <target state="translated">Abbrechen</target>
+        <note>key: brand_context.translation.add.cancel</note>
+      </trans-unit>
+      <trans-unit id="6e8f163d9869cd8696c4be0aed632a3e325cd5c2" resname="brand_context.translation.add.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: brand_context.translation.add.create</note>
+      </trans-unit>
+      <trans-unit id="246c5b4e7d55754d2668a247965a9c39eaabcb5c" resname="brand_context.translation.add.title">
+        <source>Create a new translation</source>
+        <target state="translated">Eine neue Übersetzung erstellen</target>
+        <note>key: brand_context.translation.add.title</note>
+      </trans-unit>
+      <trans-unit id="8e890c7fe23b3761ceb2c83d91d83559c36d9c33" resname="brand_context.translation.base_language">
+        <source>Base translation</source>
+        <target state="translated">Basissprache</target>
+        <note>key: brand_context.translation.base_language</note>
+      </trans-unit>
+      <trans-unit id="a619685b6b4b2e43eacc953243cf2c185afe5e00" resname="brand_context.translation.base_language.none">
+        <source>Not selected</source>
+        <target state="translated">Nicht ausgewählt</target>
+        <note>key: brand_context.translation.base_language.none</note>
+      </trans-unit>
+      <trans-unit id="a2c043afc0c94b102ee393fc6f849f6e955b4d2c" resname="brand_context.translation.delete.confirm.message">
+        <source>Delete the translations permanently?</source>
+        <target state="translated">Die Übersetzungen endgültig löschen?</target>
+        <note>key: brand_context.translation.delete.confirm.message</note>
+      </trans-unit>
+      <trans-unit id="fb638bf76e657fe6d1e29476834fe6f305533738" resname="brand_context.translation.delete.remove">
+        <source>Remove translation</source>
+        <target state="translated">Übersetzung entfernen</target>
+        <note>key: brand_context.translation.delete.remove</note>
+      </trans-unit>
+      <trans-unit id="7f3939a8306597c06e8876668450bdc6e600eb79" resname="brand_context.translation.delete.success">
+        <source>{1}Translation in '%languageCodes%' of brand context '%name%' deleted.|]1,Inf[ Translations in '%languageCodes%' of brand context '%name%' deleted.</source>
+        <target state="translated">{1}Übersetzung in „%languageCodes%“ des Markenkontexts „%name%“ gelöscht.|]1,Inf[ Übersetzungen in „%languageCodes%“ des Markenkontexts „%name%“ gelöscht.</target>
+        <note>key: brand_context.translation.delete.success</note>
+      </trans-unit>
+      <trans-unit id="f48e13b9811d1afa371d5c047dd72cd466f514a3" resname="brand_context.translation.headline">
+        <source>Translation manager</source>
+        <target state="translated">Übersetzungsmanager</target>
+        <note>key: brand_context.translation.headline</note>
+      </trans-unit>
+      <trans-unit id="601357941a8aec4f99e607350ab2f43749bb4296" resname="brand_context.translation.language">
+        <source>New translation language</source>
+        <target state="translated">Neue Übersetzungssprache</target>
+        <note>key: brand_context.translation.language</note>
+      </trans-unit>
+      <trans-unit id="2fd7081b5365f13ad5342aa7c018b086e75d8d34" resname="brand_context.translation.language_code">
+        <source>Language code</source>
+        <target state="translated">Sprachcode</target>
+        <note>key: brand_context.translation.language_code</note>
+      </trans-unit>
+      <trans-unit id="17c210486270d1c98d4f2f7925f924b0d7d073a1" resname="brand_context.translation.language_name">
+        <source>Language name</source>
+        <target state="translated">Name der Sprache</target>
+        <note>key: brand_context.translation.language_name</note>
+      </trans-unit>
+      <trans-unit id="7059a4264f741e1e10188e7a35903d950c28ae39" resname="brand_context.translation.name">
+        <source>Name</source>
+        <target state="translated">Name</target>
+        <note>key: brand_context.translation.name</note>
+      </trans-unit>
+      <trans-unit id="b7125c6a5a04ebf49a3108feedb3d14b62009f34" resname="brand_context.view.ai_group.banner">
+        <source>Provide brand AI context to get accurate and tailored responses that reflect your company identity. AI settings specified for selected brand context will have an impact on AI generated content.</source>
+        <target state="translated">Geben Sie den Marken-AI-Kontext an, um genaue und maßgeschneiderte Antworten zu erhalten, die Ihre Unternehmensidentität widerspiegeln. Die für den ausgewählten Markenkontext festgelegten AI-Einstellungen wirken sich auf AI-generierte Inhalte aus.</target>
+        <note>key: brand_context.view.ai_group.banner</note>
+      </trans-unit>
+      <trans-unit id="b966cc6ac088d5298284231a1a5233041a79c4f0" resname="brand_context.view.ai_ready">
+        <source>AI ready %percent%%</source>
+        <target state="translated">AI bereit %percent%%</target>
+        <note>key: brand_context.view.ai_ready</note>
+      </trans-unit>
+      <trans-unit id="981704821284e03d2fda5f1b204424954828e41b" resname="brand_context.view.assignments.empty">
+        <source>No sites are assigned to this context yet.</source>
+        <target state="translated">Diesem Kontext sind noch keine Websites zugewiesen.</target>
+        <note>key: brand_context.view.assignments.empty</note>
+      </trans-unit>
+      <trans-unit id="7562c394776b9132a29bb24f2a876fd80308581d" resname="brand_context.view.assignments.groups">
+        <source>Groups</source>
+        <target state="translated">Gruppen</target>
+        <note>key: brand_context.view.assignments.groups</note>
+      </trans-unit>
+      <trans-unit id="2baa7fd69e0d7afcd966ddeda24860d3eb346603" resname="brand_context.view.assignments.languages">
+        <source>Languages</source>
+        <target state="translated">Sprachen</target>
+        <note>key: brand_context.view.assignments.languages</note>
+      </trans-unit>
+      <trans-unit id="59629d0671536248435315bd2157e937ee59a711" resname="brand_context.view.assignments.root_location_unavailable">
+        <source>Location unavailable</source>
+        <target state="translated">Standort nicht verfügbar</target>
+        <note>key: brand_context.view.assignments.root_location_unavailable</note>
+      </trans-unit>
+      <trans-unit id="a844307956a01cf2979f7725b14c98ba3233cab2" resname="brand_context.view.assignments.site_deleted">
+        <source>Site has been deleted.</source>
+        <target state="translated">Website wurde gelöscht.</target>
+        <note>key: brand_context.view.assignments.site_deleted</note>
+      </trans-unit>
+      <trans-unit id="f8d6e362d8606916d18f2bd1d9e3b082f7bff8fd" resname="brand_context.view.authors.created_at">
+        <source>Created</source>
+        <target state="translated">Erstellt</target>
+        <note>key: brand_context.view.authors.created_at</note>
+      </trans-unit>
+      <trans-unit id="4f9998497941c5745f7b757b07079a74064379d7" resname="brand_context.view.authors.created_by">
+        <source>Created by</source>
+        <target state="translated">Erstellt von</target>
+        <note>key: brand_context.view.authors.created_by</note>
+      </trans-unit>
+      <trans-unit id="d18041c8d9cf2f05a0dbc6ebc7876ecf18eb06b1" resname="brand_context.view.authors.modified_at">
+        <source>Modified</source>
+        <target state="translated">Geändert</target>
+        <note>key: brand_context.view.authors.modified_at</note>
+      </trans-unit>
+      <trans-unit id="1bffdd053de27d238fa9ac340997c36a9b125d54" resname="brand_context.view.authors.modified_by">
+        <source>Modified by</source>
+        <target state="translated">Geändert von</target>
+        <note>key: brand_context.view.authors.modified_by</note>
+      </trans-unit>
+      <trans-unit id="0719488b8bd8f19c29ce4d800861a0e1390119b1" resname="brand_context.view.completion_label">
+        <source>%percent%% Complete</source>
+        <target state="translated">%percent%% abgeschlossen</target>
+        <note>key: brand_context.view.completion_label</note>
+      </trans-unit>
+      <trans-unit id="db79017e1c9119e4b6de98f046d504d3c297f26d" resname="brand_context.view.delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: brand_context.view.delete</note>
+      </trans-unit>
+      <trans-unit id="e1e87b5d3fc39f84b52cf8f182e74ce563b717ea" resname="brand_context.view.edit">
+        <source>Edit</source>
+        <target state="translated">Bearbeiten</target>
+        <note>key: brand_context.view.edit</note>
+      </trans-unit>
+      <trans-unit id="26257ada330ef4e64c70f6d1623947ea636cea5d" resname="brand_context.view.tab.authors">
+        <source>Authors</source>
+        <target state="translated">Autoren</target>
+        <note>key: brand_context.view.tab.authors</note>
+      </trans-unit>
+      <trans-unit id="47cfd9671d1c68ed6facbcaade9409f576ed29ff" resname="brand_context.view.tab.basic_information">
+        <source>Basic information</source>
+        <target state="translated">Grundlegende Informationen</target>
+        <note>key: brand_context.view.tab.basic_information</note>
+      </trans-unit>
+      <trans-unit id="c803e67048605130210d246dc3537442c405c775" resname="change_sa.dropdown.selected_item.all_label">
+        <source>Context: All</source>
+        <target state="translated">Kontext: Gesamter Kontext</target>
+        <note>key: change_sa.dropdown.selected_item.all_label</note>
+      </trans-unit>
       <trans-unit id="0224bbc48522e8bf2474730a78b4b58fafd1b896" resname="change_sa.dropdown.selected_item.label">
-        <source>Site: %sa_name%</source>
-        <target state="translated">Site: %sa_name%</target>
+        <source>Context: %sa_name%</source>
+        <target state="translated">Kontext: %sa_name%</target>
         <note>key: change_sa.dropdown.selected_item.label</note>
+      </trans-unit>
+      <trans-unit id="e05542769dac35ab0add5f686684580658fb53a5" resname="content_form.brand_context_alert.description">
+        <source>AI settings specified for selected brand context will have an impact on AI generated content.</source>
+        <target state="translated">Die für den ausgewählten Markenkontext festgelegten AI-Einstellungen wirken sich auf AI-generierte Inhalte aus.</target>
+        <note>key: content_form.brand_context_alert.description</note>
+      </trans-unit>
+      <trans-unit id="6ad28a43a3fc3b5ea84c71b29ae15d96d2a208ae" resname="content_form.brand_context_alert.title">
+        <source>You have selected brand context</source>
+        <target state="translated">Sie haben einen Markenkontext ausgewählt</target>
+        <note>key: content_form.brand_context_alert.title</note>
+      </trans-unit>
+      <trans-unit id="3c540f1c2d22fe75f7774acfdf8be7dd19fae414" resname="content_form.no_brand_context_alert.description">
+        <source>If you want to work with AI assistant in brand context, choose brand context.</source>
+        <target state="translated">Wenn Sie mit dem AI-Assistenten im Markenkontext arbeiten möchten, wählen Sie einen Markenkontext.</target>
+        <note>key: content_form.no_brand_context_alert.description</note>
+      </trans-unit>
+      <trans-unit id="db99ebfdbb8d493db4045407a0be719e350992d0" resname="content_form.no_brand_context_alert.title">
+        <source>You haven't selected brand context yet.</source>
+        <target state="translated">Sie haben noch keinen Markenkontext ausgewählt.</target>
+        <note>key: content_form.no_brand_context_alert.title</note>
+      </trans-unit>
+      <trans-unit id="825866277bd1e40048909a41576fc1c29a1132d4" resname="content_form.site_context_alert.description">
+        <source>This site context has no brand context assigned, so no brand context settings will be applied to AI generated content.</source>
+        <target state="translated">Diesem Site-Kontext ist kein Markenkontext zugewiesen, daher werden keine Markenkontext-Einstellungen auf AI-generierte Inhalte angewendet.</target>
+        <note>key: content_form.site_context_alert.description</note>
+      </trans-unit>
+      <trans-unit id="f7acc541d696f07a8720db262a67fb8719a58029" resname="content_form.site_context_alert.title">
+        <source>You have selected site context</source>
+        <target state="translated">Sie haben einen Site-Kontext ausgewählt</target>
+        <note>key: content_form.site_context_alert.title</note>
       </trans-unit>
       <trans-unit id="9f653a73cc476aba5c79fc69b6fb191814ccd93c" resname="full_preview.additional_actions.exit">
         <source>Exit full view</source>
@@ -51,25 +1191,80 @@
         <target state="translated">Aktiviert</target>
         <note>key: ibexa.site_context.settings.location_preview.value.enabled</note>
       </trans-unit>
+      <trans-unit id="e139c663c84576a93371f069f2876e80ac6e216e" resname="location_preview.not_configured.cta.configure">
+        <source>Configure frontend</source>
+        <target state="translated">Frontend konfigurieren</target>
+        <note>key: location_preview.not_configured.cta.configure</note>
+      </trans-unit>
+      <trans-unit id="2989dadf3426f92a7501228ef94123826119b2bb" resname="location_preview.not_configured.cta.guide">
+        <source>View frontend configuration guide</source>
+        <target state="translated">Frontend-Konfigurationsanleitung anzeigen</target>
+        <note>key: location_preview.not_configured.cta.guide</note>
+      </trans-unit>
+      <trans-unit id="3adf6c4a32f7f210c5d48309ee18a33af8c2d1af" resname="location_preview.not_configured.image_alt">
+        <source>Illustration of a page layout with an empty content area, next to code and link cards</source>
+        <target state="translated">Abbildung eines Seitenlayouts mit leerem Inhaltsbereich, daneben Code- und Link-Karten</target>
+        <note>key: location_preview.not_configured.image_alt</note>
+      </trans-unit>
+      <trans-unit id="cb923f598b1ecaa1c7c763422423a98891141c5c" resname="location_preview.not_configured.title">
+        <source>Connect your frontend to enable preview.</source>
+        <target state="translated">Verbinden Sie Ihr Frontend, um die Vorschau zu aktivieren.</target>
+        <note>key: location_preview.not_configured.title</note>
+      </trans-unit>
+      <trans-unit id="0063c689485300eb7c5b0af4adb3bb70179a7adb" resname="public_access_list.brand_context.column.label">
+        <source>Brand context</source>
+        <target state="translated">Markenkontext</target>
+        <note>key: public_access_list.brand_context.column.label</note>
+      </trans-unit>
+      <trans-unit id="8c3550d55418e5d69f3213b2cfb190e6306fdb59" resname="site_context.dropdown.footer.view_all">
+        <source>View all brand contexts</source>
+        <target state="translated">Alle Markenkontexte anzeigen</target>
+        <note>key: site_context.dropdown.footer.view_all</note>
+      </trans-unit>
+      <trans-unit id="e4178d1520d8a679a7366db372cab9b1b6839d9d" resname="site_context.dropdown.group.other">
+        <source>Other sites</source>
+        <target state="translated">Weitere Websites</target>
+        <note>key: site_context.dropdown.group.other</note>
+      </trans-unit>
+      <trans-unit id="183134e15c65c9351950b892b611f13348755e3a" resname="site_context.dropdown.item.status.offline">
+        <source>Offline</source>
+        <target state="translated">Offline</target>
+        <note>key: site_context.dropdown.item.status.offline</note>
+      </trans-unit>
+      <trans-unit id="82928e7d837557f105f10a3414e0109a376ef9bb" resname="site_context.dropdown.item.status.online">
+        <source>Live</source>
+        <target state="translated">Live</target>
+        <note>key: site_context.dropdown.item.status.online</note>
+      </trans-unit>
       <trans-unit id="587861c7ae5da5c81b5fb3768fe1dd69d22028da" resname="site_context.dropdown.label">
-        <source>Sites</source>
-        <target state="translated">Sites</target>
+        <source>Context</source>
+        <target state="translated">Kontext</target>
         <note>key: site_context.dropdown.label</note>
       </trans-unit>
       <trans-unit id="70b1eb5ca8f987649698ba183deb9a3e2aa9ce3b" resname="site_context.dropdown.placeholder">
-        <source>All context</source>
-        <target state="translated">Gesamter Kontext</target>
+        <source>All brand context</source>
+        <target state="translated">Alle Markenkontexte</target>
         <note>key: site_context.dropdown.placeholder</note>
       </trans-unit>
       <trans-unit id="595250fee755995472e97fef1d405731bc6293ff" resname="site_context.dropdown.placeholder.description">
-        <source>Shows all content you have access to. Some preview options are limited.</source>
-        <target state="translated">Zeigt alle Inhalte an, auf die Sie Zugriff haben. Einige Vorschauoptionen sind eingeschränkt.</target>
+        <source>Shows all content you have access to. Some context-aware features are limited until you select a brand context.</source>
+        <target state="translated">Zeigt alle Inhalte, auf die Sie Zugriff haben. Einige kontextbezogene Funktionen sind eingeschränkt, bis Sie einen Markenkontext auswählen.</target>
         <note>key: site_context.dropdown.placeholder.description</note>
       </trans-unit>
       <trans-unit id="47bc8fd2cc4bee1ade4a135fe4806b6b79827fca" resname="site_context.switcher.not_available.tooltip">
-        <source>Site context is active only when you are in the content structure.</source>
-        <target state="translated">Der Site-Kontext ist nur aktiv, wenn Sie sich in der Inhaltsstruktur befinden.</target>
+        <source>Site context is not available on this page.</source>
+        <target state="translated">Site-Kontext ist auf dieser Seite nicht verfügbar.</target>
         <note>key: site_context.switcher.not_available.tooltip</note>
+      </trans-unit>
+      <trans-unit id="42884ef6718a9cac89ea55575ef29f2cfe432407" resname="site_list.brand_contexts.column.label">
+        <source>Brand contexts</source>
+        <target state="translated">Markenkontexte</target>
+        <note>key: site_list.brand_contexts.column.label</note>
+      </trans-unit>
+      <trans-unit id="8cba1828a46c79385220804d3e0aae249fed10fb" resname="site_list.brand_contexts.label">
+        <source>Brand Context</source>
+        <target state="translated">Markenkontext</target>
+        <note>key: site_list.brand_contexts.label</note>
       </trans-unit>
       <trans-unit id="0ea999ae07d7f0b23cc3b6c734a8e9e7bdbdf1d5" resname="tab.preview.name">
         <source>View</source>

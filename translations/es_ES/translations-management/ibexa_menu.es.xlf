@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="es-ES" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="942ef4228d4b9d6621c395cd3be7a52ee476fdae" resname="language_pair_create__sidebar_right__cancel">
+        <source>Discard</source>
+        <target state="translated">Descartar</target>
+        <note>key: language_pair_create__sidebar_right__cancel</note>
+      </trans-unit>
+      <trans-unit id="c6fe0984ba937548393afb564eb8e086153fe560" resname="language_pair_create__sidebar_right__save_and_close">
+        <source>Save and close</source>
+        <target state="translated">Guardar y cerrar</target>
+        <note>key: language_pair_create__sidebar_right__save_and_close</note>
+      </trans-unit>
+      <trans-unit id="3e5579236781ad3df77f91080f9a9a555812479a" resname="language_pair_edit__sidebar_right__cancel">
+        <source>Discard</source>
+        <target state="translated">Descartar</target>
+        <note>key: language_pair_edit__sidebar_right__cancel</note>
+      </trans-unit>
+      <trans-unit id="c6cd77c9a4e02eaf0a51cce85791e76590a80cb9" resname="language_pair_edit__sidebar_right__save_and_close">
+        <source>Save and close</source>
+        <target state="translated">Guardar y cerrar</target>
+        <note>key: language_pair_edit__sidebar_right__save_and_close</note>
+      </trans-unit>
+      <trans-unit id="8ed61402bf3c63fcb6f7e91cf3b21ae916c82686" resname="main__translations_hub">
+        <source>Translations hub</source>
+        <target state="translated">Centro de traducciones</target>
+        <note>key: main__translations_hub</note>
+      </trans-unit>
+      <trans-unit id="9fb13f1af42ed5d2fba0de80f47cbc6835d32020" resname="main__translations_hub__analytics">
+        <source>Analytics</source>
+        <target state="translated">Analítica</target>
+        <note>key: main__translations_hub__analytics</note>
+      </trans-unit>
+      <trans-unit id="8b66709788d7e3d668530d19bcafda09e37b2f4c" resname="main__translations_hub__bulk_translation">
+        <source>Translations</source>
+        <target state="translated">Traducciones</target>
+        <note>key: main__translations_hub__bulk_translation</note>
+      </trans-unit>
+      <trans-unit id="eb0a70858c9d83267bebdd86817b86ceae707c69" resname="main__translations_hub__header">
+        <source>Translations hub</source>
+        <target state="translated">Centro de traducciones</target>
+        <note>key: main__translations_hub__header</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

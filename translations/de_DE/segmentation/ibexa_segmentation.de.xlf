@@ -27,189 +27,164 @@
         <note>key: form.cancel</note>
       </trans-unit>
       <trans-unit id="99291c19d4787ddbed7fe4a0f1c8a5e98c94c97e" resname="form.creating_new_segment">
-        <source>Create segment</source>
-        <target state="translated">Segment erstellen</target>
+        <source>Create audience</source>
+        <target state="translated">Zielgruppe erstellen</target>
         <note>key: form.creating_new_segment</note>
       </trans-unit>
       <trans-unit id="14f5710a26372cc286e60d1098f146ddaafffcf0" resname="form.creating_new_segment_group">
-        <source>Create segment group</source>
-        <target state="translated">Segmentgruppe erstellen</target>
+        <source>Create audience group</source>
+        <target state="translated">Zielgruppengruppe erstellen</target>
         <note>key: form.creating_new_segment_group</note>
       </trans-unit>
       <trans-unit id="1ab8eff8f8a478baa5c6d8667ad75648cac1ea7f" resname="form.editing">
-        <source>Editing %name% segment group</source>
-        <target state="translated">Segmentgruppe %name% wird berarbeitet</target>
+        <source>Editing %name% audience group</source>
+        <target state="translated">%name% Zielgruppengruppe bearbeiten</target>
         <note>key: form.editing</note>
       </trans-unit>
       <trans-unit id="3f06b9778073a8347a6ecc5f8c6b0e21ec7cc7a4" resname="form.editing_segment">
-        <source>Editing segment</source>
-        <target state="translated">Segment wird bearbeitet</target>
+        <source>Editing audience</source>
+        <target state="translated">Zielgruppe bearbeiten</target>
         <note>key: form.editing_segment</note>
-      </trans-unit>
-      <trans-unit id="7c2d7a21eb806db794990d728749dde1592be63e" resname="section.edit">
-        <source>Edit</source>
-        <target state="translated">Bearbeiten</target>
-        <note>key: section.edit</note>
-      </trans-unit>
-      <trans-unit id="6d0b3761c7a30fcfe7ddcc1bba4eccf708638271" resname="segment.create.success">
-        <source>Segment '%name%' added.</source>
-        <target state="translated">Das Segment „%name%“ wurde hinzugefügt.</target>
-        <note>key: segment.create.success</note>
-      </trans-unit>
-      <trans-unit id="bb1ab9042f90f67a8d63cac13b6a7fd648fb0841" resname="segment.delete.success">
-        <source>Segment '%segment%' removed.</source>
-        <target state="translated">Das Segment „%segment%“ wurde entfernt.</target>
-        <note>key: segment.delete.success</note>
-      </trans-unit>
-      <trans-unit id="c06f283e90ae30cc2ef96139e4d26f742f5c3562" resname="segment.update.success">
-        <source>Segment '%name%' updated.</source>
-        <target state="translated">Das Segment „%name%“ wurde aktualisiert.</target>
-        <note>key: segment.update.success</note>
-      </trans-unit>
-      <trans-unit id="84987c1330d341b95bac668156c0e2b1db2db644" resname="segment_group.action.delete">
-        <source>Delete</source>
-        <target state="translated">Löschen</target>
-        <note>key: segment_group.action.delete</note>
-      </trans-unit>
-      <trans-unit id="7e946592cc59b778faf63d3a840e42d87ff00a26" resname="segment_group.create.success">
-        <source>Segment Group '%segment_group%' created.</source>
-        <target state="translated">Die Segmentgruppe „%segment_group%“ wurde erstellt.</target>
-        <note>key: segment_group.create.success</note>
-      </trans-unit>
-      <trans-unit id="2acd53f897aff262b550d178a9d43a44733cfd88" resname="segment_group.delete.success">
-        <source>Segment Group '%segment_group%' removed.</source>
-        <target state="translated">Die Segmentgruppe „%segment_group%“ wurde entfernt.</target>
-        <note>key: segment_group.delete.success</note>
-      </trans-unit>
-      <trans-unit id="ec792bba69b58c2f454919e5e5558d0d1c9c5a32" resname="segment_group.identifier">
-        <source>Identifier</source>
-        <target state="translated">Bezeichner</target>
-        <note>key: segment_group.identifier</note>
-      </trans-unit>
-      <trans-unit id="0ea1a257f44e51094e4fd36ac87d7408fb16287b" resname="segment_group.list.number_of_results">
-        <source>List (%number_of_results%)</source>
-        <target state="translated">Liste (%number_of_results%)</target>
-        <note>key: segment_group.list.number_of_results</note>
-      </trans-unit>
-      <trans-unit id="2f42a4f8fa3a217529074f75426da8389861fc28" resname="segment_group.list.segment_group.action.bulk_delete">
-        <source>Delete</source>
-        <target state="translated">Löschen</target>
-        <note>key: segment_group.list.segment_group.action.bulk_delete</note>
-      </trans-unit>
-      <trans-unit id="60df443de6933bced3dabfca8975fd8c6b914606" resname="segment_group.list.segment_group_bulk_delete.modal.message">
-        <source>Do you want to delete the Segment Group(s)?</source>
-        <target state="translated">Möchten Sie die Segmentgruppen löschen?</target>
-        <note>key: segment_group.list.segment_group_bulk_delete.modal.message</note>
-      </trans-unit>
-      <trans-unit id="9231de10dd9ebb9bc47e04a139a229ca95f689a3" resname="segment_group.modal.message">
-        <source>Do you want to delete the Segment Group?</source>
-        <target state="translated">Möchten Sie die Segmentgruppe löschen?</target>
-        <note>key: segment_group.modal.message</note>
-      </trans-unit>
-      <trans-unit id="657a5e450d7944e3dc99c716ab4b6ac35184fa7d" resname="segment_group.name">
-        <source>Name</source>
-        <target state="translated">Name</target>
-        <note>key: segment_group.name</note>
       </trans-unit>
       <trans-unit id="19ab5f0c6609bb92b289c06030f11a152fbef9b4" resname="segment_group.segment.add">
         <source>Add</source>
         <target state="translated">Hinzufügen</target>
         <note>key: segment_group.segment.add</note>
       </trans-unit>
-      <trans-unit id="947943176721860b2f6d5194374e5e59cd56d6cb" resname="segment_group.segment.edit">
-        <source>Edit</source>
-        <target state="translated">Bearbeiten</target>
-        <note>key: segment_group.segment.edit</note>
-      </trans-unit>
-      <trans-unit id="206290d4a51d48f1a4c35414013c8ed23855c09f" resname="segment_group.segment.identifier">
-        <source>Segment identifier</source>
-        <target state="translated">Segmentbezeichner</target>
-        <note>key: segment_group.segment.identifier</note>
-      </trans-unit>
-      <trans-unit id="3b72c6d7a295713bc8b36962a1cd6954f11d4021" resname="segment_group.segment.name">
-        <source>Segment name</source>
-        <target state="translated">Segmentname</target>
-        <note>key: segment_group.segment.name</note>
-      </trans-unit>
       <trans-unit id="796351668b467f2aa69799c7fb03a85a725c678c" resname="segment_group.segment.remove">
         <source>Remove</source>
         <target state="translated">Entfernen</target>
         <note>key: segment_group.segment.remove</note>
       </trans-unit>
+      <trans-unit id="8d726716267835c26385bb3bc7c28c72dd89d9c2" resname="segment_group.segment.updated_by.not_found">
+        <source>Can't fetch user</source>
+        <target state="translated">Benutzer kann nicht abgerufen werden</target>
+        <note>key: segment_group.segment.updated_by.not_found</note>
+      </trans-unit>
+      <trans-unit id="2f7dcf86388abd6c54e9f556c55aeee8442ea1e9" resname="segment_group.segments.empty">
+        <source>No audiences added yet.</source>
+        <target state="translated">Noch keine Zielgruppen hinzugefügt.</target>
+        <note>key: segment_group.segments.empty</note>
+      </trans-unit>
       <trans-unit id="06b27025428818eb225cf1550f4eeafbc096af0d" resname="segment_group.segments.header">
-        <source>Segments under this group</source>
-        <target state="translated">Segmente in dieser Gruppe</target>
+        <source>Audiences under this group</source>
+        <target state="translated">Zielgruppen in dieser Gruppe</target>
         <note>key: segment_group.segments.header</note>
-      </trans-unit>
-      <trans-unit id="07dd1ff7e83c430af46ae267f0f14e3debc896c4" resname="segment_group.subtitle">
-        <source>Segment Groups</source>
-        <target state="translated">Segmentgruppen</target>
-        <note>key: segment_group.subtitle</note>
-      </trans-unit>
-      <trans-unit id="17e5b9e57187719e0ce56fe5699317b2fb63b0e7" resname="segment_group.tab.header.details">
-        <source>Details</source>
-        <target state="translated">Details</target>
-        <note>key: segment_group.tab.header.details</note>
-      </trans-unit>
-      <trans-unit id="3cfdaca80b61c5c97dc042598d1b91753ba790b3" resname="segment_group.tab.header.segments">
-        <source>Segments under this group</source>
-        <target state="translated">Segmente in dieser Gruppe</target>
-        <note>key: segment_group.tab.header.segments</note>
-      </trans-unit>
-      <trans-unit id="ac3219c4ef255cc200f1c7cfdaf3191a0be5de39" resname="segment_group.update.success">
-        <source>Segment Group '%segment_group%' updated.</source>
-        <target state="translated">Die Segmentgruppe „%segment_group%“ wurde aktualisiert.</target>
-        <note>key: segment_group.update.success</note>
-      </trans-unit>
-      <trans-unit id="0c13dd5fadc3aee3d6e71563202f46f75f8b9dcd" resname="segment_group.view.segment_bulk_delete.modal.message">
-        <source>Do you want to delete the Segments?</source>
-        <target state="translated">Möchten Sie die Segmente löschen?</target>
-        <note>key: segment_group.view.segment_bulk_delete.modal.message</note>
-      </trans-unit>
-      <trans-unit id="321ebffb584bc412cd9ba377d9f0a78f7de48ccc" resname="segment_group.view.segments.action.delete">
-        <source>Delete</source>
-        <target state="translated">Löschen</target>
-        <note>key: segment_group.view.segments.action.delete</note>
       </trans-unit>
       <trans-unit id="e330402a8463adc29f61dabc01a87d9db4ff9843" resname="segment_groups.list.create">
         <source>Create</source>
         <target state="translated">Erstellen</target>
         <note>key: segment_groups.list.create</note>
       </trans-unit>
-      <trans-unit id="49ca1e24e1c1c2758509d7a8ce79e314d08b954d" resname="segment_groups.list.empty">
-        <source>No Segment Groups.</source>
-        <target state="translated">Keine Segmentgruppen.</target>
-        <note>key: segment_groups.list.empty</note>
+      <trans-unit id="f1e5926c40ab5b8faf90d0190821c12236489efe" resname="segments.action.add_segment">
+        <source>Add audience</source>
+        <target state="translated">Zielgruppe hinzufügen</target>
+        <note>key: segments.action.add_segment</note>
       </trans-unit>
-      <trans-unit id="447e390e05e47c271171f1585d35eb0f3a063240" resname="segment_groups.list.identifier">
+      <trans-unit id="8d183ac5dbc96b05affb80f37afb4d7b4ced3702" resname="segments.action.edit_group">
+        <source>Edit audience group</source>
+        <target state="translated">Zielgruppengruppe bearbeiten</target>
+        <note>key: segments.action.edit_group</note>
+      </trans-unit>
+      <trans-unit id="51b60879217c9cfd1512b8ed1f65fa149c63e7f9" resname="segments.action.edit_segment">
+        <source>Edit audience</source>
+        <target state="translated">Zielgruppe bearbeiten</target>
+        <note>key: segments.action.edit_segment</note>
+      </trans-unit>
+      <trans-unit id="92c9cf83bbff389455c9ca2d4e208b48df77a4a9" resname="segments.action.open_in_raptor">
+        <source>Open in Raptor</source>
+        <target state="translated">In Raptor öffnen</target>
+        <note>key: segments.action.open_in_raptor</note>
+      </trans-unit>
+      <trans-unit id="d3ddd1b9b90665917dc447ccceea0bcbcace2919" resname="segments.bulk_delete">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: segments.bulk_delete</note>
+      </trans-unit>
+      <trans-unit id="9e257bc068587312763fd0981380c18c853bf1ec" resname="segments.delete.modal.confirm">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+        <note>key: segments.delete.modal.confirm</note>
+      </trans-unit>
+      <trans-unit id="3c47a3538cccb7781f7c4d8772eb8ec19b579285" resname="segments.delete.modal.group_item">
+        <source>%name% (audience group)</source>
+        <target state="translated">%name% (Zielgruppengruppe)</target>
+        <note>key: segments.delete.modal.group_item</note>
+      </trans-unit>
+      <trans-unit id="817b1fb12c1d04f84ee8c36268687f2b6d1acf88" resname="segments.delete.modal.message">
+        <source>Do you want to delete the selected items?</source>
+        <target state="translated">Möchten Sie die ausgewählten Elemente löschen?</target>
+        <note>key: segments.delete.modal.message</note>
+      </trans-unit>
+      <trans-unit id="e93080a9f3db3cd9ba40f80b2c8f0dd60e440e8c" resname="segments.delete.modal.title">
+        <source>Delete selected items</source>
+        <target state="translated">Ausgewählte Elemente löschen</target>
+        <note>key: segments.delete.modal.title</note>
+      </trans-unit>
+      <trans-unit id="d429f9c35904c64915c386328aa73fc9c81db851" resname="segments.modal.create">
+        <source>Create</source>
+        <target state="translated">Erstellen</target>
+        <note>key: segments.modal.create</note>
+      </trans-unit>
+      <trans-unit id="4f59e5c6feb05b600e6a3444a3e502692d795683" resname="segments.modal.field.identifier">
         <source>Identifier</source>
         <target state="translated">Bezeichner</target>
-        <note>key: segment_groups.list.identifier</note>
+        <note>key: segments.modal.field.identifier</note>
       </trans-unit>
-      <trans-unit id="7f86ed4b0c187badd400d7c42763a059c1b26f72" resname="segment_groups.list.name">
+      <trans-unit id="ba39d20ba49d830814d6bc58120b2645d234a77e" resname="segments.modal.field.name">
         <source>Name</source>
         <target state="translated">Name</target>
-        <note>key: segment_groups.list.name</note>
+        <note>key: segments.modal.field.name</note>
       </trans-unit>
-      <trans-unit id="d6efa7124b1b5bcfbdd21c7ba5f95ef31b66e817" resname="segment_groups.list.segments_count">
-        <source>Segments under this group</source>
-        <target state="translated">Segmente in dieser Gruppe</target>
-        <note>key: segment_groups.list.segments_count</note>
+      <trans-unit id="691673eeb26228a4ccfb732d4899bce6a5457dac" resname="segments.modal.update">
+        <source>Update</source>
+        <target state="translated">Aktualisieren</target>
+        <note>key: segments.modal.update</note>
       </trans-unit>
-      <trans-unit id="9e55c95617a32088ec40c1b3e7af09e1e9891a21" resname="segment_groups.list.title">
-        <source>Segment Groups</source>
-        <target state="translated">Segmentgruppen</target>
-        <note>key: segment_groups.list.title</note>
+      <trans-unit id="cda22351da4dde7eb68342935c1e180bd24a1328" resname="segments.notification.group_created">
+        <source>Audience Group '%name%' created.</source>
+        <target state="translated">Zielgruppengruppe „%name%“ erstellt.</target>
+        <note>key: segments.notification.group_created</note>
       </trans-unit>
-      <trans-unit id="4b214c3455a6420302898a01be560c8fab90c295" resname="segment_groups.list.viewing">
-        <source><![CDATA[Viewing <strong>%viewing%</strong> out of <strong>%total%</strong> items]]></source>
-        <target state="translated"><![CDATA[<strong>%viewing%</strong> von <strong>%total%</strong> Elementen werden angezeigt]]></target>
-        <note>key: segment_groups.list.viewing</note>
+      <trans-unit id="e06657780279ec1c999db954831e1b3f623937f3" resname="segments.notification.group_created_partially">
+        <source>Audience Group '%name%' created, but some audiences could not be created: %segments%</source>
+        <target state="translated">Zielgruppengruppe „%name%“ erstellt, aber einige Zielgruppen konnten nicht erstellt werden: %segments%</target>
+        <note>key: segments.notification.group_created_partially</note>
       </trans-unit>
-      <trans-unit id="0265d77024894b8b89822d0275d9e5c60a2f5363" resname="segment_groups.segment_list.empty">
-        <source>There are no Segments in this group.</source>
-        <target state="translated">In dieser Gruppe gibt es keine Segmente.</target>
-        <note>key: segment_groups.segment_list.empty</note>
+      <trans-unit id="b6e9317d5420e0be0d089b4ff9f6b5ab9e93b768" resname="segments.notification.group_updated">
+        <source>Audience Group '%name%' updated.</source>
+        <target state="translated">Zielgruppengruppe „%name%“ aktualisiert.</target>
+        <note>key: segments.notification.group_updated</note>
+      </trans-unit>
+      <trans-unit id="8fae2a74b3ed7813ac07aef77fc6fc9b354b5a5a" resname="segments.notification.segment_created">
+        <source>Audience '%name%' created.</source>
+        <target state="translated">Zielgruppe „%name%“ erstellt.</target>
+        <note>key: segments.notification.segment_created</note>
+      </trans-unit>
+      <trans-unit id="45395723a17f9ed195ca18113d3d0f6ada2b4f3a" resname="segments.notification.segment_updated">
+        <source>Audience '%name%' updated.</source>
+        <target state="translated">Zielgruppe „%name%“ aktualisiert.</target>
+        <note>key: segments.notification.segment_updated</note>
+      </trans-unit>
+      <trans-unit id="f2b3b9f8be463162ac8f7b62e68be119e056c8ee" resname="segments.notification.selection_delete_failed">
+        <source>Could not delete the selected items.</source>
+        <target state="translated">Die ausgewählten Elemente konnten nicht gelöscht werden.</target>
+        <note>key: segments.notification.selection_delete_failed</note>
+      </trans-unit>
+      <trans-unit id="56ad809ef1bc4d849007cb33bbb762be5676eb95" resname="segments.notification.selection_deleted">
+        <source>Deleted %count% item(s).</source>
+        <target state="translated">%count% Element(e) gelöscht.</target>
+        <note>key: segments.notification.selection_deleted</note>
+      </trans-unit>
+      <trans-unit id="ef234ce27a8a9a32e7e98e08d9a8913482b9c7b5" resname="segments.notification.selection_deleted_partially">
+        <source>Some items could not be deleted: %items%</source>
+        <target state="translated">Einige Elemente konnten nicht gelöscht werden: %items%</target>
+        <note>key: segments.notification.selection_deleted_partially</note>
+      </trans-unit>
+      <trans-unit id="a15faeb59928d9f3afe4e57c0bc147098e68597c" resname="segments.view.title">
+        <source>Audiences</source>
+        <target state="translated">Zielgruppen</target>
+        <note>key: segments.view.title</note>
       </trans-unit>
       <trans-unit id="391b814dc27a7b6065e56676a1d6a3fc17bb7b95" resname="select.content">
         <source>Select content</source>
@@ -217,18 +192,18 @@
         <note>key: select.content</note>
       </trans-unit>
       <trans-unit id="2f4ae38b817b0291bceb1e3f360098c6d48f4345" resname="tab.segments">
-        <source>Segments</source>
-        <target state="translated">Segmente</target>
+        <source>Audiences</source>
+        <target state="translated">Zielgruppen</target>
         <note>key: tab.segments</note>
       </trans-unit>
       <trans-unit id="9fa5dd3cd6be97ddfbaa6ac4b9cfa997ffe4eed0" resname="tab.segments.name">
-        <source>Segments</source>
-        <target state="translated">Segmente</target>
+        <source>Audiences</source>
+        <target state="translated">Zielgruppen</target>
         <note>key: tab.segments.name</note>
       </trans-unit>
       <trans-unit id="0b5f1e6b2375ec0fce792513699ca8d043eb175e" resname="tab.segments.no_segments">
-        <source>User is not assigned to any segments.</source>
-        <target state="translated">Der Benutzer ist keinem Segment zugewiesen.</target>
+        <source>User is not assigned to any audiences.</source>
+        <target state="translated">Benutzer ist keiner Zielgruppe zugewiesen.</target>
         <note>key: tab.segments.no_segments</note>
       </trans-unit>
       <trans-unit id="d0f8e46050e5ea97bb87ffa7d41d8b9b5c3148a4" resname="tab.segments.table.group">
@@ -247,8 +222,8 @@
         <note>key: tab.segments.table.name</note>
       </trans-unit>
       <trans-unit id="8c304e47a614ae318b1de7e89f2bd927beb85bf7" resname="tab.segments.table.no_segments">
-        <source>User is not assigned to any segments or you don't have read permissions to view them.</source>
-        <target state="translated">Entweder ist der Benutzer keinem Segment zugewiesen oder Ihnen fehlen die Leserechte, um die Segmente einzusehen.</target>
+        <source>User is not assigned to any audiences or you don't have read permissions to view them.</source>
+        <target state="translated">Benutzer ist keiner Zielgruppe zugewiesen oder Sie haben keine Leseberechtigung, um diese anzuzeigen.</target>
         <note>key: tab.segments.table.no_segments</note>
       </trans-unit>
     </body>

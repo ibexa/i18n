@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="aaf095d41421472fb9eeaa4f79e2da53f2ef2bc7" resname="help__editorial_training_label">
+        <source>Video training</source>
+        <target state="translated">تدريب بالفيديو</target>
+        <note>key: help__editorial_training_label</note>
+      </trans-unit>
+      <trans-unit id="ddc7d0f363c3e798bdf8002012f442c0dbfb5484" resname="help__editorial_training_subtext">
+        <source>Complete our Content Editor Training.</source>
+        <target state="translated">أكمل تدريب محرر المحتوى لدينا.</target>
+        <note>key: help__editorial_training_subtext</note>
+      </trans-unit>
+      <trans-unit id="fc5b85dc41dee34e28fd97b64801baf067ceac88" resname="help__editorial_training_title">
+        <source>Sharpen editing skills</source>
+        <target state="translated">طوّر مهارات التحرير</target>
+        <note>key: help__editorial_training_title</note>
+      </trans-unit>
+      <trans-unit id="ca201dcd38247ee00508de7ee5b939f7677ec347" resname="help__general">
+        <source>General</source>
+        <target state="translated">عام</target>
+        <note>key: help__general</note>
+      </trans-unit>
+      <trans-unit id="af5ae3467c812e204ba2135dede06f7756807acd" resname="help__general_title">
+        <source>Explore on your own</source>
+        <target state="translated">استكشف بنفسك</target>
+        <note>key: help__general_title</note>
+      </trans-unit>
+      <trans-unit id="611f45e606ac0129e7aed4d98e115ba47cbbe5e3" resname="help__release_notes">
+        <source>Release notes</source>
+        <target state="translated">ملاحظات الإصدار</target>
+        <note>key: help__release_notes</note>
+      </trans-unit>
+      <trans-unit id="1a71df45245de5af6eea5c161891e17a1e66c3a5" resname="help__release_notes_subtext">
+        <source>Read about the latest changes.</source>
+        <target state="translated">اطلع على أحدث التغييرات.</target>
+        <note>key: help__release_notes_subtext</note>
+      </trans-unit>
+      <trans-unit id="40eed0046a4caf10ead866dd57e1dccdbd96914d" resname="help__release_notes_title">
+        <source>Find out what's new</source>
+        <target state="translated">اكتشف الجديد</target>
+        <note>key: help__release_notes_title</note>
+      </trans-unit>
+      <trans-unit id="4b385054feda5b1ed4c1a20d7ae3a9ee37230c8b" resname="help__user_documentation">
+        <source>User documentation</source>
+        <target state="translated">دليل المستخدم</target>
+        <note>key: help__user_documentation</note>
+      </trans-unit>
+      <trans-unit id="696ed09aa40fafbe0d835b62ea37ef06efb02058" resname="help__user_documentation_subtext">
+        <source>Understand core concepts and workflows.</source>
+        <target state="translated">تعرّف على المفاهيم الأساسية وسير العمل.</target>
+        <note>key: help__user_documentation_subtext</note>
+      </trans-unit>
+      <trans-unit id="2359dfaa7713c67ac5201867c9330431c8187d03" resname="help__user_documentation_title">
+        <source>Learn the essentials</source>
+        <target state="translated">تعلّم الأساسيات</target>
+        <note>key: help__user_documentation_title</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

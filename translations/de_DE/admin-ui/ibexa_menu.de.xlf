@@ -6,6 +6,16 @@
       <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
     </header>
     <body>
+      <trans-unit id="29149c1c0b3ca302aa3182e2547171c60b03d15c" resname="app_switcher.nav.label">
+        <source>App switcher</source>
+        <target state="translated">App-Umschalter</target>
+        <note>key: app_switcher.nav.label</note>
+      </trans-unit>
+      <trans-unit id="89566969891d56d87f41372602fde4fdf70e0088" resname="app_switcher.toggler.label">
+        <source>Open app switcher</source>
+        <target state="translated">App-Umschalter öffnen</target>
+        <note>key: app_switcher.toggler.label</note>
+      </trans-unit>
       <trans-unit id="a0e5e0f0d39b0d4d58cb089d09414a0b8bcf7e2e" resname="content__sidebar_right__copy">
         <source>Copy</source>
         <target state="translated">Kopieren</target>
@@ -227,8 +237,8 @@
         <note>key: language_edit__sidebar_right__save_and_close</note>
       </trans-unit>
       <trans-unit id="d24d01151cf9ba69e38be735778da00850cea694" resname="main__admin">
-        <source>Admin</source>
-        <target state="translated">Admin</target>
+        <source>Administration</source>
+        <target state="translated">Administration</target>
         <note>key: main__admin</note>
       </trans-unit>
       <trans-unit id="f85206498106b1536c36c3231d870daa0d2805e2" resname="main__admin__content_types">
@@ -242,7 +252,7 @@
         <note>key: main__admin__languages</note>
       </trans-unit>
       <trans-unit id="1d350945e7732f519fd5d2f6a69c926a193d6146" resname="main__admin__object_states">
-        <source>Object States</source>
+        <source>Object states</source>
         <target state="translated">Objektstatus</target>
         <note>key: main__admin__object_states</note>
       </trans-unit>
@@ -267,8 +277,8 @@
         <note>key: main__admin__users</note>
       </trans-unit>
       <trans-unit id="f68c5be5c002f6858b89d2dc5156d725425e31db" resname="main__bookmarks">
-        <source>Bookmarks</source>
-        <target state="translated">Lesezeichen</target>
+        <source>Favourites</source>
+        <target state="translated">Favoriten</target>
         <note>key: main__bookmarks</note>
       </trans-unit>
       <trans-unit id="95e1979b41321209d200f2e75416fd47270954b4" resname="main__content">
@@ -282,8 +292,8 @@
         <note>key: main__content__content_structure</note>
       </trans-unit>
       <trans-unit id="17346107dfddb344b04c455b071d001dadf80d6f" resname="main__content__group_settings">
-        <source>Settings</source>
-        <target state="translated">Einstellungen</target>
+        <source>Configuration</source>
+        <target state="translated">Konfiguration</target>
         <note>key: main__content__group_settings</note>
       </trans-unit>
       <trans-unit id="e8c5aefc86b31ee2bed9359787ddf0a2b1cad4a6" resname="main__content__media">
@@ -305,6 +315,16 @@
         <source>Trash</source>
         <target state="translated">Papierkorb</target>
         <note>key: main__trash</note>
+      </trans-unit>
+      <trans-unit id="c687e2ee743880fb18f7b468f8217342adf1b8c3" resname="main_menu.action.collapse">
+        <source>Collapse</source>
+        <target state="translated">Einklappen</target>
+        <note>key: main_menu.action.collapse</note>
+      </trans-unit>
+      <trans-unit id="8363cc2b781fe8afd3f4cc88032ba7df09ba844b" resname="main_menu.action.expand">
+        <source>Expand</source>
+        <target state="translated">Ausklappen</target>
+        <note>key: main_menu.action.expand</note>
       </trans-unit>
       <trans-unit id="f3561dffc3e7e63e03f3f5d1a4e2b4eda80e051a" resname="object_state_create__sidebar_right__cancel">
         <source>Discard changes</source>
@@ -467,8 +487,8 @@
         <note>key: url_wildcard_edit__sidebar_right__save_and_close</note>
       </trans-unit>
       <trans-unit id="4b4f243361b4b2302972e72a91e95052da5fb703" resname="user___view_profile">
-        <source>Profile</source>
-        <target state="translated">Profil</target>
+        <source>View Profile</source>
+        <target state="translated">Profil anzeigen</target>
         <note>key: user___view_profile</note>
       </trans-unit>
       <trans-unit id="06accb26fbb1b72012942af2b3e03f7c138e28c3" resname="user__content">
@@ -482,23 +502,23 @@
         <note>key: user__settings</note>
       </trans-unit>
       <trans-unit id="40679174821cfa2ce3d3a4dc046f0ef65df6f483" resname="user_create__sidebar_right__cancel">
-        <source>Cancel</source>
-        <target state="translated">Abbrechen</target>
+        <source>Discard</source>
+        <target state="translated">Verwerfen</target>
         <note>key: user_create__sidebar_right__cancel</note>
       </trans-unit>
       <trans-unit id="e2f3f27b94662872c5f39dbf8b26b489deb14f8c" resname="user_create__sidebar_right__create">
-        <source>Create</source>
-        <target state="translated">Erstellen</target>
+        <source>Save and close</source>
+        <target state="translated">Speichern und schließen</target>
         <note>key: user_create__sidebar_right__create</note>
       </trans-unit>
       <trans-unit id="5eac585c3d7a63e58780b7939ee2a8e70e290436" resname="user_edit__sidebar_right__cancel">
-        <source>Cancel</source>
-        <target state="translated">Abbrechen</target>
+        <source>Discard changes</source>
+        <target state="translated">Änderungen verwerfen</target>
         <note>key: user_edit__sidebar_right__cancel</note>
       </trans-unit>
       <trans-unit id="5a09908619e3d8e6b30af8af8c14abd416b485fa" resname="user_edit__sidebar_right__update">
-        <source>Update</source>
-        <target state="translated">Aktualisieren</target>
+        <source>Save and close</source>
+        <target state="translated">Speichern und schließen</target>
         <note>key: user_edit__sidebar_right__update</note>
       </trans-unit>
       <trans-unit id="d79a55ddd58ecf56b4edb39c794c858d649481e2" resname="user_password_change__sidebar_right__cancel">

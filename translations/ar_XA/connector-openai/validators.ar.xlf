@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="ar-XA" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="99cb4e1e75fee91688789032f830fb9162bf2386" resname="Option &quot;temperature&quot; of the &quot;%model%&quot; AI model can be changed only with reasoning effort &quot;none&quot;, not &quot;%effort%&quot;.">
+        <source>Option "temperature" of the "%model%" AI model can be changed only with reasoning effort "none", not "%effort%".</source>
+        <target state="translated">يمكن تعديل خيار "temperature" في نموذج الذكاء الاصطناعي "%model%" فقط عند اختيار جهد التفكير "none"، وليس "%effort%".</target>
+        <note>key: Option "temperature" of the "%model%" AI model can be changed only with reasoning effort "none", not "%effort%".</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
