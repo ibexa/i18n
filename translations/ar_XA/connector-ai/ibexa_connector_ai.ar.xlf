@@ -86,6 +86,16 @@
         <target state="translated">الوصف</target>
         <note>key: ibexa.action_configuration.details.column.description</note>
       </trans-unit>
+      <trans-unit id="6d32d1e944808c5d447543ff8a03c078ca0ba2ca" resname="ibexa.action_configuration.details.column.final_prompt">
+        <source>Final prompt</source>
+        <target state="translated">المطالبة النهائية</target>
+        <note>key: ibexa.action_configuration.details.column.final_prompt</note>
+      </trans-unit>
+      <trans-unit id="298200ec575e45359a0eb401a7ceb7a2b31a25a0" resname="ibexa.action_configuration.details.column.final_prompt.tooltip">
+        <source>This prompt was influenced by the AI context of the brand context selected in the top bar, language, and other settings.</source>
+        <target state="translated">تتأثر هذه المطالبة بسياق الذكاء الاصطناعي للعلامة التجارية المحددة في الشريط العلوي، واللغة، والإعدادات الأخرى.</target>
+        <note>key: ibexa.action_configuration.details.column.final_prompt.tooltip</note>
+      </trans-unit>
       <trans-unit id="12e1d01793038bd69b1680af70e1dda77046f7e4" resname="ibexa.action_configuration.details.column.identifier">
         <source>Identifier</source>
         <target state="translated">المعرّف</target>
@@ -101,11 +111,6 @@
         <target state="translated">الاسم</target>
         <note>key: ibexa.action_configuration.details.column.name</note>
       </trans-unit>
-      <trans-unit id="c44384c35f046e07ae1a10676895ba25e73a8611" resname="ibexa.action_configuration.details.column.prompt">
-        <source>Prompt</source>
-        <target state="translated">المطالبة</target>
-        <note>key: ibexa.action_configuration.details.column.prompt</note>
-      </trans-unit>
       <trans-unit id="771b91f3b7800279886668094f834b051a777183" resname="ibexa.action_configuration.details.column.status">
         <source>Status</source>
         <target state="translated">الحالة</target>
@@ -120,6 +125,11 @@
         <source>Enabled</source>
         <target state="translated">مفعل</target>
         <note>key: ibexa.action_configuration.details.column.status.enabled</note>
+      </trans-unit>
+      <trans-unit id="24305e6176cb85bf058f36e35cc9f663c8e31f1e" resname="ibexa.action_configuration.details.option.prompt.tooltip">
+        <source>This is the initial prompt added when creating an AI action.</source>
+        <target state="translated">هذه هي المطالبة الأولية التي تمت إضافتها عند إنشاء إجراء الذكاء الاصطناعي.</target>
+        <note>key: ibexa.action_configuration.details.option.prompt.tooltip</note>
       </trans-unit>
       <trans-unit id="fc3d106f08d780f5ebb226c83288044b2d357a7e" resname="ibexa.action_configuration.list.search.query.placeholder">
         <source>Search by name, identifier</source>
@@ -186,10 +196,15 @@
         <target state="translated">تم تحديث إجراء الذكاء الاصطناعي '%name%'.</target>
         <note>key: ibexa.action_configuration.update.success</note>
       </trans-unit>
-      <trans-unit id="0de4ea8829c528c77d685a92d8608bf9d6f9e3df" resname="ibexa.action_configuration.view.preview">
-        <source>Preview</source>
-        <target state="translated">معاينة</target>
-        <note>key: ibexa.action_configuration.view.preview</note>
+      <trans-unit id="d1f63acd33f76cb0c064a4fd3c9f809c128378cb" resname="ibexa.action_configuration.view.display_fields_in">
+        <source>Display fields in</source>
+        <target state="translated">عرض الحقول في</target>
+        <note>key: ibexa.action_configuration.view.display_fields_in</note>
+      </trans-unit>
+      <trans-unit id="9d7f9c580699feb663554ede8f9f0cc34bfcfe96" resname="ibexa.action_configuration.view.display_fields_in.tooltip">
+        <source>Only translatable fields will be displayed in the selected language.</source>
+        <target state="translated">سيتم عرض الحقول القابلة للترجمة فقط باللغة المحددة.</target>
+        <note>key: ibexa.action_configuration.view.display_fields_in.tooltip</note>
       </trans-unit>
       <trans-unit id="df6b838ffa93f271d2565ea1a1a0c2a9b7a051fe" resname="ibexa.action_configuration.view.tab.global_properties.label">
         <source>Global properties</source>
@@ -220,6 +235,11 @@
         <source>Suggest taxonomy</source>
         <target state="translated">اقتراح تصنيف</target>
         <note>key: ibexa.ai.action.suggest_taxonomy.name</note>
+      </trans-unit>
+      <trans-unit id="3e0d6a26d257fe251b3cb258eb78b8c630cc684d" resname="ibexa.connector_ai.action_configuration.action_handler_options.refresh_error">
+        <source>Cannot load the settings of the selected AI model. Try again or refresh the page.</source>
+        <target state="translated">تعذر تحميل الإعدادات لنموذج الذكاء الاصطناعي المحدد. حاول مرة أخرى أو حدّث الصفحة.</target>
+        <note>key: ibexa.connector_ai.action_configuration.action_handler_options.refresh_error</note>
       </trans-unit>
       <trans-unit id="4f37eb34c3276bc943470416a696e159c388e446" resname="ibexa.connector_ai.action_configuration.anchor_navigation.global_properties">
         <source>Global properties</source>
@@ -510,6 +530,11 @@
         <source>Create a new translation</source>
         <target state="translated">إنشاء ترجمة جديدة</target>
         <note>key: tab.translations.add.title</note>
+      </trans-unit>
+      <trans-unit id="491db2f33e051ff2b446f9f75db3446d7854187a" resname="tab.translations.info">
+        <source>Add translations to localize AI action name and description.</source>
+        <target state="translated">أضف الترجمات لتوطين اسم إجراء الذكاء الاصطناعي والوصف.</target>
+        <note>key: tab.translations.info</note>
       </trans-unit>
       <trans-unit id="d494d753de03a08f7a10792b727ec88ca74d4913" resname="tab.translations.language_code">
         <source>Language code</source>

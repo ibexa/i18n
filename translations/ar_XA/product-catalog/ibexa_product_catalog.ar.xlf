@@ -772,7 +772,7 @@
         <note>key: currency.list.column.symbol</note>
       </trans-unit>
       <trans-unit id="dc4350a333918edfe4527d71857a144a5ee95a38" resname="customer_group.breadcrumb.list">
-        <source>Customer Groups</source>
+        <source>Customer groups</source>
         <target state="translated">مجموعات العملاء</target>
         <note>key: customer_group.breadcrumb.list</note>
       </trans-unit>
@@ -852,7 +852,7 @@
         <note>key: customer_group.list.details.identifier</note>
       </trans-unit>
       <trans-unit id="47b9971f3154eb3bdca67e18b6e5d7b4af3902c6" resname="customer_group.list.title">
-        <source>Customer Groups</source>
+        <source>Customer groups</source>
         <target state="translated">مجموعات العملاء</target>
         <note>key: customer_group.list.title</note>
       </trans-unit>
@@ -1292,8 +1292,8 @@
         <note>key: product.availability_badge.not_available</note>
       </trans-unit>
       <trans-unit id="6ef9b8e0989ad419459211a3a175ac95f7d9cdfd" resname="product.breadcrumb.list">
-        <source>Products</source>
-        <target state="translated">المنتجات</target>
+        <source>All products</source>
+        <target state="translated">جميع المنتجات</target>
         <note>key: product.breadcrumb.list</note>
       </trans-unit>
       <trans-unit id="fd323a871858ac46157ab4b0598dcd5db2b2d282" resname="product.category.assign">
@@ -1436,6 +1436,11 @@
         <target state="translated">عذرًا، لا توجد منتجات لهذا التصفية</target>
         <note>key: product.list.empty_table_info_text</note>
       </trans-unit>
+      <trans-unit id="5cc18884938154101d6bb854bac41cf48467c487" resname="product.list.engine_failure.title">
+        <source>Products could not be loaded</source>
+        <target state="translated">تعذّر تحميل المنتجات</target>
+        <note>key: product.list.engine_failure.title</note>
+      </trans-unit>
       <trans-unit id="3d34d04e1c9a093e3e5363154317cb4c754e4612" resname="product.list.search.availability.label">
         <source>Availability</source>
         <target state="translated">التوفر</target>
@@ -1467,8 +1472,8 @@
         <note>key: product.list.search.placeholder</note>
       </trans-unit>
       <trans-unit id="6f63b5a574abd55dc76e4600e7bb7969f24e1e1e" resname="product.list.title">
-        <source>Products</source>
-        <target state="translated">المنتجات</target>
+        <source>All products</source>
+        <target state="translated">جميع المنتجات</target>
         <note>key: product.list.title</note>
       </trans-unit>
       <trans-unit id="b98d238fed9574a2aeb5d5df670326fcb6c3ed75" resname="product.list.unlimited">
@@ -1866,15 +1871,20 @@
         <target state="translated">تفاصيل</target>
         <note>key: product.view.details.title</note>
       </trans-unit>
+      <trans-unit id="609c1727b23114087f404c227ea804bfb4091c78" resname="product.view.display_fields_in">
+        <source>Display fields in</source>
+        <target state="translated">عرض الحقول في</target>
+        <note>key: product.view.display_fields_in</note>
+      </trans-unit>
+      <trans-unit id="24242e91c65fea7d33e6d312d80b075bc5105bdc" resname="product.view.edit_task.label">
+        <source>Edit</source>
+        <target state="translated">تحرير</target>
+        <note>key: product.view.edit_task.label</note>
+      </trans-unit>
       <trans-unit id="75ab50db2d18f921565b21f0561dafd74be019be" resname="product.view.identifier">
         <source>%product_name%</source>
         <target state="translated">%product_name%</target>
         <note>key: product.view.identifier</note>
-      </trans-unit>
-      <trans-unit id="b10ffb3ff970699dd89339160c0eccdebe35ecd0" resname="product.view.preview">
-        <source>Preview</source>
-        <target state="translated">معاينة</target>
-        <note>key: product.view.preview</note>
       </trans-unit>
       <trans-unit id="8c9c2b185207ec3fdea0af18db312399c36c019b" resname="product.view.prices">
         <source>Prices</source>
@@ -2087,8 +2097,8 @@
         <note>key: product_type.add.missing_language</note>
       </trans-unit>
       <trans-unit id="a3ec67ef136feee89b14b4c205edac2d34f6d21f" resname="product_type.breadcrumb.list">
-        <source>Product Types</source>
-        <target state="translated">أنواع المنتجات</target>
+        <source>Product types</source>
+        <target state="translated">أنواع المنتج</target>
         <note>key: product_type.breadcrumb.list</note>
       </trans-unit>
       <trans-unit id="ceb493299931958eae48f648cf6600558391f4da" resname="product_type.column.identifier">
@@ -2217,8 +2227,8 @@
         <note>key: product_type.list.column.name</note>
       </trans-unit>
       <trans-unit id="ab470800bb5f41631d5d123f45d81921478fc26d" resname="product_type.list.title">
-        <source>Product Types</source>
-        <target state="translated">أنواع المنتجات</target>
+        <source>Product types</source>
+        <target state="translated">أنواع المنتج</target>
         <note>key: product_type.list.title</note>
       </trans-unit>
       <trans-unit id="1fa51d408c818f031ec3496632a61c3841279f73" resname="product_type.name_schema">

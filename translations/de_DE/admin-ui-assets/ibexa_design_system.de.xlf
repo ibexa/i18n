@@ -1,0 +1,78 @@
+<xliff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ibexa_design_system" datatype="plaintext" source-language="en" target-language="de">
+    <body>
+      <trans-unit id="ids.clear_btn.label" resname="ids.clear_btn.label">
+        <source>Clear</source>
+        <target state="translated">Löschen</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.placeholder" resname="ids.dropdown.placeholder">
+        <source>Select an item</source>
+        <target state="translated">Element auswählen</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.placeholder.all" resname="ids.dropdown.placeholder.all">
+        <source>All</source>
+        <target state="translated">Alle</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.search.placeholder" resname="ids.dropdown.search.placeholder">
+        <source>Search...</source>
+        <target state="translated">Suche ...</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.search.no_results" resname="ids.dropdown.search.no_results">
+        <source>No results found</source>
+        <target state="translated">Keine Ergebnisse gefunden</target>
+      </trans-unit>
+      <trans-unit id="ids.toggle.label.on" resname="ids.toggle.label.on">
+        <source>On</source>
+        <target state="translated">Ein</target>
+      </trans-unit>
+      <trans-unit id="ids.toggle.label.off" resname="ids.toggle.label.off">
+        <source>Off</source>
+        <target state="translated">Aus</target>
+      </trans-unit>
+      <trans-unit id="ids.search-button.label" resname="ids.search-button.label">
+        <source>Search</source>
+        <target state="translated">Suche</target>
+      </trans-unit>
+      <trans-unit id="ids.show-password.label" resname="ids.show-password.label">
+        <source>Toggle password visibility</source>
+        <target state="translated">Passwort anzeigen/verbergen</target>
+      </trans-unit>
+      <trans-unit id="ids.filter_dropdown.clear.label" resname="ids.filter_dropdown.clear.label">
+        <source>Clear</source>
+        <target state="translated">Löschen</target>
+      </trans-unit>
+      <trans-unit id="ibexa.chip.delete-btn.label" resname="ibexa.chip.delete-btn.label">
+        <source>Delete</source>
+        <target state="translated">Löschen</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_off.message" resname="content_edit.autosave.status_off.message">
+        <source>Autosave is off, draft not created</source>
+        <target state="translated">Die automatische Speicherfunktion ist ausgeschaltet, der Entwurf wird nicht erstellt</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_on.message" resname="content_edit.autosave.status_on.message">
+        <source>Autosave is on, draft created</source>
+        <target state="translated">Die automatische Speicherfunktion ist eingeschaltet, der Entwurf wurde erstellt</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_saving.message" resname="content_edit.autosave.status_saving.message">
+        <source>Saving</source>
+        <target state="translated">Wird gespeichert</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_saved.message.full" resname="content_edit.autosave.status_saved.message.full">
+        <source>Autosave is on, draft saved %time%</source>
+        <target state="translated">Die automatische Speicherfunktion ist eingeschaltet, der Entwurf wird gespeichert %time%</target>
+      </trans-unit>
+      <trans-unit id="content_edit.autosave.status_error.message" resname="content_edit.autosave.status_error.message">
+        <source>Saving error</source>
+        <target state="translated">Fehler beim Speichern</target>
+      </trans-unit>
+      <trans-unit id="ibexa.expander.label.collapse" resname="ibexa.expander.label.collapse">
+        <source>Hide</source>
+        <target state="translated">Ausblenden</target>
+      </trans-unit>
+      <trans-unit id="ibexa.expander.label.expand" resname="ibexa.expander.label.expand">
+        <source>Show</source>
+        <target state="translated">Anzeigen</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

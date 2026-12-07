@@ -61,10 +61,25 @@
         <target state="translated">المسؤول</target>
         <note>key: breadcrumb.admin</note>
       </trans-unit>
-      <trans-unit id="a869aead4b6dfebcdf01ec571e49a3f2960e6a2a" resname="dashboard.builder.functionality">
-        <source>Access the dashboard's customization tool, that allows you to personalize it to create a more intuitive user experience.</source>
-        <target state="translated">يمكنك الوصول إلى أداة تخصيص لوحة التحكم، التي تتيح لك تخصيصها لإنشاء تجربة مستخدم أكثر سهولة.</target>
-        <note>key: dashboard.builder.functionality</note>
+      <trans-unit id="e1dc95e18ed4d045df8a571b16cae9201be9d476" resname="dashboard.banner.description">
+        <source>Discover how AI Agents can take repetitive work off your plate and give you more time for what matters.</source>
+        <target state="translated">اكتشف كيف يمكن لوكلاء الذكاء الاصطناعي تولي الأعمال المتكررة لتتفرغ لما يهمك أكثر.</target>
+        <note>key: dashboard.banner.description</note>
+      </trans-unit>
+      <trans-unit id="fff4c5e035a878874f542d4fba8ba24c3461dc51" resname="dashboard.banner.learn_more">
+        <source>Learn more</source>
+        <target state="translated">اعرف المزيد</target>
+        <note>key: dashboard.banner.learn_more</note>
+      </trans-unit>
+      <trans-unit id="8e953ffd56b528ffd3a52f381373e2ed8ab33a45" resname="dashboard.banner.title">
+        <source><![CDATA[Meet the Ibexa <em class="ibexa-db-banner__title-highlight">Agentic Marketing Platform</em>]]></source>
+        <target state="translated"><![CDATA[تعرّف على <em class="ibexa-db-banner__title-highlight">منصة التسويق Agentic من Ibexa</em>]]></target>
+        <note>key: dashboard.banner.title</note>
+      </trans-unit>
+      <trans-unit id="aa1abb5789c27783a79d5f76549e167094e160b1" resname="dashboard.banner.title_short">
+        <source><![CDATA[Meet <em class="ibexa-db-banner__title-highlight">Agentic Marketing Platform</em>]]></source>
+        <target state="translated"><![CDATA[تعرّف على <em class="ibexa-db-banner__title-highlight">منصة التسويق Agentic</em>]]></target>
+        <note>key: dashboard.banner.title_short</note>
       </trans-unit>
       <trans-unit id="099756a566ba5e73ab5da3bfd66c35400b7a1c90" resname="dashboard.change_active.success">
         <source>Active dashboard is set to '%name%' </source>
@@ -90,11 +105,6 @@
         <source>Edit %locationContentName%</source>
         <target state="translated">تعديل %locationContentName%</target>
         <note>key: dashboard.edit</note>
-      </trans-unit>
-      <trans-unit id="0322c3aa37cbf2183c17fdc1a0f0bba26dab49d4" resname="dashboard.enhance_dashboard_experience">
-        <source>Enhance your dashboard experience</source>
-        <target state="translated">حسّن تجربة لوحة التحكم</target>
-        <note>key: dashboard.enhance_dashboard_experience</note>
       </trans-unit>
       <trans-unit id="91daf327da16d3b4531baa6c91bab9cce90b7c4f" resname="dashboard.error.unable_to_load">
         <source>The dashboard could not be loaded</source>

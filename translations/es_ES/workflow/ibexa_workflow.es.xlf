@@ -126,10 +126,10 @@
         <target state="translated">Flujo de trabajo</target>
         <note>key: location_view.tab.versions.column.workflow</note>
       </trans-unit>
-      <trans-unit id="c77999d76931ead1fedf62e15d68ce0a5ad8be17" resname="location_view.tab.versions.pagination.viewing">
-        <source><![CDATA[Viewing <strong>%viewing%</strong> out of <strong>%total%</strong> items]]></source>
-        <target state="translated"><![CDATA[Visualizando <strong>%viewing%</strong> de <strong>%total%</strong> ítems]]></target>
-        <note>key: location_view.tab.versions.pagination.viewing</note>
+      <trans-unit id="d1eb4892d6a24d64a8c9eaef559c44ab6f1d1817" resname="location_view.tab.versions.headline.drafts_to_review">
+        <source>Drafts to review</source>
+        <target state="translated">Borradores para revisar</target>
+        <note>key: location_view.tab.versions.headline.drafts_to_review</note>
       </trans-unit>
       <trans-unit id="f19d765219df9973b16f4c4fec04284643ae4413" resname="matcher.content_status">
         <source>Content status</source>
@@ -161,10 +161,15 @@
         <target state="translated">Borradores para revisar</target>
         <note>key: tab.name.my_drafts_under_review</note>
       </trans-unit>
-      <trans-unit id="b098881c168c540aaa9e23417fa38934a70300d6" resname="tab.versions.draft_under_edit">
-        <source>Drafts to review</source>
-        <target state="translated">Borradores para revisar</target>
-        <note>key: tab.versions.draft_under_edit</note>
+      <trans-unit id="49ad0fe004b069ca649df14af87ee7c9def08c48" resname="transition.apply.not_allowed">
+        <source>'%transition%' is not available in the '%stage%' stage.</source>
+        <target state="translated">'%transition%' no está disponible en la etapa '%stage%'.</target>
+        <note>key: transition.apply.not_allowed</note>
+      </trans-unit>
+      <trans-unit id="6c865258d26be1b0f1aeb9eca9f21bf4bf1bc286" resname="transition.apply.success">
+        <source>Content moved to the '%stage%' stage.</source>
+        <target state="translated">El contenido se ha movido a la etapa '%stage%'.</target>
+        <note>key: transition.apply.success</note>
       </trans-unit>
       <trans-unit id="ada0fcebefac344a2447069bba0039e73865b67d" resname="transition.list.entry.author">
         <source>by %name%</source>
@@ -185,6 +190,11 @@
         <source>Stage changed to %stageNames%</source>
         <target state="translated">Estado cambiado a %stageNames%</target>
         <note>key: transition.list.entry.title</note>
+      </trans-unit>
+      <trans-unit id="d562bc4ad6aeb2c5a4e2f1f9273f3e4a82ca387a" resname="widget.close">
+        <source>Close</source>
+        <target state="translated">Cerrar</target>
+        <note>key: widget.close</note>
       </trans-unit>
       <trans-unit id="b68f65d4e6b1cef42c9c47203c4d64505b5e6e33" resname="widget.message">
         <source>Message (optional):</source>

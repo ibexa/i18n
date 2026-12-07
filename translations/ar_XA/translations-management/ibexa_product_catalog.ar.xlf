@@ -36,6 +36,11 @@
         <target state="translated">نسخ الكل من اللغة المصدر</target>
         <note>key: side_by_side.copy_all</note>
       </trans-unit>
+      <trans-unit id="dee876d31d6797382c32c367b686d909077946c1" resname="side_by_side.modal.submit">
+        <source>Open side-by-side</source>
+        <target state="translated">فتح العرض جنبًا إلى جنب</target>
+        <note>key: side_by_side.modal.submit</note>
+      </trans-unit>
       <trans-unit id="12983073579e40ab0c0b50db6f39ec72d330ff74" resname="side_by_side.target_language">
         <source>Target language</source>
         <target state="translated">اللغة الهدف</target>

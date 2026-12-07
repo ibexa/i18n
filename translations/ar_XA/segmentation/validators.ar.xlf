@@ -7,18 +7,18 @@
     </header>
     <body>
       <trans-unit id="cb212a330554fe6df7556973b7136d0dcf3e5464" resname="ibexa.segmentation.validator.segment_group_struct_unique_identifier">
-        <source>Segment Group identifier "%identifier%" is not unique</source>
-        <target state="translated">معرّف مجموعة الشرائح "%identifier%" غير فريد.</target>
+        <source>Audience Group identifier "%identifier%" is not unique</source>
+        <target state="translated">معرّف مجموعة الجمهور "%identifier%" غير فريد.</target>
         <note>key: ibexa.segmentation.validator.segment_group_struct_unique_identifier</note>
       </trans-unit>
       <trans-unit id="6b61795d519c6e0d5d7cd9f16c124a3ddaf8e4a4" resname="ibexa.segmentation.validator.segment_struct_unique_identifier">
-        <source>Segment identifier "%identifier%" is not unique</source>
-        <target state="translated">معرّف الشريحة "%identifier%" غير فريد.</target>
+        <source>Audience identifier "%identifier%" is not unique</source>
+        <target state="translated">معرّف الجمهور "%identifier%" غير فريد.</target>
         <note>key: ibexa.segmentation.validator.segment_struct_unique_identifier</note>
       </trans-unit>
       <trans-unit id="a4c85a99746a6e09be8619f11639517ae97f0bb0" resname="ibexa.segmentation.validator.user_to_segment_assignment_exists">
-        <source>User ID=%userId% is already assigned to %segment% segment.</source>
-        <target state="translated">تم تعيين المستخدم ذو المعرّف %userId% بالفعل إلى شريحة %segment%.</target>
+        <source>User ID=%userId% is already assigned to %segment% audience.</source>
+        <target state="translated">معرّف المستخدم =%userId% تم تعيينه بالفعل إلى شريحة الجمهور %segment%.</target>
         <note>key: ibexa.segmentation.validator.user_to_segment_assignment_exists</note>
       </trans-unit>
     </body>

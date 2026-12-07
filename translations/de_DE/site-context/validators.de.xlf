@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="2afc157242347bc7610d463a6bfc51e66e068ee1" resname="attribute_definition.identifier.format">
+        <source>Attribute definition identifier may only contain letters, numbers, and underscores.</source>
+        <target state="translated">Der Attributdefinitionsbezeichner darf nur Buchstaben, Zahlen und Unterstriche enthalten.</target>
+        <note>key: attribute_definition.identifier.format</note>
+      </trans-unit>
+      <trans-unit id="d095881c7e03695fac7a09a16daf47431da1588c" resname="attribute_definition.identifier.max_length">
+        <source>Attribute definition identifier cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Der Attributdefinitionsbezeichner darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: attribute_definition.identifier.max_length</note>
+      </trans-unit>
+      <trans-unit id="2a48df707e11b330357166e439f47e71ec54fb7b" resname="attribute_definition.identifier.not_blank">
+        <source>Attribute definition identifier is required.</source>
+        <target state="translated">Der Attributdefinitionsbezeichner ist erforderlich.</target>
+        <note>key: attribute_definition.identifier.not_blank</note>
+      </trans-unit>
+      <trans-unit id="b5a3c00f43f8d18ef58f512ad3d3bb60797f841a" resname="attribute_definition.identifier.not_unique">
+        <source>Attribute definition identifier must be unique.</source>
+        <target state="translated">Der Attributdefinitionsbezeichner muss eindeutig sein.</target>
+        <note>key: attribute_definition.identifier.not_unique</note>
+      </trans-unit>
+      <trans-unit id="62d596ea68735ea7a0c1c216c69054bdd8491876" resname="attribute_definition.options.invalid">
+        <source>Attribute definition options are invalid.</source>
+        <target state="translated">Die Optionen der Attributdefinition sind ungültig.</target>
+        <note>key: attribute_definition.options.invalid</note>
+      </trans-unit>
+      <trans-unit id="468fdcbc5a98b637259ab5aee3ac20158991712c" resname="attribute_group.identifier.format">
+        <source>Attribute group identifier may only contain letters, numbers, and underscores.</source>
+        <target state="translated">Der Attributgruppenbezeichner darf nur Buchstaben, Zahlen und Unterstriche enthalten.</target>
+        <note>key: attribute_group.identifier.format</note>
+      </trans-unit>
+      <trans-unit id="385a228b438e87e02f4e809b833859bce8b80bcf" resname="attribute_group.identifier.max_length">
+        <source>Attribute group identifier cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Der Attributgruppenbezeichner darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: attribute_group.identifier.max_length</note>
+      </trans-unit>
+      <trans-unit id="75a4d814b02cffecb4e179f3d29f42321ae9f431" resname="attribute_group.identifier.not_blank">
+        <source>Attribute group identifier is required.</source>
+        <target state="translated">Der Attributgruppenbezeichner ist erforderlich.</target>
+        <note>key: attribute_group.identifier.not_blank</note>
+      </trans-unit>
+      <trans-unit id="13781d89ccae44c7eb6f9eb256d121cb8a181203" resname="attribute_group.identifier.not_unique">
+        <source>Attribute group identifier must be unique.</source>
+        <target state="translated">Der Attributgruppenbezeichner muss eindeutig sein.</target>
+        <note>key: attribute_group.identifier.not_unique</note>
+      </trans-unit>
+      <trans-unit id="d70d8c4852212dcc498e9bfd286d1d7dbfe8358b" resname="brand_context.identifier.not_unique">
+        <source>Brand Context identifier must be unique.</source>
+        <target state="translated">Der Brand Context-Bezeichner muss eindeutig sein.</target>
+        <note>key: brand_context.identifier.not_unique</note>
+      </trans-unit>
+      <trans-unit id="3c3e6e3c231f70b7a078f748765468141dd982eb" resname="ibexa.brand_context.assignment.site_access.conflict">
+        <source>SiteAccess "%site_access%" is already assigned to Brand Context ID %context_id%.</source>
+        <target state="translated">SiteAccess „%site_access%“ ist bereits dem Brand Context mit der ID %context_id% zugewiesen.</target>
+        <note>key: ibexa.brand_context.assignment.site_access.conflict</note>
+      </trans-unit>
+      <trans-unit id="aa1fa79faaab210264e1b886d9f35040d65e8e5d" resname="ibexa.brand_context.assignment.site_access.not_assignable">
+        <source>SiteAccess "%site_access%" cannot be assigned to a Brand Context.</source>
+        <target state="translated">SiteAccess „%site_access%“ kann keinem Brand Context zugewiesen werden.</target>
+        <note>key: ibexa.brand_context.assignment.site_access.not_assignable</note>
+      </trans-unit>
+      <trans-unit id="f165d3003aaf910f634fa6cf0645dc5f44f0aea7" resname="ibexa.brand_context.assignment.target.unknown">
+        <source>Unknown Brand Context assignment target "%identifier%".</source>
+        <target state="translated">Unbekanntes Brand Context-Ziel für die Zuweisung „%identifier%“.</target>
+        <note>key: ibexa.brand_context.assignment.target.unknown</note>
+      </trans-unit>
+      <trans-unit id="b72095704c0c5f9034570b99c1b52a683e27452f" resname="ibexa.brand_context.assignment.tree_root.mismatched">
+        <source>All assigned SiteAccesses must use the same content tree root location ID.</source>
+        <target state="translated">Alle zugewiesenen SiteAccesses müssen denselben Inhaltsbaum-Stammspeicherort verwenden.</target>
+        <note>key: ibexa.brand_context.assignment.tree_root.mismatched</note>
+      </trans-unit>
+      <trans-unit id="294ab92df61a7fd7f7edda6c2795a06b2b078168" resname="ibexa.brand_context.attribute.required">
+        <source>Required Brand Context attribute "%identifier%" is missing.</source>
+        <target state="translated">Das erforderliche Brand Context-Attribut „%identifier%“ fehlt.</target>
+        <note>key: ibexa.brand_context.attribute.required</note>
+      </trans-unit>
+      <trans-unit id="e72074a80f39be28dfbd32c0a8188eca4535e3c6" resname="ibexa.brand_context.attribute_definition.type_identifier.invalid">
+        <source>Unknown Brand Context attribute type identifier "%identifier%".</source>
+        <target state="translated">Unbekannter Brand Context-Attributtyp-Bezeichner „%identifier%“.</target>
+        <note>key: ibexa.brand_context.attribute_definition.type_identifier.invalid</note>
+      </trans-unit>
+      <trans-unit id="ea01fa98ac09cedc23a0cc1347fbe10103ecbed5" resname="ibexa.brand_context.attribute_type.content_id.invalid">
+        <source>Content item with ID "%contentId%" does not exist.</source>
+        <target state="translated">Inhaltselement mit der ID „%contentId%“ existiert nicht.</target>
+        <note>key: ibexa.brand_context.attribute_type.content_id.invalid</note>
+      </trans-unit>
+      <trans-unit id="d25c725e5353b87ddc8e009a052e7ca7e0c83337" resname="ibexa.brand_context.attribute_type.json_structure.invalid">
+        <source>This value should be a valid JSON object or array.</source>
+        <target state="translated">Dieser Wert muss ein gültiges JSON-Objekt oder Array sein.</target>
+        <note>key: ibexa.brand_context.attribute_type.json_structure.invalid</note>
+      </trans-unit>
+      <trans-unit id="df5282faa9e98d5b1efa2829ec28ac283f4d12a3" resname="ibexa.brand_context.color.format">
+        <source>Brand Context color must use the "#RRGGBB" format.</source>
+        <target state="translated">Die Brand Context-Farbe muss das Format „#RRGGBB“ verwenden.</target>
+        <note>key: ibexa.brand_context.color.format</note>
+      </trans-unit>
+      <trans-unit id="a7648e9eb91c33d58356143aa518e86763d3a041" resname="ibexa.brand_context.color.not_blank">
+        <source>Brand Context color is required.</source>
+        <target state="translated">Die Brand Context-Farbe ist erforderlich.</target>
+        <note>key: ibexa.brand_context.color.not_blank</note>
+      </trans-unit>
+      <trans-unit id="94c57f9ebea540272df540d3e08f522642e5d79c" resname="ibexa.brand_context.description.max_length">
+        <source>Brand Context description cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Die Brand Context-Beschreibung darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: ibexa.brand_context.description.max_length</note>
+      </trans-unit>
+      <trans-unit id="e15e5bb5dc8166d99f268717bcde2d15f178a350" resname="ibexa.brand_context.description.name_required">
+        <source>Brand Context description in "%languageCode%" requires a matching name.</source>
+        <target state="translated">Die Brand Context-Beschreibung in „%languageCode%“ benötigt einen passenden Namen.</target>
+        <note>key: ibexa.brand_context.description.name_required</note>
+      </trans-unit>
+      <trans-unit id="a8ffc20982d8122f652906aeefd8949e0b6b49e5" resname="ibexa.brand_context.identifier.format">
+        <source>Brand Context identifier may only contain letters, numbers, and underscores.</source>
+        <target state="translated">Der Brand Context-Bezeichner darf nur Buchstaben, Zahlen und Unterstriche enthalten.</target>
+        <note>key: ibexa.brand_context.identifier.format</note>
+      </trans-unit>
+      <trans-unit id="5f6056684adfdb290edf5148a8a7e084a04b23ca" resname="ibexa.brand_context.identifier.max_length">
+        <source>Brand Context identifier cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Der Brand Context-Bezeichner darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: ibexa.brand_context.identifier.max_length</note>
+      </trans-unit>
+      <trans-unit id="6e46074258328287c656c1858cd18b3df66d95c8" resname="ibexa.brand_context.identifier.not_blank">
+        <source>Brand Context identifier is required.</source>
+        <target state="translated">Der Brand Context-Bezeichner ist erforderlich.</target>
+        <note>key: ibexa.brand_context.identifier.not_blank</note>
+      </trans-unit>
+      <trans-unit id="5e2595cd44ce3758734ccb97e5a10f20a9ffd557" resname="ibexa.brand_context.identifier.unique">
+        <source>Brand Context identifier must be unique.</source>
+        <target state="translated">Der Brand Context-Bezeichner muss eindeutig sein.</target>
+        <note>key: ibexa.brand_context.identifier.unique</note>
+      </trans-unit>
+      <trans-unit id="b3479f3b69d5520caa836f6886762de9b8b9896a" resname="ibexa.brand_context.logo.format">
+        <source><![CDATA[Brand Context logo must use the "ezcontent://<contentId>" format.]]></source>
+        <target state="translated"><![CDATA[Das Brand Context-Logo muss das Format „ezcontent://<contentId>“ verwenden.]]></target>
+        <note>key: ibexa.brand_context.logo.format</note>
+      </trans-unit>
+      <trans-unit id="dc5408034084f54d329f60702e899f9e9aae6b9b" resname="ibexa.brand_context.logo.max_length">
+        <source>Brand Context logo cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Das Brand Context-Logo darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: ibexa.brand_context.logo.max_length</note>
+      </trans-unit>
+      <trans-unit id="14d4711da71d27c194f496841ecf4c274d0a0864" resname="ibexa.brand_context.logo.not_blank">
+        <source>Brand Context logo is required.</source>
+        <target state="translated">Das Brand Context-Logo ist erforderlich.</target>
+        <note>key: ibexa.brand_context.logo.not_blank</note>
+      </trans-unit>
+      <trans-unit id="13231c5b1b664ed783972b8fefc7d852d2c9cddd" resname="ibexa.brand_context.name.max_length">
+        <source>Brand Context name cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Der Brand Context-Name darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: ibexa.brand_context.name.max_length</note>
+      </trans-unit>
+      <trans-unit id="415c1718d08c91f84bd690e706c959a71702d1ea" resname="ibexa.brand_context.name.not_blank">
+        <source>Brand Context name is required.</source>
+        <target state="translated">Der Brand Context-Name ist erforderlich.</target>
+        <note>key: ibexa.brand_context.name.not_blank</note>
+      </trans-unit>
+      <trans-unit id="60743ff741d5e365d9edd40a0e7bdc3a9904d540" resname="ibexa.brand_context.region.max_length">
+        <source>Brand Context region cannot be longer than {{ limit }} characters.</source>
+        <target state="translated">Die Brand Context-Region darf nicht länger als {{ limit }} Zeichen sein.</target>
+        <note>key: ibexa.brand_context.region.max_length</note>
+      </trans-unit>
+      <trans-unit id="ef12c103acb37937ecd35259a6ebd8fc0621c44e" resname="ibexa.brand_context.region.not_blank">
+        <source>Brand Context region is required.</source>
+        <target state="translated">Die Brand Context-Region ist erforderlich.</target>
+        <note>key: ibexa.brand_context.region.not_blank</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

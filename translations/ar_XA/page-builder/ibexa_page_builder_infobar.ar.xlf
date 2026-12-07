@@ -11,10 +11,10 @@
         <target state="translated">الحقول</target>
         <note>key: action_bar.action_btn.fields.title</note>
       </trans-unit>
-      <trans-unit id="d26b774a53b05859274bc881ff26338791df7101" resname="infobar.content_name.default">
-        <source>New landing page</source>
-        <target state="translated">صفحة هبوط جديدة</target>
-        <note>key: infobar.content_name.default</note>
+      <trans-unit id="14b6e674f3fac027a36d7ef8912a902713945132" resname="action_bar.brand_context">
+        <source>Brand context: %name%</source>
+        <target state="translated">سياق العلامة التجارية: %name%</target>
+        <note>key: action_bar.brand_context</note>
       </trans-unit>
       <trans-unit id="6d037e40791b42019dc9de45a770945c4ec905cb" resname="infobar.form.error.message">
         <source>Fields error</source>
@@ -56,6 +56,21 @@
         <target state="translated">منشئ الصفحات</target>
         <note>key: menu_bar.page_buider.label</note>
       </trans-unit>
+      <trans-unit id="3df178af97c35385d1f638459cdf6e3abe91de72" resname="menu_bar.page_name.untitled">
+        <source>Untitled</source>
+        <target state="translated">بدون عنوان</target>
+        <note>key: menu_bar.page_name.untitled</note>
+      </trans-unit>
+      <trans-unit id="209e51b496fd5c17eea0b3503052ee5adeea224e" resname="on_the_fly.discard">
+        <source>Discard</source>
+        <target state="translated">تجاهل</target>
+        <note>key: on_the_fly.discard</note>
+      </trans-unit>
+      <trans-unit id="1c0deaa0507616f0050481fa245c7cb7aa299919" resname="on_the_fly.publish">
+        <source>Publish</source>
+        <target state="translated">نشر</target>
+        <note>key: on_the_fly.publish</note>
+      </trans-unit>
       <trans-unit id="13a5f2cfcd41147ba67b4dc14394711e00b9d359" resname="preview_history.nothing_to_redo.label">
         <source>Nothing to redo</source>
         <target state="translated">لا يوجد ما يمكن إعادته</target>
@@ -75,6 +90,31 @@
         <source>Undo</source>
         <target state="translated">تراجع</target>
         <note>key: preview_history.undo.label</note>
+      </trans-unit>
+      <trans-unit id="9ce1bbc93b33e1135ed112846b4c2c86201c28a8" resname="preview_links.copy.error">
+        <source>Failed to copy the page address to the clipboard.</source>
+        <target state="translated">تعذّر نسخ عنوان الصفحة إلى الحافظة.</target>
+        <note>key: preview_links.copy.error</note>
+      </trans-unit>
+      <trans-unit id="4767096809ba70b17ca68e901d1c1595eec30710" resname="preview_links.copy.label">
+        <source>Copy link</source>
+        <target state="translated">نسخ الرابط</target>
+        <note>key: preview_links.copy.label</note>
+      </trans-unit>
+      <trans-unit id="1b413d7f7c7717180bc67e4403f31c4b90ce7fe9" resname="preview_links.copy.success">
+        <source>The page address has been copied to the clipboard.</source>
+        <target state="translated">تم نسخ عنوان الصفحة إلى الحافظة.</target>
+        <note>key: preview_links.copy.success</note>
+      </trans-unit>
+      <trans-unit id="1012a3862c82cb43269fcad6ece7360e1da466a8" resname="preview_links.open.disabled.label">
+        <source>Publish the page to open it in a new tab</source>
+        <target state="translated">انشر الصفحة لفتحها في علامة تبويب جديدة</target>
+        <note>key: preview_links.open.disabled.label</note>
+      </trans-unit>
+      <trans-unit id="670f37fab8e1221395709dd376d0fce6822426e9" resname="preview_links.open.label">
+        <source>Open in a new tab</source>
+        <target state="translated">فتح في علامة تبويب جديدة</target>
+        <note>key: preview_links.open.label</note>
       </trans-unit>
       <trans-unit id="f5dfb65626f6665a2f5a1b3f5a23f435e858d7c6" resname="preview_switcher.desktop.label">
         <source>Desktop</source>
