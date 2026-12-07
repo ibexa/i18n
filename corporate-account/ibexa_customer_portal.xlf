@@ -96,6 +96,11 @@
         <target state="new">Hi,</target>
         <note>key: account.forgot_user_password.mail.message_title</note>
       </trans-unit>
+      <trans-unit id="0ec9598977f51d150a3dcd4bba1f30d2fd09b593" resname="account.forgot_user_password.mail.message_title_with_name">
+        <source>Hi %name%,</source>
+        <target state="new">Hi %name%,</target>
+        <note>key: account.forgot_user_password.mail.message_title_with_name</note>
+      </trans-unit>
       <trans-unit id="1830bdcbfd073c07465ea62402c5c95b36af71ce" resname="account.forgot_user_password.mail.reset_password">
         <source>Reset password</source>
         <target state="new">Reset password</target>

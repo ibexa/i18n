@@ -56,6 +56,11 @@
         <target state="new">Delete</target>
         <note>key: site_delete_form.delete</note>
       </trans-unit>
+      <trans-unit id="b663240cd01df33aef5b60d0bba8be6e06cdf43c" resname="site_list.languages.label">
+        <source>Languages</source>
+        <target state="new">Languages</target>
+        <note>key: site_list.languages.label</note>
+      </trans-unit>
     </body>
   </file>
 </xliff>

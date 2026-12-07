@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="en" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="bcd14a746cd7ff5dbc57217888895ce20e88d198" resname="engagement.not_activated.description">
+        <source><![CDATA[This feature isn’t active yet. <strong>Contact your Account Manager</strong> to activate it.]]></source>
+        <target state="new"><![CDATA[This feature isn’t active yet. <strong>Contact your Account Manager</strong> to activate it.]]></target>
+        <note>key: engagement.not_activated.description</note>
+      </trans-unit>
+      <trans-unit id="ad095d58c1be852a10959b4b2c8487aa2a12cf2e" resname="engagement.not_activated.tag">
+        <source>Qualifio add-on</source>
+        <target state="new">Qualifio add-on</target>
+        <note>key: engagement.not_activated.tag</note>
+      </trans-unit>
+      <trans-unit id="e152d5d79e7d5a2e05bfcc5a7fef31fee80d8109" resname="engagement.not_activated.title">
+        <source>Ready to boost Engagement?</source>
+        <target state="new">Ready to boost Engagement?</target>
+        <note>key: engagement.not_activated.title</note>
+      </trans-unit>
+      <trans-unit id="52908795f5ab932f26569edda14b0df5758fa3ab" resname="engagement.page.description">
+        <source>Create interactive campaigns that engage your audience and collect valuable customer data.</source>
+        <target state="new">Create interactive campaigns that engage your audience and collect valuable customer data.</target>
+        <note>key: engagement.page.description</note>
+      </trans-unit>
+      <trans-unit id="92d36ae4d0db540fc30716cd22cea241ef3b353a" resname="engagement.page.subtitle">
+        <source>Powered by Qualifio</source>
+        <target state="new">Powered by Qualifio</target>
+        <note>key: engagement.page.subtitle</note>
+      </trans-unit>
+      <trans-unit id="cc1bab46d50611e6b8e4f351774d91447f1237fd" resname="engagement.page.title">
+        <source>Engagement</source>
+        <target state="new">Engagement</target>
+        <note>key: engagement.page.title</note>
+      </trans-unit>
+      <trans-unit id="b936bd967f7c333befe8fce7b18ff0b4f68327a0" resname="personalization.not_activated.description">
+        <source><![CDATA[This feature isn’t active yet. <strong>Contact your Account Manager</strong> to activate it.]]></source>
+        <target state="new"><![CDATA[This feature isn’t active yet. <strong>Contact your Account Manager</strong> to activate it.]]></target>
+        <note>key: personalization.not_activated.description</note>
+      </trans-unit>
+      <trans-unit id="d78198da4746ad03401030cfe81c1f2b716d492c" resname="personalization.not_activated.tag">
+        <source>Raptor add-on</source>
+        <target state="new">Raptor add-on</target>
+        <note>key: personalization.not_activated.tag</note>
+      </trans-unit>
+      <trans-unit id="b6320cb6962572c19f93f5a76753c22b3537c1ce" resname="personalization.not_activated.title">
+        <source>Ready to boost Personalization?</source>
+        <target state="new">Ready to boost Personalization?</target>
+        <note>key: personalization.not_activated.title</note>
+      </trans-unit>
+      <trans-unit id="155c243d9d13a014cb772c9644eac762a03a02e1" resname="personalization.page.description">
+        <source>Deliver more relevant experiences with personalized recommendations and audience-based content targeting.</source>
+        <target state="new">Deliver more relevant experiences with personalized recommendations and audience-based content targeting.</target>
+        <note>key: personalization.page.description</note>
+      </trans-unit>
+      <trans-unit id="545bf604d01160d26e1ecf8a6e36d00619a917d1" resname="personalization.page.subtitle">
+        <source>Powered by Raptor</source>
+        <target state="new">Powered by Raptor</target>
+        <note>key: personalization.page.subtitle</note>
+      </trans-unit>
+      <trans-unit id="3ee86b58c743c40936c3a9ed785317ade33175ce" resname="personalization.page.title">
+        <source>Personalization</source>
+        <target state="new">Personalization</target>
+        <note>key: personalization.page.title</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

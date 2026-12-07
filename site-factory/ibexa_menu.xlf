@@ -7,8 +7,8 @@
     </header>
     <body>
       <trans-unit id="92984210bb74f5c966f64c7518549bd9e2fa9f68" resname="ezplatform_site_factory">
-        <source>Site Management</source>
-        <target state="new">Site Management</target>
+        <source>Sites</source>
+        <target state="new">Sites</target>
         <note>key: ezplatform_site_factory</note>
       </trans-unit>
       <trans-unit id="41bd44353355b16a7264a783b7060a544d0f0245" resname="ezplatform_site_factory_skeletons">
@@ -17,13 +17,13 @@
         <note>key: ezplatform_site_factory_skeletons</note>
       </trans-unit>
       <trans-unit id="5f4079f5dc51655c71e091c2607220c238059e52" resname="header.list">
-        <source>Sites</source>
-        <target state="new">Sites</target>
+        <source>All sites</source>
+        <target state="new">All sites</target>
         <note>key: header.list</note>
       </trans-unit>
       <trans-unit id="9875e09f892d59866998c8a40b2a5d97f75495cb" resname="ibexa_site_factory_settings_groups">
-        <source>Settings</source>
-        <target state="new">Settings</target>
+        <source>Configuration</source>
+        <target state="new">Configuration</target>
         <note>key: ibexa_site_factory_settings_groups</note>
       </trans-unit>
       <trans-unit id="47856322d947e9bcd834a6c7b41f3a023411723d" resname="site_create__sidebar_right__cancel">

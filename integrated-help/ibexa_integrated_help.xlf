@@ -11,20 +11,40 @@
         <target state="new">Help center</target>
         <note>key: ibexa.integrated_help.action_btn.label</note>
       </trans-unit>
-      <trans-unit id="a2b69de92a8907e0756c68323b8eef71986058ab" resname="ibexa.integrated_help.change_settings">
-        <source>Go to help center settings</source>
-        <target state="new">Go to help center settings</target>
-        <note>key: ibexa.integrated_help.change_settings</note>
+      <trans-unit id="8200ab8f7c28421b1b10108ea398edce8699b6f6" resname="ibexa.integrated_help.banner.title">
+        <source>Need help?</source>
+        <target state="new">Need help?</target>
+        <note>key: ibexa.integrated_help.banner.title</note>
       </trans-unit>
       <trans-unit id="87c49cb9109d8449bd655827ff7d4845b4f139de" resname="ibexa.integrated_help.close">
         <source>Close</source>
         <target state="new">Close</target>
         <note>key: ibexa.integrated_help.close</note>
       </trans-unit>
-      <trans-unit id="3519721574aaf39c82bce7dc625d3a9b542cf5fe" resname="ibexa.integrated_help.header">
-        <source>Welcome to Ibexa DXP help center</source>
-        <target state="new">Welcome to Ibexa DXP help center</target>
-        <note>key: ibexa.integrated_help.header</note>
+      <trans-unit id="ded9f793884b77954d19d20b747b7c550fd286a1" resname="ibexa.integrated_help.contact.copied">
+        <source>Copied</source>
+        <target state="new">Copied</target>
+        <note>key: ibexa.integrated_help.contact.copied</note>
+      </trans-unit>
+      <trans-unit id="c5b651ede6480d68977df01d2d06bd66d49b9ed9" resname="ibexa.integrated_help.contact.copy">
+        <source>Copy</source>
+        <target state="new">Copy</target>
+        <note>key: ibexa.integrated_help.contact.copy</note>
+      </trans-unit>
+      <trans-unit id="c2a9607b3f3d59fd331f547720434ffa51f5c151" resname="ibexa.integrated_help.contact.copy_error">
+        <source>Failed to copy the address to the clipboard.</source>
+        <target state="new">Failed to copy the address to the clipboard.</target>
+        <note>key: ibexa.integrated_help.contact.copy_error</note>
+      </trans-unit>
+      <trans-unit id="20aeac4650d71d8b1cc6dd20bab799b435f7b9ac" resname="ibexa.integrated_help.contact.copy_unavailable">
+        <source>Cannot copy the address due to browser limitations. Select and copy it manually.</source>
+        <target state="new">Cannot copy the address due to browser limitations. Select and copy it manually.</target>
+        <note>key: ibexa.integrated_help.contact.copy_unavailable</note>
+      </trans-unit>
+      <trans-unit id="c1a0461e7de73bc636174e9214f1a58a4a70ce39" resname="ibexa.integrated_help.description">
+        <source>Reach out to your site administrator. They can help with access, permissions and anything that isn't working as expected.</source>
+        <target state="new">Reach out to your site administrator. They can help with access, permissions and anything that isn't working as expected.</target>
+        <note>key: ibexa.integrated_help.description</note>
       </trans-unit>
       <trans-unit id="e46f8fa1b60b2b7267fa4389a1bfcb3f47e6232a" resname="ibexa.integrated_help.settings.help_center.description">
         <source>Help center</source>
@@ -62,8 +82,8 @@
         <note>key: ibexa.integrated_help.settings.product_tour.description</note>
       </trans-unit>
       <trans-unit id="39640f711b4c4d04f4672d6f51cb85a1a61b7e6b" resname="ibexa.integrated_help.settings.product_tour.name">
-        <source>Product tour:</source>
-        <target state="new">Product tour:</target>
+        <source>Product tour</source>
+        <target state="new">Product tour</target>
         <note>key: ibexa.integrated_help.settings.product_tour.name</note>
       </trans-unit>
       <trans-unit id="2c62d392b946a77c5c2b9f11410def6d25cdd8ec" resname="ibexa.integrated_help.settings.product_tour.value.disabled">
@@ -92,7 +112,7 @@
         <note>key: ibexa.integrated_help.settings.product_tour_scenarios.value.completed</note>
       </trans-unit>
       <trans-unit id="4d6c93d1a504de527dc5aa247b3bb4142dedef01" resname="ibexa.integrated_help.settings.product_tour_scenarios.value.not_started">
-        <source>Not completed</source>
+        <source>Not started</source>
         <target state="new">Not started</target>
         <note>key: ibexa.integrated_help.settings.product_tour_scenarios.value.not_started</note>
       </trans-unit>
@@ -112,8 +132,8 @@
         <note>key: ibexa.integrated_help.tour.back_office_ui.admin_panel_step.title</note>
       </trans-unit>
       <trans-unit id="5b820ee610e3ea3e916ab4783871778b62b11b7f" resname="ibexa.integrated_help.tour.back_office_ui.main_menu_step.text1">
-        <source><![CDATA[Allows you to move between important areas of Ibexa DXP's back office.<br/><br/>]]></source>
-        <target state="new"><![CDATA[Allows you to move between important areas of Ibexa DXP's back office.<br/><br/>]]></target>
+        <source><![CDATA[Allows you to move between important areas of Cohesivo's back office.<br/><br/>]]></source>
+        <target state="new"><![CDATA[Allows you to move between important areas of Cohesivo's back office.<br/><br/>]]></target>
         <note>key: ibexa.integrated_help.tour.back_office_ui.main_menu_step.text1</note>
       </trans-unit>
       <trans-unit id="12baa5e648c2eef0a4ff4a9b2589a6f8244188a2" resname="ibexa.integrated_help.tour.back_office_ui.main_menu_step.text2">
@@ -147,8 +167,8 @@
         <note>key: ibexa.integrated_help.tour.back_office_ui.top_bar_step.list2</note>
       </trans-unit>
       <trans-unit id="e76540c0e46c4130859b4297d530ffb606640e24" resname="ibexa.integrated_help.tour.back_office_ui.top_bar_step.text1">
-        <source>It provides you with quick access to essential tools and features within Ibexa DXP's interface, for example:</source>
-        <target state="new">It provides you with quick access to essential tools and features within Ibexa DXP's interface, for example:</target>
+        <source>It provides you with quick access to essential tools and features within Cohesivo's interface, for example:</source>
+        <target state="new">It provides you with quick access to essential tools and features within Cohesivo's interface, for example:</target>
         <note>key: ibexa.integrated_help.tour.back_office_ui.top_bar_step.text1</note>
       </trans-unit>
       <trans-unit id="af2615a2537ed5d3f58019949708e23c214a8790" resname="ibexa.integrated_help.tour.back_office_ui.top_bar_step.title">
@@ -167,8 +187,8 @@
         <note>key: ibexa.integrated_help.tour.content_tree.article_content_step.text1</note>
       </trans-unit>
       <trans-unit id="78067fbac543b27e14edc93a0957d1645aaf5ee1" resname="ibexa.integrated_help.tour.content_tree.article_content_step.text2">
-        <source><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaicons/img/all-icons.svg#explore"></use></svg></div><br/><br/>]]></source>
-        <target state="new"><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaicons/img/all-icons.svg#explore"></use></svg></div><br/><br/>]]></target>
+        <source><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#ai"></use></svg></div><br/><br/>]]></source>
+        <target state="new"><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#ai"></use></svg></div><br/><br/>]]></target>
         <note>key: ibexa.integrated_help.tour.content_tree.article_content_step.text2</note>
       </trans-unit>
       <trans-unit id="aa977f60d98b025da48f50ea8e0cb4a147a4b936" resname="ibexa.integrated_help.tour.content_tree.article_content_step.text3">
@@ -312,8 +332,8 @@
         <note>key: ibexa.integrated_help.tour.create_article.article_content_step.text1</note>
       </trans-unit>
       <trans-unit id="79fe1cdd35cb0bb433b8cee83e20f215a3aa40f7" resname="ibexa.integrated_help.tour.create_article.article_content_step.text2">
-        <source><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaicons/img/all-icons.svg#explore"></use></svg></div><br/><br/>]]></source>
-        <target state="new"><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaicons/img/all-icons.svg#explore"></use></svg></div><br/><br/>]]></target>
+        <source><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#ai"></use></svg></div><br/><br/>]]></source>
+        <target state="new"><![CDATA[If your application supports AI Actions, you will see the AI Assistant icon <div class="ibexa-ai-assistant-icon-container"><svg class="ibexa-icon ibexa-icon--tiny-small"><use xlink:href="/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#ai"></use></svg></div><br/><br/>]]></target>
         <note>key: ibexa.integrated_help.tour.create_article.article_content_step.text2</note>
       </trans-unit>
       <trans-unit id="cada6d891cc45bf815524727fa0c7582a61e0da1" resname="ibexa.integrated_help.tour.create_article.article_content_step.text3">
@@ -447,8 +467,8 @@
         <note>key: ibexa.integrated_help.tour.dashboard_details.quick_action_step.list2</note>
       </trans-unit>
       <trans-unit id="9a7909ffc1f59b7e481e936929cf259f7832839b" resname="ibexa.integrated_help.tour.dashboard_details.quick_action_step.text1">
-        <source><![CDATA[Visible in some editions of Ibexa DXP, it displays the most common actions and shortcuts.<br/><br/>]]></source>
-        <target state="new"><![CDATA[Visible in some editions of Ibexa DXP, it displays the most common actions and shortcuts.<br/><br/>]]></target>
+        <source><![CDATA[Visible in some editions of Cohesivo, it displays the most common actions and shortcuts.<br/><br/>]]></source>
+        <target state="new"><![CDATA[Visible in some editions of Cohesivo, it displays the most common actions and shortcuts.<br/><br/>]]></target>
         <note>key: ibexa.integrated_help.tour.dashboard_details.quick_action_step.text1</note>
       </trans-unit>
       <trans-unit id="7e6f073cd79c3fcf0cb7b2ada6a89a4f26c26ce8" resname="ibexa.integrated_help.tour.dashboard_details.quick_action_step.text2">
@@ -482,13 +502,13 @@
         <note>key: ibexa.integrated_help.tour.welcome_tour.welcome_step.text2</note>
       </trans-unit>
       <trans-unit id="f55dff8d7e5885f16a5b53cf06f8b5eeb1728b52" resname="ibexa.integrated_help.tour.welcome_tour.welcome_step.title">
-        <source>Welcome to Ibexa DXP</source>
-        <target state="new">Welcome to Ibexa DXP</target>
+        <source>Welcome to Cohesivo</source>
+        <target state="new">Welcome to Cohesivo</target>
         <note>key: ibexa.integrated_help.tour.welcome_tour.welcome_step.title</note>
       </trans-unit>
       <trans-unit id="12ba079cd2262abe8c0853444b777f3b3d56bde9" resname="ibexa.integrated_help.version">
-        <source>Ibexa DXP</source>
-        <target state="new">Ibexa DXP</target>
+        <source>Cohesivo</source>
+        <target state="new">Cohesivo</target>
         <note>key: ibexa.integrated_help.version</note>
       </trans-unit>
     </body>
