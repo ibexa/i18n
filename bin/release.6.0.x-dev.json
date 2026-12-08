@@ -1,0 +1,620 @@
+[
+  {
+    "repository": "git@github.com:ibexa/activity-log.git",
+    "packageName": "ibexa/activity-log",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/admin-ui.git",
+    "packageName": "ibexa/admin-ui",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/admin-ui-assets.git",
+    "packageName": "ibexa/admin-ui-assets",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/admin-ui-extras.git",
+    "packageName": "ibexa/admin-ui-extras",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/api-platform.git",
+    "packageName": "ibexa/api-platform",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/behat.git",
+    "packageName": "ibexa/behat",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/calendar.git",
+    "packageName": "ibexa/calendar",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/cart.git",
+    "packageName": "ibexa/cart",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/cdp.git",
+    "packageName": "ibexa/cdp",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/checkout.git",
+    "packageName": "ibexa/checkout",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/cloud.git",
+    "packageName": "ibexa/cloud",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/collaboration.git",
+    "packageName": "ibexa/collaboration",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connect.git",
+    "packageName": "ibexa/connect",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-actito.git",
+    "packageName": "ibexa/connector-actito",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-ai.git",
+    "packageName": "ibexa/connector-ai",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-ai-assistant.git",
+    "packageName": "ibexa/connector-ai-assistant",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-anthropic.git",
+    "packageName": "ibexa/connector-anthropic",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-dam.git",
+    "packageName": "ibexa/connector-dam",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-gemini.git",
+    "packageName": "ibexa/connector-gemini",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-openai.git",
+    "packageName": "ibexa/connector-openai",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-payum.git",
+    "packageName": "ibexa/connector-payum",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-quable.git",
+    "packageName": "ibexa/connector-quable",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-qualifio.git",
+    "packageName": "ibexa/connector-qualifio",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-raptor.git",
+    "packageName": "ibexa/connector-raptor",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-seenthis.git",
+    "packageName": "ibexa/connector-seenthis",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-unsplash.git",
+    "packageName": "ibexa/connector-unsplash",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/content-forms.git",
+    "packageName": "ibexa/content-forms",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/content-tree.git",
+    "packageName": "ibexa/content-tree",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/core.git",
+    "packageName": "ibexa/core",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/core-persistence.git",
+    "packageName": "ibexa/core-persistence",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/core-search.git",
+    "packageName": "ibexa/core-search",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/corporate-account.git",
+    "packageName": "ibexa/corporate-account",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/corporate-account-commerce-bridge.git",
+    "packageName": "ibexa/corporate-account-commerce-bridge",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/cron.git",
+    "packageName": "ibexa/cron",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/dam-user.git",
+    "packageName": "ibexa/dam-user",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/dashboard.git",
+    "packageName": "ibexa/dashboard",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/data-intelligence-layer.git",
+    "packageName": "ibexa/data-intelligence-layer",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/design-engine.git",
+    "packageName": "ibexa/design-engine",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/design-system-twig.git",
+    "packageName": "ibexa/design-system-twig",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/discounts.git",
+    "packageName": "ibexa/discounts",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/discounts-codes.git",
+    "packageName": "ibexa/discounts-codes",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/docker.git",
+    "packageName": "ibexa/docker",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/doctrine-migrations.git",
+    "packageName": "ibexa/doctrine-migrations",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/doctrine-schema.git",
+    "packageName": "ibexa/doctrine-schema",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/elasticsearch.git",
+    "packageName": "ibexa/elasticsearch",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/engage.git",
+    "packageName": "ibexa/engage",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/experience.git",
+    "packageName": "ibexa/experience",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/fastly.git",
+    "packageName": "ibexa/fastly",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/featured.git",
+    "packageName": "ibexa/featured",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/fieldtype-address.git",
+    "packageName": "ibexa/fieldtype-address",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/fieldtype-matrix.git",
+    "packageName": "ibexa/fieldtype-matrix",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/fieldtype-page.git",
+    "packageName": "ibexa/fieldtype-page",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/fieldtype-query.git",
+    "packageName": "ibexa/fieldtype-query",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/fieldtype-richtext.git",
+    "packageName": "ibexa/fieldtype-richtext",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/form-builder.git",
+    "packageName": "ibexa/form-builder",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/graphql.git",
+    "packageName": "ibexa/graphql",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/headless.git",
+    "packageName": "ibexa/headless",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/headless-assets.git",
+    "packageName": "ibexa/headless-assets",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/http-cache.git",
+    "packageName": "ibexa/http-cache",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/image-editor.git",
+    "packageName": "ibexa/image-editor",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/image-picker.git",
+    "packageName": "ibexa/image-picker",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/installer.git",
+    "packageName": "ibexa/installer",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/integrated-help.git",
+    "packageName": "ibexa/integrated-help",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/mcp.git",
+    "packageName": "ibexa/mcp",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/measurement.git",
+    "packageName": "ibexa/measurement",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/messenger.git",
+    "packageName": "ibexa/messenger",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/migrations.git",
+    "packageName": "ibexa/migrations",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/notifications.git",
+    "packageName": "ibexa/notifications",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/oauth2-client.git",
+    "packageName": "ibexa/oauth2-client",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/oauth2-server.git",
+    "packageName": "ibexa/oauth2-server",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/order-management.git",
+    "packageName": "ibexa/order-management",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/oss.git",
+    "packageName": "ibexa/oss",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/page-builder.git",
+    "packageName": "ibexa/page-builder",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/payment.git",
+    "packageName": "ibexa/payment",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/permissions.git",
+    "packageName": "ibexa/permissions",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/post-install.git",
+    "packageName": "ibexa/post-install",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/product-catalog.git",
+    "packageName": "ibexa/product-catalog",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/product-catalog-date-time-attribute.git",
+    "packageName": "ibexa/product-catalog-date-time-attribute",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/product-catalog-symbol-attribute.git",
+    "packageName": "ibexa/product-catalog-symbol-attribute",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/rector.git",
+    "packageName": "ibexa/rector",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/rest.git",
+    "packageName": "ibexa/rest",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/scheduler.git",
+    "packageName": "ibexa/scheduler",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/search.git",
+    "packageName": "ibexa/search",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/segmentation.git",
+    "packageName": "ibexa/segmentation",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/seo.git",
+    "packageName": "ibexa/seo",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/share.git",
+    "packageName": "ibexa/share",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/shipping.git",
+    "packageName": "ibexa/shipping",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/shopping-list.git",
+    "packageName": "ibexa/shopping-list",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/site-context.git",
+    "packageName": "ibexa/site-context",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/site-factory.git",
+    "packageName": "ibexa/site-factory",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/solr.git",
+    "packageName": "ibexa/solr",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/standard-design.git",
+    "packageName": "ibexa/standard-design",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/storefront.git",
+    "packageName": "ibexa/storefront",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/system-info.git",
+    "packageName": "ibexa/system-info",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/taxonomy.git",
+    "packageName": "ibexa/taxonomy",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/translations.git",
+    "packageName": "ibexa/translations",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/translations-management.git",
+    "packageName": "ibexa/translations-management",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/tree-builder.git",
+    "packageName": "ibexa/tree-builder",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/twig-components.git",
+    "packageName": "ibexa/twig-components",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/user.git",
+    "packageName": "ibexa/user",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/version-comparison.git",
+    "packageName": "ibexa/version-comparison",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/webhooks.git",
+    "packageName": "ibexa/webhooks",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/workflow.git",
+    "packageName": "ibexa/workflow",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  }
+]
