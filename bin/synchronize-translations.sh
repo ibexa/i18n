@@ -6,266 +6,248 @@
 # Environment:
 #   PROJECT_DIR               project with the packages in vendor/ibexa (default: the project this repository is installed in)
 #   RELEASE_FILE              release JSON (default: newest bin/release.*.json)
-#   UPDATE_EXISTING_PACKAGES  1/0, run composer require for packages not at the release version (default 0)
+#   VERIFY_ONLY               1/0, only compare the sources with i18n, change nothing (default 0)
 #   INSTALL_MISSING_PACKAGES  1/0, run composer require for packages missing in vendor (default 0)
+#   UPDATE_EXISTING_PACKAGES  1/0, run composer require for packages not at the release version (default 0)
 #   INSTALL_DEV_VERSION       1/0, use DEFAULT_DEV_VERSION instead of the release version (default 0)
 #   DEFAULT_DEV_VERSION       version used when INSTALL_DEV_VERSION=1 (default 6.0.x-dev)
 #   VERBOSE                   1/0, print per-package progress (default 0)
-#   VERIFY_ONLY               1/0, do not touch composer or i18n, only compare sources with i18n (default 0)
 set -euo pipefail
 shopt -s nullglob
 
-echo '# Translation synchronization';
-echo '# Mirror the translation files';
-
 I18N_DIR="$(realpath "$(dirname "$(realpath "$0")")/..")"
 BASE_DIR="$(realpath "${PROJECT_DIR:-$I18N_DIR/../../..}")"
-DEFAULT_RELEASE_FILE="$I18N_DIR/bin/release.6.0.x-dev.json"
-if compgen -G "$I18N_DIR/bin/release.*.json" >/dev/null; then
-  DEFAULT_RELEASE_FILE="$(ls -1 "$I18N_DIR"/bin/release.*.json | sort -V | tail -n1)"
-fi
-RELEASE_FILE="${RELEASE_FILE:-$DEFAULT_RELEASE_FILE}"
+RELEASE_FILE="${RELEASE_FILE:-}"
+VERIFY_ONLY="${VERIFY_ONLY:-0}"
 INSTALL_MISSING_PACKAGES="${INSTALL_MISSING_PACKAGES:-0}"
 UPDATE_EXISTING_PACKAGES="${UPDATE_EXISTING_PACKAGES:-0}"
 INSTALL_DEV_VERSION="${INSTALL_DEV_VERSION:-0}"
 DEFAULT_DEV_VERSION="${DEFAULT_DEV_VERSION:-6.0.x-dev}"
 VERBOSE="${VERBOSE:-0}"
-VERIFY_ONLY="${VERIFY_ONLY:-0}"
 
-if [ "$VERIFY_ONLY" = "1" ]; then
+if [[ "$VERIFY_ONLY" == "1" ]]; then
   INSTALL_MISSING_PACKAGES=0
   UPDATE_EXISTING_PACKAGES=0
 fi
 
-MISSING_PACKAGES=()
+# Directories of this repository that are not a mirror of a package.
+REPOSITORY_DIRECTORIES=(bin translations)
+COMPOSER_REQUIRE_OPTIONS=(--no-interaction --no-progress --no-scripts -W)
+
+# Release file: package (without the ibexa/ prefix) => target version.
+declare -A RELEASE_VERSIONS=()
+RELEASE_BASE_VERSION=""
+# Composer's installed.json: package name => version and type.
+declare -A INSTALLED_VERSIONS=()
+declare -A INSTALLED_TYPES=()
+# Package replaced by another one (composer "replace") => the replacing package.
+declare -A REPLACED_PACKAGES=()
+# Package => its translation directory, for the packages to compare with i18n.
+declare -A VERIFY_SOURCES=()
+
+# Lists for the summary.
+COPIED_PACKAGES=()
 INSTALLED_PACKAGES=()
 UPDATED_PACKAGES=()
-COPIED_PACKAGES=()
 SKIPPED_METAPACKAGES=()
 SKIPPED_REPLACED_PACKAGES=()
-MISSING_TRANSLATION_DIRECTORIES=()
-EMPTY_TRANSLATION_DIRECTORIES=()
+SKIPPED_REPOSITORY_DIRECTORIES=()
+NOT_INSTALLED_PACKAGES=()
 NOT_MATERIALIZED_PACKAGES=()
 FAILED_PACKAGES=()
-UNLISTED_DIRECTORIES=()
+MISSING_TRANSLATION_DIRECTORIES=()
+EMPTY_TRANSLATION_DIRECTORIES=()
 SOURCELESS_DIRECTORIES=()
-RESERVED_DIRECTORIES=()
-VERIFY_FAILED=0
+UNLISTED_DIRECTORIES=()
 
-if ! command -v jq >/dev/null; then
-  echo "Error: jq is required to read $RELEASE_FILE" >&2
+# --- Output -----------------------------------------------------------------
+
+fail() {
+  local message="$1"
+
+  echo "Error: $message" >&2
   exit 1
-fi
+}
 
-if [ ! -f "$RELEASE_FILE" ]; then
-  echo "Error: Release file $RELEASE_FILE not found." >&2
-  exit 1
-fi
+log_verbose() {
+  local message="$1"
 
-if [ "$UPDATE_EXISTING_PACKAGES" = "1" ] || [ "$INSTALL_MISSING_PACKAGES" = "1" ]; then
-  if ! command -v composer >/dev/null; then
-    echo "Error: composer not found; cannot install/update packages." >&2
-    exit 1
+  if [[ "$VERBOSE" == "1" ]]; then
+    printf '%s\n' "$message"
   fi
-fi
+}
 
-log_path() {
+# Path relative to i18n or to the project, for messages.
+short_path() {
   local path="$1"
+
   path="${path#"$I18N_DIR"/}"
   printf '%s\n' "${path#"$BASE_DIR"/}"
 }
 
-log_verbose() {
-  if [ "$VERBOSE" = "1" ]; then
-    printf '%s\n' "$1"
-  fi
-}
+# Adds an item to one of the summary lists, once.
+report() {
+  local list_name="$1"
+  local item="$2"
+  local -n list="$list_name"
+  local existing_item=""
 
-record_unique() {
-  local item="$1"
-  shift
-  local -n targetRef="$1"
-  local existingItem=""
-
-  for existingItem in "${targetRef[@]}"; do
-    if [ "$existingItem" = "$item" ]; then
+  for existing_item in "${list[@]}"; do
+    if [[ "$existing_item" == "$item" ]]; then
       return 0
     fi
   done
 
-  targetRef+=("$item")
+  list+=("$item")
 }
 
-mark_installed() {
-  record_unique "$1" INSTALLED_PACKAGES
-}
+print_list() {
+  local label="$1"
+  local list_name="$2"
+  local -n list="$list_name"
 
-mark_updated() {
-  record_unique "$1" UPDATED_PACKAGES
-}
-
-mark_copied() {
-  record_unique "$1" COPIED_PACKAGES
-}
-
-mark_skipped_metapackage() {
-  record_unique "$1" SKIPPED_METAPACKAGES
-}
-
-mark_skipped_replaced() {
-  record_unique "$1" SKIPPED_REPLACED_PACKAGES
-}
-
-mark_missing_translation_directory() {
-  record_unique "$1" MISSING_TRANSLATION_DIRECTORIES
-}
-
-mark_empty_translation_directory() {
-  record_unique "$1" EMPTY_TRANSLATION_DIRECTORIES
-}
-
-mark_not_materialized() {
-  record_unique "$1" NOT_MATERIALIZED_PACKAGES
-}
-
-# An i18n directory with files whose package has no source files (any more).
-mark_sourceless_directory() {
-  local package="$1"
-  local destinationDir="$2"
-  local destinationFiles=()
-
-  destinationFiles=("$destinationDir"*)
-  if [ ${#destinationFiles[@]} -gt 0 ]; then
-    record_unique "$package" SOURCELESS_DIRECTORIES
+  echo "# ${label}: ${#list[@]}"
+  if [[ "${#list[@]}" -gt 0 ]]; then
+    echo "#   ${list[*]}"
   fi
 }
 
-mark_failed() {
-  record_unique "$1" FAILED_PACKAGES
+print_summary() {
+  echo '# Synchronization summary'
+  echo "# Copied translations: ${#COPIED_PACKAGES[@]}"
+  print_list 'Installed packages' INSTALLED_PACKAGES
+  print_list 'Updated packages' UPDATED_PACKAGES
+  print_list 'Skipped metapackages (no vendor dir expected)' SKIPPED_METAPACKAGES
+  print_list 'Skipped replaced packages (translations come from the replacing package)' SKIPPED_REPLACED_PACKAGES
+  print_list 'Skipped packages named like a directory of this repository' SKIPPED_REPOSITORY_DIRECTORIES
+  print_list 'Skipped, not installed' NOT_INSTALLED_PACKAGES
+  print_list 'Not materialized after require' NOT_MATERIALIZED_PACKAGES
+  print_list 'Failed packages' FAILED_PACKAGES
+  print_list 'Missing translations directory' MISSING_TRANSLATION_DIRECTORIES
+  print_list 'Empty translations directory (i18n left untouched)' EMPTY_TRANSLATION_DIRECTORIES
+  print_list 'Directories whose package has no source files (left untouched)' SOURCELESS_DIRECTORIES
+  print_list 'Directories without a package in the release file (left untouched)' UNLISTED_DIRECTORIES
+}
+
+# --- Input: release file and installed packages -----------------------------
+
+newest_release_file() {
+  local release_files=("$I18N_DIR"/bin/release.*.json)
+
+  if [[ "${#release_files[@]}" -gt 0 ]]; then
+    printf '%s\n' "${release_files[@]}" | sort -V | tail -n1
+  fi
+}
+
+check_requirements() {
+  if ! command -v jq >/dev/null; then
+    fail 'jq is required to read the release file'
+  fi
+
+  if [[ -z "$RELEASE_FILE" ]]; then
+    RELEASE_FILE="$(newest_release_file)"
+  fi
+  if [[ ! -f "$RELEASE_FILE" ]]; then
+    fail "release file not found: ${RELEASE_FILE:-bin/release.*.json}"
+  fi
+
+  if composer_is_needed && ! command -v composer >/dev/null; then
+    fail 'composer not found; cannot install or update packages'
+  fi
+}
+
+load_release_file() {
+  local package=""
+  local target_version=""
+  local target_versions=()
+
+  while IFS='|' read -r package target_version; do
+    RELEASE_VERSIONS["$package"]="$target_version"
+  done < <(jq -r '.[] | select(.packageName != null) | "\(.packageName | sub("^ibexa/"; ""))|\(.targetVersion // "")"' "$RELEASE_FILE")
+
+  if [[ "${#RELEASE_VERSIONS[@]}" -eq 0 ]]; then
+    fail "no packages in the release file: $RELEASE_FILE"
+  fi
+
+  mapfile -t target_versions < <(printf '%s\n' "${RELEASE_VERSIONS[@]}" | sed '/^$/d' | sort -u)
+  if [[ "${#target_versions[@]}" -eq 1 ]]; then
+    RELEASE_BASE_VERSION="${target_versions[0]}"
+  fi
 }
 
 # Reads name, version and type of the installed ibexa/* packages from Composer's installed.json.
-load_installed_package_index() {
-  local installedFile="$BASE_DIR/vendor/composer/installed.json"
-  local installedPackage=""
-  local installedVersion=""
-  local installedType=""
+load_installed_packages() {
+  local installed_file="$BASE_DIR/vendor/composer/installed.json"
+  local package_name=""
+  local version=""
+  local type=""
 
-  INSTALLED_IBEXA_PACKAGES=()
-  INSTALLED_PACKAGE_VERSIONS=()
-  INSTALLED_PACKAGE_TYPES=()
-  if [ ! -f "$installedFile" ]; then
-    echo "# Warning: $(log_path "$installedFile") not found; installed versions and metapackages are unknown" >&2
+  INSTALLED_VERSIONS=()
+  INSTALLED_TYPES=()
+  if [[ ! -f "$installed_file" ]]; then
+    echo "# Warning: $(short_path "$installed_file") not found; installed versions and metapackages are unknown" >&2
     return 0
   fi
 
-  while IFS='|' read -r installedPackage installedVersion installedType; do
-    INSTALLED_IBEXA_PACKAGES+=("$installedPackage")
-    INSTALLED_PACKAGE_VERSIONS["$installedPackage"]="$installedVersion"
-    INSTALLED_PACKAGE_TYPES["$installedPackage"]="$installedType"
-  done < <(jq -r '(if type == "array" then . else .packages end)[] | select((.name // "") | startswith("ibexa/")) | "\(.name)|\(.version // "")|\(.type // "library")"' "$installedFile")
+  while IFS='|' read -r package_name version type; do
+    INSTALLED_VERSIONS["$package_name"]="$version"
+    INSTALLED_TYPES["$package_name"]="$type"
+  done < <(jq -r '(if type == "array" then . else .packages end)[] | select((.name // "") | startswith("ibexa/")) | "\(.name)|\(.version // "")|\(.type // "library")"' "$installed_file")
 }
 
-# Maps a package replaced by another one (composer "replace") to the directory of the replacing package,
-# e.g. ibexa/elasticsearch -> vendor/ibexa/elasticsearch8.
-build_replace_package_index() {
-  local candidateDir=""
-  local candidateComposerJson=""
-  local replacedPackage=""
+# For example ibexa/elasticsearch, replaced by ibexa/elasticsearch8.
+load_replaced_packages() {
+  local composer_file=""
+  local replaced_package=""
 
-  for candidateDir in "$BASE_DIR"/vendor/ibexa/*; do
-    [ -d "$candidateDir" ] || continue
-    candidateComposerJson="$candidateDir/composer.json"
-    [ -f "$candidateComposerJson" ] || continue
-
-    while IFS= read -r replacedPackage; do
-      [ -n "$replacedPackage" ] || continue
-      REPLACED_PACKAGE_DIRS["$replacedPackage"]="$candidateDir"
-    done < <(jq -r '.replace | keys[]? | select(test("^ibexa/"))' "$candidateComposerJson" 2>/dev/null || true)
+  for composer_file in "$BASE_DIR"/vendor/ibexa/*/composer.json; do
+    while IFS= read -r replaced_package; do
+      REPLACED_PACKAGES["$replaced_package"]="ibexa/$(basename "$(dirname "$composer_file")")"
+    done < <(jq -r '.replace // {} | keys[] | select(startswith("ibexa/"))' "$composer_file" 2>/dev/null || true)
   done
 }
 
-bootstrap_root_dev_constraints() {
-  local requireEntry=""
-  local requirePackage=""
-  local requireConstraint=""
-  local package=""
-  local rootRequireEntries=()
-  local metapackageBootstrapSpecs=()
+# --- Versions and paths -----------------------------------------------------
 
-  # Runs composer require, so it must never run unless updating existing packages was requested.
-  if [ "$UPDATE_EXISTING_PACKAGES" != "1" ]; then
-    return 0
-  fi
+# Version a package should be installed at.
+wanted_version() {
+  local package="$1"
 
-  if [ "$INSTALL_DEV_VERSION" = "1" ] || [ -z "$RELEASE_BASE_VERSION" ] || [ ! -f "$BASE_DIR/composer.json" ]; then
-    return 0
-  fi
-
-  mapfile -t rootRequireEntries < <(jq -r '.require | to_entries[] | "\(.key)|\(.value)"' "$BASE_DIR/composer.json")
-  for requireEntry in "${rootRequireEntries[@]}"; do
-    IFS='|' read -r requirePackage requireConstraint <<< "$requireEntry"
-    if [[ ! "$requirePackage" =~ ^ibexa/ ]]; then
-      continue
-    fi
-    package="${requirePackage#ibexa/}"
-    if [ -n "${RELEASE_VERSIONS[$package]:-}" ]; then
-      continue
-    fi
-    if [[ "$requireConstraint" != *dev* ]]; then
-      continue
-    fi
-    metapackageBootstrapSpecs+=("${requirePackage}:${RELEASE_BASE_VERSION}")
-  done
-
-  if [ "${#metapackageBootstrapSpecs[@]}" -gt 0 ]; then
-    log_verbose "# Bootstrapping root ibexa dev constraints to release ${RELEASE_BASE_VERSION}"
-    if ! (cd "$BASE_DIR" && composer require --no-interaction --no-progress --no-scripts -W "${metapackageBootstrapSpecs[@]}"); then
-      echo "# Bootstrap step failed (likely partial-update lock); continuing with full alignment step"
-    fi
+  if [[ "$INSTALL_DEV_VERSION" == "1" ]]; then
+    printf '%s\n' "$DEFAULT_DEV_VERSION"
+  else
+    printf '%s\n' "${RELEASE_VERSIONS[$package]:-}"
   fi
 }
 
-align_root_requirements() {
-  local rootPackage=""
-  local package=""
-  local versionSpec=""
-  local rootIbexaPackages=()
-  local rootUpdateSpecs=()
+same_version() {
+  local installed_version="${1#v}"
+  local target_version="${2#v}"
 
-  if [ "$UPDATE_EXISTING_PACKAGES" != "1" ] || [ ! -f "$BASE_DIR/composer.json" ]; then
-    return 0
+  [[ -n "$installed_version" && "$installed_version" == "$target_version" ]]
+}
+
+translations_dir() {
+  local package="$1"
+
+  if [[ "$package" == "core" ]]; then
+    printf '%s\n' "$BASE_DIR/vendor/ibexa/core/src/bundle/Core/Resources/translations"
+  else
+    printf '%s\n' "$BASE_DIR/vendor/ibexa/$package/src/bundle/Resources/translations"
   fi
+}
 
-  mapfile -t rootIbexaPackages < <(jq -r '.require | keys[] | select(test("^ibexa/"))' "$BASE_DIR/composer.json")
-  declare -A alignPackageSet=()
-  for rootPackage in "${rootIbexaPackages[@]}"; do
-    alignPackageSet["$rootPackage"]=1
-  done
-  for rootPackage in "${INSTALLED_IBEXA_PACKAGES[@]}"; do
-    alignPackageSet["$rootPackage"]=1
-  done
+is_repository_directory() {
+  local package="$1"
+  local directory=""
 
-  for rootPackage in "${!alignPackageSet[@]}"; do
-    package="${rootPackage#ibexa/}"
-    versionSpec="${RELEASE_VERSIONS[$package]:-}"
-    if [ -z "$versionSpec" ]; then
-      continue
+  for directory in "${REPOSITORY_DIRECTORIES[@]}"; do
+    if [[ "$directory" == "$package" ]]; then
+      return 0
     fi
-    # ibexa/i18n is the repository this script writes into; never let composer move it.
-    if [ "$package" = "i18n" ]; then
-      continue
-    fi
-    if [ "$INSTALL_DEV_VERSION" = "1" ]; then
-      versionSpec="$DEFAULT_DEV_VERSION"
-    fi
-    rootUpdateSpecs+=("${rootPackage}:${versionSpec}")
   done
 
-  if [ "${#rootUpdateSpecs[@]}" -gt 0 ]; then
-    log_verbose "# Aligning root ibexa requirements with release via composer require -W"
-    (cd "$BASE_DIR" && composer require --no-interaction --no-progress --no-scripts -W "${rootUpdateSpecs[@]}")
-  fi
+  return 1
 }
 
 # Name of a source file in i18n: .xliff becomes .xlf and the English locale suffix is dropped.
@@ -277,95 +259,234 @@ normalized_name() {
   printf '%s.xlf\n' "${name%.en}"
 }
 
-normalize_translation_filenames() {
-  local file=""
-  local name=""
-  local normalizedName=""
+# --- Composer (only with INSTALL_MISSING_PACKAGES=1 or UPDATE_EXISTING_PACKAGES=1) ---
 
-  log_verbose "# Fixing .xlf extensions and stripping the English locale suffix in $(log_path "$I18N_DIR")/*/*"
-  for file in "$I18N_DIR"/*/*.xlf "$I18N_DIR"/*/*.xliff; do
-    case "$file" in
-      "$I18N_DIR"/bin/*|"$I18N_DIR"/translations/*) continue ;;
-    esac
-    name="$(basename "$file")"
-    normalizedName="$(normalized_name "$name")"
-    if [ "$name" != "$normalizedName" ]; then
-      mv -f "$file" "$(dirname "$file")/$normalizedName"
-    fi
-  done
+composer_is_needed() {
+  [[ "$INSTALL_MISSING_PACKAGES" == "1" || "$UPDATE_EXISTING_PACKAGES" == "1" ]]
 }
 
-# Compares every source file with its counterpart in i18n (after the same filename normalization)
-# and looks for i18n files that have no source file.
-# Returns non-zero when any file differs, is missing or has no source.
-verify_translations() {
-  local package=""
-  local sourcePath=""
-  local sourceFile=""
-  local name=""
-  local destinationFile=""
-  local expectedNames=""
-  local checked=0
-  local mismatched=0
+composer_require() {
+  local log_file=""
+  local status=0
 
-  if [ "${#VERIFY_SOURCES[@]}" -eq 0 ]; then
-    echo '# Verification: nothing to verify'
+  log_verbose "# composer require $*"
+  if [[ "$VERBOSE" == "1" ]]; then
+    (cd "$BASE_DIR" && composer require "${COMPOSER_REQUIRE_OPTIONS[@]}" "$@") || status=$?
+    return "$status"
+  fi
+
+  log_file="$(mktemp)"
+  if (cd "$BASE_DIR" && composer require "${COMPOSER_REQUIRE_OPTIONS[@]}" "$@") >"$log_file" 2>&1; then
+    rm -f "$log_file"
     return 0
   fi
 
-  while IFS= read -r package; do
-    sourcePath="${VERIFY_SOURCES[$package]}"
-    expectedNames=$'\n'
-    for sourceFile in "$sourcePath"/*.xlf "$sourcePath"/*.xliff; do
-      [ -f "$sourceFile" ] || continue
-      name="$(normalized_name "$(basename "$sourceFile")")"
-      expectedNames+="$name"$'\n'
-      destinationFile="$I18N_DIR/$package/$name"
-      checked=$((checked + 1))
-      if ! cmp -s "$sourceFile" "$destinationFile"; then
-        mismatched=$((mismatched + 1))
-        echo "# MISMATCH ibexa/${package}: $name (source differs from or is missing in i18n)"
-      fi
-    done
-    for destinationFile in "$I18N_DIR/$package"/*; do
-      name="$(basename "$destinationFile")"
-      if [[ "$expectedNames" != *$'\n'"$name"$'\n'* ]]; then
-        mismatched=$((mismatched + 1))
-        echo "# MISMATCH ibexa/${package}: $name (no source file in the package)"
-      fi
-    done
-  done < <(printf '%s\n' "${!VERIFY_SOURCES[@]}" | sort)
-
-  echo "# Verification: ${checked} file(s) compared, ${mismatched} mismatched"
-  [ "$mismatched" -eq 0 ]
+  echo "# composer require $* failed, log: $log_file" >&2
+  return 1
 }
 
-print_list() {
-  local label="$1"
-  shift
-  local -n listRef="$1"
+# Root ibexa/* requirements on a dev constraint that the release file does not have (for example a metapackage)
+# block the resolver, so they go to the base version of the release first.
+pin_unlisted_root_requirements() {
+  local package_name=""
+  local constraint=""
+  local require_specs=()
 
-  echo "# ${label}: ${#listRef[@]}"
-  if [ "${#listRef[@]}" -gt 0 ]; then
-    echo "#   ${listRef[*]}"
+  if [[ "$INSTALL_DEV_VERSION" == "1" || -z "$RELEASE_BASE_VERSION" ]]; then
+    return 0
+  fi
+
+  while IFS='|' read -r package_name constraint; do
+    if [[ -z "${RELEASE_VERSIONS[${package_name#ibexa/}]+set}" && "$constraint" == *dev* ]]; then
+      require_specs+=("${package_name}:${RELEASE_BASE_VERSION}")
+    fi
+  done < <(jq -r '.require // {} | to_entries[] | select(.key | startswith("ibexa/")) | "\(.key)|\(.value)"' "$BASE_DIR/composer.json")
+
+  if [[ "${#require_specs[@]}" -gt 0 ]] && ! composer_require "${require_specs[@]}"; then
+    echo '# Pinning the root requirements failed (likely a partial update lock); continuing with the full alignment'
   fi
 }
 
-print_summary() {
-  echo '# Synchronization summary'
-  echo "# Copied translations: ${#COPIED_PACKAGES[@]}"
-  print_list 'Installed packages' INSTALLED_PACKAGES
-  print_list 'Updated packages' UPDATED_PACKAGES
-  print_list 'Skipped metapackages (no vendor dir expected)' SKIPPED_METAPACKAGES
-  print_list 'Skipped replaced packages (translations come from the replacing package)' SKIPPED_REPLACED_PACKAGES
-  print_list 'Skipped, not installed' MISSING_PACKAGES
-  print_list 'Missing translations directory' MISSING_TRANSLATION_DIRECTORIES
-  print_list 'Empty translations directory (i18n left untouched)' EMPTY_TRANSLATION_DIRECTORIES
-  print_list 'Not materialized after require' NOT_MATERIALIZED_PACKAGES
-  print_list 'Failed packages' FAILED_PACKAGES
-  print_list 'Directories whose package has no source files (left untouched)' SOURCELESS_DIRECTORIES
-  print_list 'Directories without a package in the release file (left untouched)' UNLISTED_DIRECTORIES
-  print_list 'Skipped packages named like a directory of this repository' RESERVED_DIRECTORIES
+# Moves the root ibexa/* requirements and the installed ibexa/* packages to the versions of the release file.
+align_root_requirements() {
+  local package_name=""
+  local package=""
+  local require_specs=()
+  local -A package_names=()
+
+  while IFS= read -r package_name; do
+    package_names["$package_name"]=1
+  done < <(jq -r '.require // {} | keys[] | select(startswith("ibexa/"))' "$BASE_DIR/composer.json")
+  for package_name in "${!INSTALLED_VERSIONS[@]}"; do
+    package_names["$package_name"]=1
+  done
+
+  for package_name in "${!package_names[@]}"; do
+    package="${package_name#ibexa/}"
+    # ibexa/i18n is the repository this script writes into; never let composer move it.
+    if [[ "$package" == "i18n" || -z "${RELEASE_VERSIONS[$package]:-}" ]]; then
+      continue
+    fi
+    require_specs+=("${package_name}:$(wanted_version "$package")")
+  done
+
+  if [[ "${#require_specs[@]}" -gt 0 ]] && ! composer_require "${require_specs[@]}"; then
+    fail 'aligning the root ibexa/* requirements with the release file failed'
+  fi
+}
+
+update_project() {
+  if [[ "$UPDATE_EXISTING_PACKAGES" != "1" || ! -f "$BASE_DIR/composer.json" ]]; then
+    return 0
+  fi
+
+  pin_unlisted_root_requirements
+  align_root_requirements
+  load_installed_packages
+}
+
+# Installs a missing package or moves an installed one to the wanted version, when asked to.
+# Returns non-zero when the package has no directory in vendor to copy from.
+ensure_package_installed() {
+  local package="$1"
+  local package_name="ibexa/$package"
+  local package_dir="$BASE_DIR/vendor/ibexa/$package"
+  local installed_version="${INSTALLED_VERSIONS[$package_name]:-}"
+  local version=""
+  local require_spec="$package_name"
+
+  version="$(wanted_version "$package")"
+  if [[ -d "$package_dir" ]]; then
+    if [[ "$UPDATE_EXISTING_PACKAGES" != "1" ]] || same_version "$installed_version" "$version"; then
+      return 0
+    fi
+  elif [[ "$INSTALL_MISSING_PACKAGES" != "1" ]]; then
+    report NOT_INSTALLED_PACKAGES "$package_name"
+    return 1
+  fi
+
+  if [[ -n "$version" ]]; then
+    require_spec="${package_name}:${version}"
+  fi
+  if ! composer_require "$require_spec"; then
+    report FAILED_PACKAGES "$package_name"
+    report NOT_INSTALLED_PACKAGES "$package_name"
+    return 1
+  fi
+
+  load_installed_packages
+  if [[ ! -d "$package_dir" ]]; then
+    if [[ "${INSTALLED_TYPES[$package_name]:-}" == "metapackage" ]]; then
+      report SKIPPED_METAPACKAGES "$package_name"
+    else
+      report NOT_MATERIALIZED_PACKAGES "$package_name"
+      report NOT_INSTALLED_PACKAGES "$package_name"
+    fi
+    return 1
+  fi
+
+  if [[ -z "$installed_version" ]]; then
+    report INSTALLED_PACKAGES "$package_name"
+  else
+    report UPDATED_PACKAGES "$package_name"
+  fi
+}
+
+# --- Synchronization --------------------------------------------------------
+
+# Replaces the files of a package in i18n with its source files.
+copy_sources() {
+  local package="$1"
+  shift
+  local source_files=("$@")
+  local destination_dir="$I18N_DIR/$package"
+  local destination_files=()
+
+  mkdir -p "$destination_dir"
+  destination_files=("$destination_dir"/*)
+  if [[ "${#destination_files[@]}" -gt 0 ]]; then
+    rm -f "${destination_files[@]}"
+  fi
+
+  log_verbose "# Copying ${#source_files[@]} file(s) of ibexa/${package}"
+  cp "${source_files[@]}" "$destination_dir/"
+  report COPIED_PACKAGES "ibexa/$package"
+}
+
+# A package with no source files keeps its files in i18n; the summary lists such a directory.
+report_sourceless_directory() {
+  local package="$1"
+  local destination_files=("$I18N_DIR/$package"/*)
+
+  if [[ "${#destination_files[@]}" -gt 0 ]]; then
+    report SOURCELESS_DIRECTORIES "$package"
+  fi
+}
+
+synchronize_package() {
+  local package="$1"
+  local package_name="ibexa/$package"
+  local source_dir=""
+  local source_files=()
+
+  # ibexa/i18n is the repository this script writes into; it has no translations of its own.
+  if [[ "$package" == "i18n" ]]; then
+    return 0
+  fi
+  if is_repository_directory "$package"; then
+    report SKIPPED_REPOSITORY_DIRECTORIES "$package_name"
+    return 0
+  fi
+  if [[ "${INSTALLED_TYPES[$package_name]:-}" == "metapackage" ]]; then
+    report SKIPPED_METAPACKAGES "$package_name"
+    return 0
+  fi
+  # Requiring a replaced package would conflict with the replacing one.
+  if [[ ! -d "$BASE_DIR/vendor/ibexa/$package" && -n "${REPLACED_PACKAGES[$package_name]:-}" ]]; then
+    report SKIPPED_REPLACED_PACKAGES "$package_name"
+    return 0
+  fi
+  if ! ensure_package_installed "$package"; then
+    return 0
+  fi
+
+  source_dir="$(translations_dir "$package")"
+  if [[ ! -d "$source_dir" ]]; then
+    report MISSING_TRANSLATION_DIRECTORIES "$package_name"
+    report_sourceless_directory "$package"
+    return 0
+  fi
+
+  # An empty source must not wipe the existing i18n files.
+  source_files=("$source_dir"/*.xlf "$source_dir"/*.xliff)
+  if [[ "${#source_files[@]}" -eq 0 ]]; then
+    report EMPTY_TRANSLATION_DIRECTORIES "$package_name"
+    report_sourceless_directory "$package"
+    return 0
+  fi
+
+  VERIFY_SOURCES["$package"]="$source_dir"
+  if [[ "$VERIFY_ONLY" != "1" ]]; then
+    copy_sources "$package" "${source_files[@]}"
+  fi
+}
+
+normalize_file_names() {
+  local file=""
+  local name=""
+  local normalized=""
+
+  for file in "$I18N_DIR"/*/*.xlf "$I18N_DIR"/*/*.xliff; do
+    if is_repository_directory "$(basename "$(dirname "$file")")"; then
+      continue
+    fi
+
+    name="$(basename "$file")"
+    normalized="$(normalized_name "$name")"
+    if [[ "$name" != "$normalized" ]]; then
+      mv -f "$file" "$(dirname "$file")/$normalized"
+    fi
+  done
 }
 
 # Lists the i18n directories of packages that the release file does not have, for example a removed package.
@@ -375,324 +496,79 @@ find_unlisted_directories() {
 
   for directory in "$I18N_DIR"/*/; do
     package="$(basename "$directory")"
-    case "$package" in
-      bin|translations) continue ;;
-    esac
-    if [ -z "${RELEASE_VERSIONS[$package]+set}" ]; then
+    if ! is_repository_directory "$package" && [[ -z "${RELEASE_VERSIONS[$package]+set}" ]]; then
       UNLISTED_DIRECTORIES+=("$package")
     fi
   done
 }
 
-cleanup_destination_dir() {
-  local destinationDir="$1"
-  local destinationDirLog="$2"
-  local destinationFiles=()
+# Compares every source file with its copy in i18n and looks for i18n files that have no source file.
+# Returns non-zero when a file differs, is missing or has no source.
+verify_translations() {
+  local package=""
+  local file=""
+  local name=""
+  local expected_names=""
+  local checked=0
+  local mismatched=0
 
-  destinationFiles=("$destinationDir"*)
-  if [ ${#destinationFiles[@]} -gt 0 ]; then
-    log_verbose "# Removing ${#destinationFiles[@]} existing file(s) from ${destinationDirLog}"
-    rm -f "${destinationFiles[@]}"
-  fi
-}
-
-copy_package_translations() {
-  local packageName="$1"
-  local package="$2"
-  local sourcePath="$3"
-  local sourcePathLog="$4"
-  local destinationDir="$5"
-  local destinationDirLog="$6"
-  local sourceFiles=()
-
-  sourceFiles=("$sourcePath"/*.xlf "$sourcePath"/*.xliff)
-
-  if [ ! -d "$destinationDir" ]; then
-    mkdir "$destinationDir"
-  fi
-
-  log_verbose "# Processing ibexa/${package}"
-  cleanup_destination_dir "$destinationDir" "$destinationDirLog"
-
-  log_verbose "# Copying ${#sourceFiles[@]} file(s) from ${sourcePathLog} to ${destinationDirLog}"
-  cp "${sourceFiles[@]}" "$destinationDir"
-  mark_copied "$packageName"
-  VERIFY_SOURCES["$package"]="$sourcePath"
-}
-
-run_composer_require() {
-  local requireSpec="$1"
-  local logFile
-
-  if [ "$VERBOSE" = "1" ]; then
-    (cd "$BASE_DIR" && composer require --no-interaction --no-progress --no-scripts -W "$requireSpec")
-    return $?
-  fi
-
-  logFile="$(mktemp)"
-  if (cd "$BASE_DIR" && composer require --no-interaction --no-progress --no-scripts -W "$requireSpec") >"$logFile" 2>&1; then
-    rm -f "$logFile"
-    return 0
-  fi
-
-  echo "# Failed to require ${requireSpec}"
-  echo "# Composer log: $logFile"
-  return 1
-}
-
-process_package() {
-  local package="$1"
-  local targetVersion="$2"
-  local packageName="ibexa/${package}"
-  local defaultPackageDir="$BASE_DIR/vendor/ibexa/$package"
-  local packageDir=""
-  local src_relative=""
-  local sourcePath=""
-  local destinationDir=""
-  local sourcePathLog=""
-  local packageDirLog=""
-  local destinationDirLog=""
-  local installedVersion=""
-  local installedType=""
-  local shouldRequire=0
-  local versionSpec=""
-  local requireSpec=""
-  local installationState="updated"
-  local sourceFiles=()
-
-  # ibexa/i18n is the repository this script writes into; it has no translations of its own.
-  if [ "$package" = "i18n" ]; then
-    log_verbose "# Skipping ${packageName}: target repository"
-    return 0
-  fi
-
-  # bin and translations are directories of this repository, not mirrors of a package.
-  case "$package" in
-    bin|translations)
-      log_verbose "# Skipping ${packageName}: ${package}/ is a directory of this repository"
-      record_unique "$packageName" RESERVED_DIRECTORIES
-      return 0
-      ;;
-  esac
-
-  packageDir="$(resolve_package_dir "$packageName" "$defaultPackageDir")"
-  src_relative="$(translation_path "$(basename "$packageDir")")"
-  sourcePath="$BASE_DIR/$src_relative"
-  destinationDir="$I18N_DIR/$package/"
-  sourcePathLog="$(log_path "$sourcePath")"
-  packageDirLog="$(log_path "$packageDir")"
-  destinationDirLog="$(log_path "$destinationDir")"
-  installedVersion="${INSTALLED_PACKAGE_VERSIONS[$packageName]:-}"
-  installedType="$(detect_installed_package_type "$packageName")"
-
-  if [ "$installedType" = "metapackage" ]; then
-    log_verbose "# Skipping ${packageName}: installed as metapackage"
-    mark_skipped_metapackage "$packageName"
-    return 0
-  fi
-
-  # Replaced by another package (composer "replace"): it has no translations of its own,
-  # and requiring it would conflict with the replacing package.
-  if [ ! -d "$defaultPackageDir" ] && [ "$packageDir" != "$defaultPackageDir" ]; then
-    log_verbose "# Skipping ${packageName}: replaced by $(basename "$packageDir")"
-    mark_skipped_replaced "$packageName"
-    return 0
-  fi
-
-  if [ ! -d "$packageDir" ] && [ "$INSTALL_MISSING_PACKAGES" != "1" ]; then
-    log_verbose "# Skipping ibexa/${package}: ${packageDirLog} is not a directory"
-    MISSING_PACKAGES+=("$package")
-    return 0
-  fi
-
-  if [ ! -d "$packageDir" ]; then
-    shouldRequire=1
-  elif [ "$UPDATE_EXISTING_PACKAGES" = "1" ]; then
-    versionSpec="$targetVersion"
-    if [ "$INSTALL_DEV_VERSION" = "1" ]; then
-      versionSpec="$DEFAULT_DEV_VERSION"
-    fi
-    if ! version_matches_target "$installedVersion" "$versionSpec"; then
-      shouldRequire=1
-    fi
-  fi
-
-  if [ "$shouldRequire" = "1" ]; then
-    requireSpec="$packageName"
-    versionSpec="$targetVersion"
-    if [ "$INSTALL_DEV_VERSION" = "1" ]; then
-      versionSpec="$DEFAULT_DEV_VERSION"
-    fi
-
-    if [ -n "$versionSpec" ]; then
-      requireSpec="${requireSpec}:${versionSpec}"
-    fi
-
-    log_verbose "# Ensuring package version via composer require ${requireSpec}"
-    if [ -z "$installedVersion" ]; then
-      installationState="installed"
-    fi
-
-    if ! run_composer_require "$requireSpec"; then
-      mark_failed "$packageName"
-      MISSING_PACKAGES+=("$package")
-      return 0
-    fi
-
-    load_installed_package_index
-
-    packageDir="$(resolve_package_dir "$packageName" "$defaultPackageDir")"
-    src_relative="$(translation_path "$(basename "$packageDir")")"
-    sourcePath="$BASE_DIR/$src_relative"
-    sourcePathLog="$(log_path "$sourcePath")"
-    packageDirLog="$(log_path "$packageDir")"
-
-    if [ ! -d "$packageDir" ]; then
-      installedType="$(detect_installed_package_type "$packageName")"
-      if [ "$installedType" = "metapackage" ]; then
-        log_verbose "# Skipping ${packageName}: installed as metapackage"
-        mark_skipped_metapackage "$packageName"
-      else
-        echo "# Package not materialized in vendor after require: ${packageName}"
-        mark_not_materialized "$packageName"
-        MISSING_PACKAGES+=("$package")
+  while IFS= read -r package; do
+    expected_names=$'\n'
+    for file in "${VERIFY_SOURCES[$package]}"/*.xlf "${VERIFY_SOURCES[$package]}"/*.xliff; do
+      name="$(normalized_name "$(basename "$file")")"
+      expected_names+="$name"$'\n'
+      checked=$((checked + 1))
+      if ! cmp -s "$file" "$I18N_DIR/$package/$name"; then
+        mismatched=$((mismatched + 1))
+        echo "# MISMATCH ibexa/${package}: $name (source differs from or is missing in i18n)"
       fi
-      return 0
-    fi
+    done
 
-    if [ "$installationState" = "installed" ]; then
-      mark_installed "$packageName"
-    else
-      mark_updated "$packageName"
-    fi
-  elif [ -n "$installedVersion" ]; then
-    log_verbose "# Package already installed at $(normalize_version "$installedVersion"): ${packageName}"
-  fi
+    for file in "$I18N_DIR/$package"/*; do
+      name="$(basename "$file")"
+      if [[ "$expected_names" != *$'\n'"$name"$'\n'* ]]; then
+        mismatched=$((mismatched + 1))
+        echo "# MISMATCH ibexa/${package}: $name (no source file in the package)"
+      fi
+    done
+  done < <(printf '%s\n' "${!VERIFY_SOURCES[@]}" | sed '/^$/d' | sort)
 
-  if [ ! -d "$sourcePath" ]; then
-    log_verbose "# No translations directory for ibexa/${package}: ${sourcePathLog} (skipping copy)"
-    mark_missing_translation_directory "$packageName"
-    mark_sourceless_directory "$package" "$destinationDir"
-    return 0
-  fi
-
-  sourceFiles=("$sourcePath"/*.xlf "$sourcePath"/*.xliff)
-  if [ ${#sourceFiles[@]} -eq 0 ]; then
-    log_verbose "# Skipping ibexa/${package}: no files in ${sourcePathLog} (i18n left untouched)"
-    mark_empty_translation_directory "$packageName"
-    mark_sourceless_directory "$package" "$destinationDir"
-    return 0
-  fi
-
-  if [ "$VERIFY_ONLY" = "1" ]; then
-    VERIFY_SOURCES["$package"]="$sourcePath"
-    return 0
-  fi
-
-  copy_package_translations \
-    "$packageName" \
-    "$package" \
-    "$sourcePath" \
-    "$sourcePathLog" \
-    "$destinationDir" \
-    "$destinationDirLog"
+  echo "# Verification: ${checked} file(s) compared, ${mismatched} mismatched"
+  [[ "$mismatched" -eq 0 ]]
 }
 
-resolve_package_dir() {
-  local packageName="$1"
-  local defaultDir="$2"
+# --- Main -------------------------------------------------------------------
 
-  if [ -d "$defaultDir" ]; then
-    printf '%s\n' "$defaultDir"
-    return 0
+main() {
+  local package=""
+  local verified=1
+
+  echo '# Translation synchronization'
+  check_requirements
+  load_release_file
+  load_installed_packages
+  load_replaced_packages
+  update_project
+
+  while IFS= read -r package; do
+    synchronize_package "$package"
+  done < <(printf '%s\n' "${!RELEASE_VERSIONS[@]}" | sort)
+
+  if [[ "$VERIFY_ONLY" != "1" ]]; then
+    normalize_file_names
+  fi
+  find_unlisted_directories
+  verify_translations || verified=0
+  print_summary
+
+  if [[ "$verified" -eq 0 ]]; then
+    fail 'translation synchronization finished with verification errors'
+  fi
+  if [[ "${#FAILED_PACKAGES[@]}" -gt 0 ]]; then
+    fail 'translation synchronization finished with failed packages'
   fi
 
-  if [ -n "${REPLACED_PACKAGE_DIRS[$packageName]:-}" ]; then
-    printf '%s\n' "${REPLACED_PACKAGE_DIRS[$packageName]}"
-    return 0
-  fi
-
-  printf '%s\n' "$defaultDir"
+  echo 'Translation synchronization done !'
 }
 
-detect_installed_package_type() {
-  local packageName="$1"
-
-  printf '%s\n' "${INSTALLED_PACKAGE_TYPES[$packageName]:-}"
-}
-
-normalize_version() {
-  local version="${1:-}"
-  printf '%s\n' "${version#v}"
-}
-
-version_matches_target() {
-  local installedVersion
-  local targetVersion
-  installedVersion="$(normalize_version "${1:-}")"
-  targetVersion="$(normalize_version "${2:-}")"
-  [ -n "$installedVersion" ] && [ -n "$targetVersion" ] && [ "$installedVersion" = "$targetVersion" ]
-}
-
-translation_path() {
-  local package="$1"
-  case "$package" in
-    core)
-      echo "vendor/ibexa/core/src/bundle/Core/Resources/translations"
-      ;;
-    *)
-      echo "vendor/ibexa/${package}/src/bundle/Resources/translations"
-      ;;
-  esac
-}
-
-mapfile -t PACKAGE_ENTRIES < <(jq -r '.[] | select(.packageName != null) | "\(.packageName|sub("^ibexa/"; ""))|\(.targetVersion // "")"' "$RELEASE_FILE" | sort -u)
-declare -A RELEASE_VERSIONS
-declare -A INSTALLED_PACKAGE_VERSIONS
-declare -A INSTALLED_PACKAGE_TYPES
-declare -A REPLACED_PACKAGE_DIRS
-declare -A VERIFY_SOURCES
-mapfile -t RELEASE_TARGET_VERSIONS < <(jq -r '.[] | select(.targetVersion != null and .targetVersion != "") | .targetVersion' "$RELEASE_FILE" | sort -u)
-RELEASE_BASE_VERSION=""
-if [ "${#RELEASE_TARGET_VERSIONS[@]}" -eq 1 ]; then
-  RELEASE_BASE_VERSION="${RELEASE_TARGET_VERSIONS[0]}"
-fi
-for entry in "${PACKAGE_ENTRIES[@]}"; do
-  IFS='|' read -r package targetVersion <<< "$entry"
-  RELEASE_VERSIONS["$package"]="$targetVersion"
-done
-
-load_installed_package_index
-build_replace_package_index
-
-bootstrap_root_dev_constraints
-align_root_requirements
-
-for entry in "${PACKAGE_ENTRIES[@]}"; do
-  IFS='|' read -r package targetVersion <<< "$entry"
-  process_package "$package" "$targetVersion"
-done
-
-if [ "$VERIFY_ONLY" != "1" ]; then
-  normalize_translation_filenames
-fi
-
-find_unlisted_directories
-
-if ! verify_translations; then
-  VERIFY_FAILED=1
-fi
-
-print_summary
-
-if [ "$VERIFY_FAILED" = "1" ]; then
-  echo 'Translation synchronization finished with verification errors !' >&2
-  exit 1
-fi
-
-if [ "${#FAILED_PACKAGES[@]}" -gt 0 ]; then
-  echo 'Translation synchronization finished with failed packages !' >&2
-  exit 1
-fi
-
-echo 'Translation synchronization done !';
+main "$@"

@@ -78,6 +78,19 @@ Run it from a separate clone of this repository:
 PROJECT_DIR=/path/to/project bash bin/synchronize-translations.sh
 ```
 
+## Setting up a project with all packages
+
+No edition requires every package of a release, so a fresh project misses some of them, for example the connectors. The script can install them. Start from a project of the right version line (for example `ibexa/commerce`), install `ibexa/i18n` from Git, and let the script require every package of the release file at its target version:
+
+```bash
+INSTALL_MISSING_PACKAGES=1 UPDATE_EXISTING_PACKAGES=1 \
+bash vendor/ibexa/i18n/bin/synchronize-translations.sh
+```
+
+`UPDATE_EXISTING_PACKAGES=1` first moves the root `ibexa/*` requirements of the project to the versions of the release file in one `composer require -W`, then requires the packages that are still on another version one by one. `INSTALL_MISSING_PACKAGES=1` requires the packages that are missing in `vendor`. Metapackages and replaced packages are skipped. A package that Composer cannot install is listed under `Failed packages`, with the path of the Composer log, and the script ends with exit code `1`.
+
+When the project is already on the right versions and only some packages are missing, `INSTALL_MISSING_PACKAGES=1` alone is enough.
+
 ## Before the synchronization: check the versions of the packages
 
 The script copies what is in `vendor/ibexa` at that moment. With the default settings it does not check the versions of the packages, and `Verification: ... 0 mismatched` only says that this repository matches `vendor`. Neither proves that the packages are on the versions of the release file.
@@ -101,6 +114,7 @@ For 6.0 before its release, install the packages from Git and check that every c
 | `Copied translations` | Number of packages whose files were copied. |
 | `Installed packages`, `Updated packages` | Packages changed by `composer require`. |
 | `Skipped metapackages`, `Skipped replaced packages` | Packages with no directory of their own in `vendor`. |
+| `Skipped packages named like a directory of this repository` | `ibexa/translations`: its directory here would be `translations/`, which holds the translated files. |
 | `Skipped, not installed` | Packages of the release file missing in `vendor`. Their directories are left untouched. |
 | `Missing translations directory`, `Empty translations directory` | Packages with no source files. |
 | `Directories whose package has no source files` | Directories of this repository that still have files, although the package has no source files. Check whether the package dropped its translations. |
@@ -108,3 +122,11 @@ For 6.0 before its release, install the packages from Git and check that every c
 | `Failed packages` | Packages for which `composer require` failed. The script ends with exit code `1`. |
 
 The script never removes a directory of this repository. Remove the directory of a dropped package by hand, together with its files in `translations/`.
+
+## Tests
+
+`bin/synchronize-translations.test.sh` runs the script against throwaway projects with a fake `composer`. It needs `bash` and `jq` only:
+
+```bash
+bash bin/synchronize-translations.test.sh
+```
