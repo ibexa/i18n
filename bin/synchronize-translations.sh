@@ -5,6 +5,7 @@ echo '# Translation synchronization';
 echo '# Mirror the translation files';
 
 declare -A packages
+packages[api-platform]=vendor/ibexa/api-platform/src/bundle/Resources/translations
 packages[share]=vendor/ibexa/share/src/bundle/Resources/translations
 packages[connector-openai]=vendor/ibexa/connector-openai/src/bundle/Resources/translations
 packages[connector-seenthis]=vendor/ibexa/connector-seenthis/src/bundle/Resources/translations
