@@ -7,6 +7,7 @@
 I18N_DIR="$(realpath "$(dirname "$(realpath "${BASH_SOURCE[0]}")")/..")"
 BASE_DIR="$(realpath "${PROJECT_DIR:-$I18N_DIR/../../..}")"
 RELEASE_FILE="${RELEASE_FILE:-}"
+OUTSIDE_RELEASE_FILE="${OUTSIDE_RELEASE_FILE:-$I18N_DIR/bin/packages-outside-release.json}"
 VERBOSE="${VERBOSE:-0}"
 
 # Directories of this repository that are not a mirror of a package.
@@ -15,6 +16,8 @@ REPOSITORY_DIRECTORIES=(bin translations)
 # Release file: package (without the ibexa/ prefix) => target version.
 declare -A RELEASE_VERSIONS=()
 RELEASE_BASE_VERSION=""
+# Packages with their own release process, added from OUTSIDE_RELEASE_FILE: package => 1.
+declare -A OUTSIDE_RELEASE_PACKAGES=()
 # Composer's installed.json: package name => version and type.
 declare -A INSTALLED_VERSIONS=()
 declare -A INSTALLED_TYPES=()
@@ -115,7 +118,7 @@ load_release_file() {
 
   while IFS='|' read -r package target_version; do
     RELEASE_VERSIONS["$package"]="$target_version"
-  done < <(jq -r '.[] | select(.packageName != null) | "\(.packageName | sub("^ibexa/"; ""))|\(.targetVersion // "")"' "$RELEASE_FILE")
+  done < <(release_entries "$RELEASE_FILE")
 
   if [[ "${#RELEASE_VERSIONS[@]}" -eq 0 ]]; then
     fail "no packages in the release file: $RELEASE_FILE"
@@ -125,6 +128,30 @@ load_release_file() {
   if [[ "${#target_versions[@]}" -eq 1 ]]; then
     RELEASE_BASE_VERSION="${target_versions[0]}"
   fi
+}
+
+# Packages with their own release process are never in a release file; they are added with their own version.
+load_outside_release_file() {
+  local package=""
+  local target_version=""
+
+  if [[ ! -f "$OUTSIDE_RELEASE_FILE" ]]; then
+    return 0
+  fi
+
+  while IFS='|' read -r package target_version; do
+    if [[ -z "${RELEASE_VERSIONS[$package]+set}" ]]; then
+      RELEASE_VERSIONS["$package"]="$target_version"
+      OUTSIDE_RELEASE_PACKAGES["$package"]=1
+    fi
+  done < <(release_entries "$OUTSIDE_RELEASE_FILE")
+}
+
+# Entries of a file in the release file format, one "package|target version" per line.
+release_entries() {
+  local file="$1"
+
+  jq -r '.[] | select(.packageName != null) | "\(.packageName | sub("^ibexa/"; ""))|\(.targetVersion // "")"' "$file"
 }
 
 # Packages of the release file, sorted, one per line.
@@ -166,6 +193,7 @@ load_replaced_packages() {
 
 load_project() {
   load_release_file
+  load_outside_release_file
   load_installed_packages
   load_replaced_packages
 }

@@ -1,0 +1,14 @@
+[
+  {
+    "repository": "git@github.com:ibexa/admin-ui-assets.git",
+    "packageName": "ibexa/admin-ui-assets",
+    "targetVersion": "dev-6.0-next",
+    "sourceBranch": "6.0-next"
+  },
+  {
+    "repository": "git@github.com:ibexa/connector-ai-assistant.git",
+    "packageName": "ibexa/connector-ai-assistant",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  }
+]

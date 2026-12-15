@@ -8,6 +8,7 @@
 # Environment:
 #   PROJECT_DIR   project with the packages in vendor/ibexa (default: the project this repository is installed in)
 #   RELEASE_FILE  release JSON (default: newest bin/release.*.json)
+#   OUTSIDE_RELEASE_FILE  packages with their own release process (default: bin/packages-outside-release.json)
 #   CONSOLE       command of the Symfony console, run in the project (default: php bin/console)
 #   VERBOSE       1/0, print the progress of every extraction config (default 0)
 set -euo pipefail

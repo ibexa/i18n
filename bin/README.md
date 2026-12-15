@@ -8,7 +8,7 @@ This repository holds the English source files of every Ibexa package, one direc
 | 2 | `bin/check-translation-extraction.sh` | Checks that the source files of the packages are up to date with the code. | nothing |
 | 3 | `bin/synchronize-translations.sh` | Copies the source files of the packages into this repository and verifies the copy. | this repository |
 
-The list of packages comes from a release file (`release.*.json`), not from the scripts. A new package needs an entry in the release file only.
+The list of packages comes from a release file (`release.*.json`) and from `bin/packages-outside-release.json`, not from the scripts. A new package needs an entry in the release file, or in `bin/packages-outside-release.json` for a package with its own release process.
 
 ## Requirements
 
@@ -16,14 +16,18 @@ The list of packages comes from a release file (`release.*.json`), not from the 
 - `jq`
 - a project with `ibexa/i18n` installed from Git, or a separate clone of this repository and `PROJECT_DIR`
 - step 1: `composer`
-- step 2: a project whose Symfony console starts (`php bin/console`)
+- step 2: a project whose Symfony console starts (`php bin/console`), and `node` with the Node packages of `ibexa/translations` (see step 2)
 
 ## Release file
 
 By default the scripts take the newest `bin/release.*.json`. The format is the one of `release.json` in `ibexa/release-maker`: a list of entries with `packageName` and `targetVersion`.
 
 - For a released version, use `releases/<version>/release.json` from `ibexa/release-maker` and pass it with `RELEASE_FILE`.
-- `bin/release.6.0.x-dev.json` is an example of the format. It covers 6.0 before its first release: the packages that have a `6.0` branch, all with the target version `6.0.x-dev`. It is put together by hand, so check it against the current list of packages before use and replace it with the real release file once 6.0 is released.
+- `bin/release.6.0.x-dev.json` covers 6.0 before its first release: the packages of `cohesivo-packages/lines/6.0.yaml` in `ibexa/release-maker`, all with the target version `6.0.x-dev`. Check it against that list before use and replace it with the real release file once 6.0 is released.
+
+## Packages outside the release file
+
+Some packages have their own release process, so no release file lists them, for example `ibexa/connector-ai-assistant`. The ones with source files are listed in `bin/packages-outside-release.json`, in the format of the release file. The scripts add them to the packages of the release file, at the version of this file. A package that the release file also lists keeps the version of the release file. `ibexa/admin-ui-assets` is on `dev-6.0-next`, the version `ibexa/cohesivo` requires, because its source file is only on the `6.0-next` branch.
 
 ## Common environment variables
 
@@ -33,13 +37,14 @@ Pass them in front of the command, on the same line.
 |---|---|---|
 | `PROJECT_DIR` | the project this repository is installed in | Project with the packages in `vendor/ibexa`. Set it to run a script from a separate clone of this repository. |
 | `RELEASE_FILE` | newest `bin/release.*.json` | Release file with the list of packages. |
+| `OUTSIDE_RELEASE_FILE` | `bin/packages-outside-release.json` | Packages with their own release process. |
 | `VERBOSE` | `0` | `1`: print the progress. |
 
 All three scripts skip `ibexa/i18n` and the packages replaced by another package (Composer `replace`, for example `ibexa/elasticsearch` replaced by `ibexa/elasticsearch8`).
 
 ## Step 1: install the packages
 
-No edition requires every package of a release, so a fresh project misses some of them, for example the connectors. Start from a project of the right version line (for example `ibexa/commerce`), install `ibexa/i18n` from Git, and run:
+No edition requires every package of a release, so a fresh project misses some of them, for example the connectors. Start from a project of the right version line (for example `ibexa/cohesivo`), install `ibexa/i18n` from Git, and run:
 
 ```bash
 bash vendor/ibexa/i18n/bin/install-release-packages.sh
@@ -64,7 +69,7 @@ CHECK_ONLY=1 bash vendor/ibexa/i18n/bin/install-release-packages.sh
 | `CHECK_ONLY` | `0` | `1`: only compare the project with the release file. Composer is not called. |
 | `INSTALL_MISSING_PACKAGES` | `1` | `0`: do not install the missing packages. |
 | `UPDATE_EXISTING_PACKAGES` | `1` | `0`: do not move the installed packages to another version. |
-| `INSTALL_DEV_VERSION` | `0` | `1`: use `DEFAULT_DEV_VERSION` instead of the version of the release file. |
+| `INSTALL_DEV_VERSION` | `0` | `1`: use `DEFAULT_DEV_VERSION` instead of the version of the release file. The packages outside the release file keep their version. |
 | `DEFAULT_DEV_VERSION` | `6.0.x-dev` | Version used with `INSTALL_DEV_VERSION=1`. |
 
 Composer runs with `--no-scripts`. Clear the cache afterwards (`php bin/console cache:clear`), step 2 needs a console that starts.
@@ -95,7 +100,7 @@ Summary:
 | `Packages with source files but no extraction config (not checked)` | Packages that have source files, but no config writes them. This step cannot check them. |
 | `Packages with an extraction config but not in the release file (not checked)` | Installed packages that have an extraction config, but the release file does not list them. Check whether the release file misses a package. |
 
-The console has to start with every package of the release file enabled. The extraction also loads the classes in `tests/` of the packages, so the project needs `ibexa/test-core` and `ibexa/test-rest` in `require-dev`. Without them the extraction of some packages fails with `Attempted to load class`. Bundles that need configuration to start (for example API keys of the connectors) can get placeholder values, the project does not have to serve requests.
+The console has to start with every package of the release file enabled. The extraction also loads the classes in `tests/` of the packages, so the project needs `ibexa/test-core` and `ibexa/test-rest` in `require-dev`. Without them the extraction of some packages fails with `Attempted to load class`. The extraction of TypeScript files runs a Node script of `ibexa/translations`, which needs `node` and the package `@typescript-eslint/typescript-estree`. Install the Node packages of `ibexa/translations` first (`yarn install` in `vendor/ibexa/translations`). Without them the extraction of every config with TypeScript files fails with `TypeScript translation extractor runtime is not available`. Bundles that need configuration to start (for example API keys of the connectors) can get placeholder values, the project does not have to serve requests.
 
 ## Step 3: synchronize
 

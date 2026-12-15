@@ -6,10 +6,12 @@
 # Environment:
 #   PROJECT_DIR               project to set up (default: the project this repository is installed in)
 #   RELEASE_FILE              release JSON (default: newest bin/release.*.json)
+#   OUTSIDE_RELEASE_FILE      packages with their own release process (default: bin/packages-outside-release.json)
 #   CHECK_ONLY                1/0, only compare the project with the release file, change nothing (default 0)
 #   INSTALL_MISSING_PACKAGES  1/0, run composer require for packages missing in the project (default 1)
 #   UPDATE_EXISTING_PACKAGES  1/0, run composer require for packages not at the target version (default 1)
-#   INSTALL_DEV_VERSION       1/0, use DEFAULT_DEV_VERSION instead of the version of the release file (default 0)
+#   INSTALL_DEV_VERSION       1/0, use DEFAULT_DEV_VERSION instead of the version of the release file,
+#                             except for the packages of OUTSIDE_RELEASE_FILE (default 0)
 #   DEFAULT_DEV_VERSION       version used when INSTALL_DEV_VERSION=1 (default 6.0.x-dev)
 #   VERBOSE                   1/0, print the output of composer (default 0)
 set -euo pipefail
@@ -43,7 +45,7 @@ DIFFERENT_VERSION_PACKAGES=()
 wanted_version() {
   local package="$1"
 
-  if [[ "$INSTALL_DEV_VERSION" == "1" ]]; then
+  if [[ "$INSTALL_DEV_VERSION" == "1" && -z "${OUTSIDE_RELEASE_PACKAGES[$package]:-}" ]]; then
     printf '%s\n' "$DEFAULT_DEV_VERSION"
   else
     printf '%s\n' "${RELEASE_VERSIONS[$package]:-}"

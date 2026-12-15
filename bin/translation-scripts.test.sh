@@ -136,6 +136,18 @@ release() {
   echo "$entries" > "$I18N/bin/release.1.0.0.json"
 }
 
+# outside_release <package>:<version>...
+outside_release() {
+  local entry=""
+  local entries='[]'
+
+  for entry in "$@"; do
+    entries="$(jq --arg name "ibexa/${entry%%:*}" --arg version "${entry#*:}" \
+      '. + [{packageName: $name, targetVersion: $version}]' <<< "$entries")"
+  done
+  echo "$entries" > "$I18N/bin/packages-outside-release.json"
+}
+
 version_of() {
   local entry="$1"
 
@@ -383,6 +395,23 @@ test_lists_packages_on_another_version_than_the_release_file() {
   assert_i18n_file foo/forms.xlf 'forms'
 }
 
+test_synchronizes_packages_outside_the_release_file() {
+  release foo
+  outside_release assistant:2.0.x-dev
+  installed foo 1.0.0
+  installed assistant 2.0.x-dev
+  source_file foo forms.en.xlf 'foo forms'
+  source_file assistant forms.en.xlf 'assistant forms'
+
+  run_synchronization
+
+  assert_status 0
+  assert_i18n_file assistant/forms.xlf 'assistant forms'
+  assert_output '# Copied translations: 2'
+  assert_summary 'Packages on another version than the release file'
+  assert_summary 'Directories without a package in the release file (left untouched)'
+}
+
 test_verify_only_reports_differences_and_changes_nothing() {
   release foo
   source_file foo forms.en.xlf 'new'
@@ -558,6 +587,17 @@ test_installs_the_dev_version_when_asked() {
 
   assert_status 0
   assert_composer_calls 'composer require --no-interaction --no-progress --no-scripts -W ibexa/foo:1.2.x-dev'
+}
+
+test_installs_packages_outside_the_release_file_at_their_own_version() {
+  release foo:1.2.0
+  outside_release assistant:dev-next
+
+  run_install INSTALL_DEV_VERSION=1 DEFAULT_DEV_VERSION=1.2.x-dev
+
+  assert_status 0
+  assert_composer_calls 'composer require --no-interaction --no-progress --no-scripts -W ibexa/assistant:dev-next
+composer require --no-interaction --no-progress --no-scripts -W ibexa/foo:1.2.x-dev'
 }
 
 test_failed_require_fails_the_run() {

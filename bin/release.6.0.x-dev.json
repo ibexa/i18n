@@ -12,12 +12,6 @@
     "sourceBranch": "6.0"
   },
   {
-    "repository": "git@github.com:ibexa/admin-ui-assets.git",
-    "packageName": "ibexa/admin-ui-assets",
-    "targetVersion": "6.0.x-dev",
-    "sourceBranch": "6.0"
-  },
-  {
     "repository": "git@github.com:ibexa/admin-ui-extras.git",
     "packageName": "ibexa/admin-ui-extras",
     "targetVersion": "6.0.x-dev",
@@ -86,12 +80,6 @@
   {
     "repository": "git@github.com:ibexa/connector-ai.git",
     "packageName": "ibexa/connector-ai",
-    "targetVersion": "6.0.x-dev",
-    "sourceBranch": "6.0"
-  },
-  {
-    "repository": "git@github.com:ibexa/connector-ai-assistant.git",
-    "packageName": "ibexa/connector-ai-assistant",
     "targetVersion": "6.0.x-dev",
     "sourceBranch": "6.0"
   },
@@ -276,12 +264,6 @@
     "sourceBranch": "6.0"
   },
   {
-    "repository": "git@github.com:ibexa/experience.git",
-    "packageName": "ibexa/experience",
-    "targetVersion": "6.0.x-dev",
-    "sourceBranch": "6.0"
-  },
-  {
     "repository": "git@github.com:ibexa/fastly.git",
     "packageName": "ibexa/fastly",
     "targetVersion": "6.0.x-dev",
@@ -336,20 +318,14 @@
     "sourceBranch": "6.0"
   },
   {
-    "repository": "git@github.com:ibexa/headless.git",
-    "packageName": "ibexa/headless",
-    "targetVersion": "6.0.x-dev",
-    "sourceBranch": "6.0"
-  },
-  {
-    "repository": "git@github.com:ibexa/headless-assets.git",
-    "packageName": "ibexa/headless-assets",
-    "targetVersion": "6.0.x-dev",
-    "sourceBranch": "6.0"
-  },
-  {
     "repository": "git@github.com:ibexa/http-cache.git",
     "packageName": "ibexa/http-cache",
+    "targetVersion": "6.0.x-dev",
+    "sourceBranch": "6.0"
+  },
+  {
+    "repository": "git@github.com:ibexa/i18n.git",
+    "packageName": "ibexa/i18n",
     "targetVersion": "6.0.x-dev",
     "sourceBranch": "6.0"
   },
@@ -422,12 +398,6 @@
   {
     "repository": "git@github.com:ibexa/order-management.git",
     "packageName": "ibexa/order-management",
-    "targetVersion": "6.0.x-dev",
-    "sourceBranch": "6.0"
-  },
-  {
-    "repository": "git@github.com:ibexa/oss.git",
-    "packageName": "ibexa/oss",
     "targetVersion": "6.0.x-dev",
     "sourceBranch": "6.0"
   },

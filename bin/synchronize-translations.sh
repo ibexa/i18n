@@ -6,6 +6,7 @@
 # Environment:
 #   PROJECT_DIR   project with the packages in vendor/ibexa (default: the project this repository is installed in)
 #   RELEASE_FILE  release JSON (default: newest bin/release.*.json)
+#   OUTSIDE_RELEASE_FILE  packages with their own release process (default: bin/packages-outside-release.json)
 #   VERIFY_ONLY   1/0, only compare the sources with i18n, change nothing (default 0)
 #   VERBOSE       1/0, print per-package progress (default 0)
 set -euo pipefail
