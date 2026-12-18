@@ -23,7 +23,7 @@
       </trans-unit>
       <trans-unit id="d2edefcf0c1c4ce0a3731f8134bfb767fb6a622b" resname="ibexa.order_management.money_amount.equal_to_or_greater_than_zero">
         <source>Money amount must be equal to or greater than 0 "{{ currency }}"</source>
-        <target state="translated">يجب أن يكون المبلغ المالي مساوياً أو أكبر من 0 "{{ currency }}".</target>
+        <target state="translated">يجب أن يكون المبلغ المالي مساويًا أو أكبر من 0 "{{ currency }}".</target>
         <note>key: ibexa.order_management.money_amount.equal_to_or_greater_than_zero</note>
       </trans-unit>
       <trans-unit id="5f8e1c00b4763c6f87d308f0c8a25ec68dbd5a6c" resname="ibexa.order_management.product.not_existing">

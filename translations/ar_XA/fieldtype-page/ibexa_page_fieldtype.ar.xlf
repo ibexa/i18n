@@ -68,7 +68,7 @@
       </trans-unit>
       <trans-unit id="08fdb747b15d5d021af88f4b50eae6e655feebea" resname="ibexa.fieldtype_page.block.collection.tooltip">
         <source>Hand-picked content items</source>
-        <target state="translated">عناصر محتوى مختارة يدوياً</target>
+        <target state="translated">عناصر محتوى مختارة يدويًا</target>
         <note>key: ibexa.fieldtype_page.block.collection.tooltip</note>
       </trans-unit>
       <trans-unit id="a07323023744300176d30a7e3e635b4f3392d45d" resname="ibexa.fieldtype_page.block.contentlist.attributes.contentId.name">
@@ -283,7 +283,7 @@
       </trans-unit>
       <trans-unit id="c4e31f9ecf2ec3e3387e0f0e39e0bf6da6119d72" resname="landing_page_ft.block_id_fetch.failed">
         <source>Unable to fetch block with ID "%blockId%"</source>
-        <target state="translated">تعذر جلب الكتلة بالمعرف "%blockId%"</target>
+        <target state="translated">تعذر جلب الكتلة بالمعرّف "%blockId%"</target>
         <note>key: landing_page_ft.block_id_fetch.failed</note>
       </trans-unit>
       <trans-unit id="2e3afabe437a888c663498e7bb86dba37c35fdcd" resname="landingpage.no_preview">

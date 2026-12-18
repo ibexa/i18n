@@ -18,7 +18,7 @@
       </trans-unit>
       <trans-unit id="9277526e17b01de899c93f0fdbb5ab6515e5399f" resname="object_state.breadcrumb.edit">
         <source>Editing Object state '%name%'</source>
-        <target state="translated">تعديل حالة الكائن '%name%'</target>
+        <target state="translated">تحرير حالة الكائن '%name%'</target>
         <note>key: object_state.breadcrumb.edit</note>
       </trans-unit>
       <trans-unit id="3709ccf61e98d295b77b9f1472af9d197c202dab" resname="object_state.breadcrumb.view">
@@ -63,7 +63,7 @@
       </trans-unit>
       <trans-unit id="7d7c033caf5634e2cc56d8b96ad9aa883e5dcb01" resname="object_state.editing">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: object_state.editing</note>
       </trans-unit>
       <trans-unit id="99f5115d5dc13c37f78cfaa37168636912e1a9a6" resname="object_state.id">
@@ -168,7 +168,7 @@
       </trans-unit>
       <trans-unit id="414797fc8b71857280cd7d21da2927ecac2e74b0" resname="object_state_group.editing">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: object_state_group.editing</note>
       </trans-unit>
       <trans-unit id="940f19a907923467a0fc0084f21dc689a18ab804" resname="object_state_group.id">
@@ -223,7 +223,7 @@
       </trans-unit>
       <trans-unit id="9f653b0046e2ba91b0b23afdf440596d2d99bbc3" resname="object_state_group.view.edit.title">
         <source>Editing Object state group '%name%'</source>
-        <target state="translated">تعديل مجموعة حالات الكائن '%name%'</target>
+        <target state="translated">تحرير مجموعة حالات الكائن '%name%'</target>
         <note>key: object_state_group.view.edit.title</note>
       </trans-unit>
       <trans-unit id="c6deef75890178093bf878dd71ad8c7f2baff283" resname="object_state_group.view.information.title">

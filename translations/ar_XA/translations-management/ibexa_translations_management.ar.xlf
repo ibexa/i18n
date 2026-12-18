@@ -358,12 +358,12 @@
       </trans-unit>
       <trans-unit id="0990dd5eb51a155d3d9ce8112d1ba4799b6fcd3d" resname="analytics.translation_overview.jobs_in_progress.description">
         <source>Translation jobs currently running</source>
-        <target state="translated">مهام الترجمة قيد التنفيذ حالياً</target>
+        <target state="translated">مهام الترجمة قيد التنفيذ حاليًا</target>
         <note>key: analytics.translation_overview.jobs_in_progress.description</note>
       </trans-unit>
       <trans-unit id="e90c4d4c8b724303668444e6dbec00f7d631f942" resname="analytics.translation_overview.jobs_in_progress.empty">
         <source>There aren't any jobs running right now</source>
-        <target state="translated">لا توجد مهام قيد التنفيذ حالياً</target>
+        <target state="translated">لا توجد مهام قيد التنفيذ حاليًا</target>
         <note>key: analytics.translation_overview.jobs_in_progress.empty</note>
       </trans-unit>
       <trans-unit id="58415d9ac31f00782540673e28bb303d0920e9ad" resname="analytics.translation_overview.jobs_in_progress.label">
@@ -388,7 +388,7 @@
       </trans-unit>
       <trans-unit id="00bd174fda2c21473ec7d28acb210a3b5884c634" resname="analytics.translation_overview.outdated.label">
         <source>outdated</source>
-        <target state="translated">قديم</target>
+        <target state="translated">قديمة</target>
         <note>key: analytics.translation_overview.outdated.label</note>
       </trans-unit>
       <trans-unit id="e5ae754bffab1f34f667cb9b148f0a65e043b1ad" resname="analytics.translation_overview.outdated.link">
@@ -533,7 +533,7 @@
       </trans-unit>
       <trans-unit id="1e4e17c31988ac7a1993aeccd5804a75c4ae35fc" resname="auto_translate.language_pairs.status.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: auto_translate.language_pairs.status.disabled</note>
       </trans-unit>
       <trans-unit id="2365f640c257f11b51fce15ee22b40ca92069a09" resname="auto_translate.language_pairs.status.enabled">
@@ -568,12 +568,12 @@
       </trans-unit>
       <trans-unit id="902abf7eeed8473b01f1403d7b4e74faf3becc1f" resname="auto_translate.language_pairs.title.editing">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: auto_translate.language_pairs.title.editing</note>
       </trans-unit>
       <trans-unit id="1e558a7b67da24814b374a69ac8f437943b8e966" resname="auto_translate.language_pairs.title.editing_language_pair">
         <source>Editing language pair</source>
-        <target state="translated">تعديل زوج لغوي</target>
+        <target state="translated">تحرير زوج لغوي</target>
         <note>key: auto_translate.language_pairs.title.editing_language_pair</note>
       </trans-unit>
       <trans-unit id="7a34c287e7a6445ec9e4ab5d68ceab595227332a" resname="auto_translate.language_pairs.title.language_pairs">
@@ -798,7 +798,7 @@
       </trans-unit>
       <trans-unit id="d07e2a240865eb815d8f9ae844d5fdf2dff9a9d2" resname="bulk_translation.history.delete.modal.partially_created">
         <source>{1}%created% translation out of %total% in this job was created as a draft. Choose what to do with it.|[2,Inf]%created% translations out of %total% in this job were created as drafts. Choose what to do with them.</source>
-        <target state="translated">{1}تم إنشاء ترجمة واحدة من أصل %total% في هذه المهمة كمسودة. اختر ما تريد فعله بها.|[2,Inf]تم إنشاء %created% ترجمة من أصل %total% في هذه المهمة كمسودات. اختر ما تريد فعله بها.</target>
+        <target state="translated">{1}تم إنشاء ترجمة واحدة من أصل %total% في هذه المهمة كمسودة. اختر ما تريد فعله بها.|[2,Inf]تم إنشاء %created% من أصل %total% من الترجمات في هذه المهمة كمسودات. اختر ما تريد فعله بها.</target>
         <note>key: bulk_translation.history.delete.modal.partially_created</note>
       </trans-unit>
       <trans-unit id="08f818e08953fdff481f87dc2cfe9edc6906ed2d" resname="bulk_translation.history.delete.modal.remove_drafts">
@@ -1143,7 +1143,7 @@
       </trans-unit>
       <trans-unit id="59dd11cb394407d8cb62550f1a05dd841e62d7fe" resname="bulk_translation.modal.no_provider_confirmation.message">
         <source>No translation provider is available for the selected language pair. The job will only create empty language versions as drafts for you to translate. You can go back to add a provider or start the job anyway.</source>
-        <target state="translated">لا يوجد مزود ترجمة متاح لزوج اللغات المحدد. ستنشئ المهمة فقط نسخًا فارغة من اللغة كمسودات لتقوم بترجمتها. يمكنك العودة لإضافة مزود أو بدء المهمة على أي حال.</target>
+        <target state="translated">لا يوجد مزود ترجمة متاح للزوج اللغوي المحدد. ستنشئ المهمة فقط نسخًا لغوية فارغة كمسودات لتقوم بترجمتها. يمكنك العودة لإضافة مزود أو بدء المهمة على أي حال.</target>
         <note>key: bulk_translation.modal.no_provider_confirmation.message</note>
       </trans-unit>
       <trans-unit id="3e4957e625641a9fcf7b971c2a3e88577089b685" resname="bulk_translation.modal.no_provider_confirmation.title">
@@ -1223,7 +1223,7 @@
       </trans-unit>
       <trans-unit id="0dc10f70322dbdb03c475b4fd610a7175ef6359c" resname="bulk_translation.modal.tile.total_items.title">
         <source>Total items</source>
-        <target state="translated">الإجمالي</target>
+        <target state="translated">إجمالي العناصر</target>
         <note>key: bulk_translation.modal.tile.total_items.title</note>
       </trans-unit>
       <trans-unit id="e817964fdf1ee60fb1d985d51cbd37534c6893e6" resname="bulk_translation.modal.title">
@@ -1263,7 +1263,7 @@
       </trans-unit>
       <trans-unit id="f0b231baf473bfd4837a97d705b7da81962eaa0d" resname="bulk_translation.notification.job_not_found">
         <source>The job with ID %id% no longer exists.</source>
-        <target state="translated">المهمة ذات المعرف %id% لم تعد موجودة.</target>
+        <target state="translated">المهمة ذات المعرّف %id% لم تعد موجودة.</target>
         <note>key: bulk_translation.notification.job_not_found</note>
       </trans-unit>
       <trans-unit id="aef8f0b437e2d43c35cab1813a2adec841371556" resname="bulk_translation.notification.job_removed.content">
@@ -1418,7 +1418,7 @@
       </trans-unit>
       <trans-unit id="9e2f48f894f238500c508502e074b7e7b55969fa" resname="bulk_translation.tab.outdated">
         <source>Outdated</source>
-        <target state="translated">قديم</target>
+        <target state="translated">قديمة</target>
         <note>key: bulk_translation.tab.outdated</note>
       </trans-unit>
       <trans-unit id="38b6e3b3ff16a4f48b9b0bf42d7fe9196f48c924" resname="bulk_translation.tab.translated">
@@ -1563,7 +1563,7 @@
       </trans-unit>
       <trans-unit id="f34946beab1da2af6535a8e4a88145e9557de0aa" resname="editing">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: editing</note>
       </trans-unit>
       <trans-unit id="582b09a837963ba464ba24493c8cc7c360b99708" resname="editing_details_subtitle">
@@ -1888,7 +1888,7 @@
       </trans-unit>
       <trans-unit id="f877549562ef34383b360842bc24c5d6191b0ea7" resname="user.settings.always_use_automatic_translation.value.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: user.settings.always_use_automatic_translation.value.disabled</note>
       </trans-unit>
       <trans-unit id="bf0f9be6894487edcb527c1b5651cae5b62020f4" resname="user.settings.always_use_automatic_translation.value.enabled">

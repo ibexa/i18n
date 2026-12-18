@@ -38,7 +38,7 @@
       </trans-unit>
       <trans-unit id="0c028c20c9b353fbd7b71bfef8b4ae3dcbd0d7e4" resname="language.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: language.disabled</note>
       </trans-unit>
       <trans-unit id="67f5b766ec64104c9936dc826adf45bdf55f38f9" resname="language.edit">
@@ -48,12 +48,12 @@
       </trans-unit>
       <trans-unit id="a11e2bfe5281d9163ca46f0e051832659104287f" resname="language.edit.identifier">
         <source>Editing language '%language%'</source>
-        <target state="translated">تعديل اللغة '%language%'</target>
+        <target state="translated">تحرير اللغة '%language%'</target>
         <note>key: language.edit.identifier</note>
       </trans-unit>
       <trans-unit id="a00565bd7765a0bc061d4930db4a1323bae9a178" resname="language.editing">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: language.editing</note>
       </trans-unit>
       <trans-unit id="065fdff561c25266ec49bbdaf8c5d0bdd6e9dd7f" resname="language.enabled">

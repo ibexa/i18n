@@ -63,7 +63,7 @@
       </trans-unit>
       <trans-unit id="1141888f8212e6140ea4bac1a5fba11c02e94d13" resname="dashboard.table.relation.unauthorized">
         <source>You do not have the '%function%' '%module%' permission for content ID: %contentId%</source>
-        <target state="translated">ليس لديك إذن '%function%' '%module%' لعنصر المحتوى ذي المعرف: %contentId%</target>
+        <target state="translated">ليس لديك إذن '%function%' '%module%' لعنصر المحتوى ذي المعرّف: %contentId%</target>
         <note>key: dashboard.table.relation.unauthorized</note>
       </trans-unit>
       <trans-unit id="833bd91b4779ab4c463ae659e839438a3d6231ea" resname="edit.languages.discard">

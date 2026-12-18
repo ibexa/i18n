@@ -38,7 +38,7 @@
       </trans-unit>
       <trans-unit id="07596f183f5e91b1778d5e47b2752b8d42aa763d" resname="disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: disabled</note>
       </trans-unit>
       <trans-unit id="608cb271bb7fb52c99a1a8e003e0f80f57fb41e1" resname="hardware">
@@ -253,7 +253,7 @@
       </trans-unit>
       <trans-unit id="b279d615747857a87b80e268ef4a8eefc631cd3c" resname="symfony_kernel.debugMode.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: symfony_kernel.debugMode.disabled</note>
       </trans-unit>
       <trans-unit id="edea137ff68106045aa74351ae612e2160700503" resname="symfony_kernel.debugMode.enabled">

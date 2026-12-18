@@ -23,7 +23,7 @@
       </trans-unit>
       <trans-unit id="821d13ad9e4e052d009e4e6bedbc19f066317186" resname="action_configuration.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: action_configuration.disabled</note>
       </trans-unit>
       <trans-unit id="1dcc605dcf233261a8f3b8ecefdca708463b02d6" resname="action_configuration.enabled">
@@ -118,7 +118,7 @@
       </trans-unit>
       <trans-unit id="24d40aec7e4abf46106a14e84678d303dbaa7965" resname="ibexa.action_configuration.details.column.status.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: ibexa.action_configuration.details.column.status.disabled</note>
       </trans-unit>
       <trans-unit id="5ed6e30eb9350a0e58cda9157b1956e1ace32f83" resname="ibexa.action_configuration.details.column.status.enabled">
@@ -138,7 +138,7 @@
       </trans-unit>
       <trans-unit id="f0b37c19c6783133b851d79cc7f23bbb9b66818f" resname="ibexa.action_configuration.list.status.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: ibexa.action_configuration.list.status.disabled</note>
       </trans-unit>
       <trans-unit id="d20c48cf9ac9e49cbf619891cfcb636f7792361a" resname="ibexa.action_configuration.list.status.enabled">
@@ -263,7 +263,7 @@
       </trans-unit>
       <trans-unit id="3421b7d8e7cd994315b0d046e476ab3c7928fd4e" resname="ibexa.connector_ai.action_configuration.edit.action_name">
         <source>Editing AI action</source>
-        <target state="translated">تعديل إجراء الذكاء الاصطناعي</target>
+        <target state="translated">تحرير إجراء الذكاء الاصطناعي</target>
         <note>key: ibexa.connector_ai.action_configuration.edit.action_name</note>
       </trans-unit>
       <trans-unit id="56545530cf967ee49541b43ea4ea1b8945e2ec3d" resname="ibexa.connector_ai.action_configuration.enabled.label">

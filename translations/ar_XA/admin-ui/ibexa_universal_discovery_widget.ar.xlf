@@ -333,7 +333,7 @@
       </trans-unit>
       <trans-unit id="5b8a9a5fceb4991b77b50983c34df8a18a900a09" resname="select_location.error">
         <source>Cannot find children Locations with ID %idList%</source>
-        <target state="translated">تعذر العثور على مواضع فرعية بالمعرف %idList%</target>
+        <target state="translated">تعذر العثور على مواضع فرعية بالمعرّف %idList%</target>
         <note>key: select_location.error</note>
       </trans-unit>
       <trans-unit id="9683e003c6df3c0b3e5e3d7a67f44cd0d1564b27" resname="selected_items.collapse.sidebar">

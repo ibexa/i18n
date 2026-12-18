@@ -188,7 +188,7 @@
       </trans-unit>
       <trans-unit id="f34946beab1da2af6535a8e4a88145e9557de0aa" resname="editing">
         <source>Editing %content_type_name%</source>
-        <target state="translated">تعديل %content_type_name%</target>
+        <target state="translated">تحرير %content_type_name%</target>
         <note>key: editing</note>
       </trans-unit>
       <trans-unit id="36cdc651708919d9a830acb2c742b325fd23aeb5" resname="error.message">
@@ -273,7 +273,7 @@
       </trans-unit>
       <trans-unit id="c17ec5ea18318c6cd0431c0d009d3d9e18bdfd42" resname="layout_selector.error.label">
         <source>The layout of this landing page is no longer available and you cannot publish it. Please select a different layout.</source>
-        <target state="translated">تخطيط صفحة الهبوط هذه لم يعد متوفراً ولا يمكنك نشرها. يرجى اختيار تخطيط مختلف.</target>
+        <target state="translated">تخطيط صفحة الهبوط هذه لم يعد متوفرًا ولا يمكنك نشرها. يرجى اختيار تخطيط مختلف.</target>
         <note>key: layout_selector.error.label</note>
       </trans-unit>
       <trans-unit id="4a825e3c6cecb70c8488d232e887a76396c53022" resname="layout_selector.switch.confirm.label">
@@ -308,7 +308,7 @@
       </trans-unit>
       <trans-unit id="6d695a3afea8191ac938fd472e2a0f0f2586dede" resname="notification.protocol_mismatch">
         <source>The preview does not speak any Page Builder protocol version supported here (%versions%)</source>
-        <target state="translated">المعاينة لا تدعم أي إصدار من بروتوكول منشئ الصفحات المدعوم هنا (%versions%)</target>
+        <target state="translated">لا تدعم المعاينة أيًّا من إصدارات بروتوكول منشئ الصفحات المدعومة هنا (%versions%)</target>
         <note>key: notification.protocol_mismatch</note>
       </trans-unit>
       <trans-unit id="7d5253acadd8fd944c854356ca726325a5689ab7" resname="preview_block.iframe_load.error">
@@ -383,7 +383,7 @@
       </trans-unit>
       <trans-unit id="03ab92f49ae0e5e7246292edd64a46eb4d0230b2" resname="switch_layout.single_layout.label">
         <source>Only one layout is available for this content type.</source>
-        <target state="translated">يتوفر تخطيط واحد فقط لهذا النوع من المحتوى.</target>
+        <target state="translated">يتوفر تخطيط واحد فقط لنوع المحتوى هذا.</target>
         <note>key: switch_layout.single_layout.label</note>
       </trans-unit>
       <trans-unit id="737f5482b6104ace11a578a45c3cf2a185e2f8e8" resname="toolbox.structure.view">
@@ -408,7 +408,7 @@
       </trans-unit>
       <trans-unit id="4e32b8b746cdf9471b433d25ec36d5a4793dd8bf" resname="user.settings.automatically_open_block_settings.value.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: user.settings.automatically_open_block_settings.value.disabled</note>
       </trans-unit>
       <trans-unit id="4a286f075175595ce7527359c30b5f92226029db" resname="user.settings.automatically_open_block_settings.value.enabled">

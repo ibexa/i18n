@@ -58,7 +58,7 @@
       </trans-unit>
       <trans-unit id="6a5a5e4df0f09cc7587d11571aa90c31e68c15c6" resname="Argument 'BinaryFile::id' is invalid: '%id%' is wrong value, binary file ids can not begin with a '/'">
         <source>Argument 'BinaryFile::id' is invalid: '%id%' is wrong value, binary file ids can not begin with a '/'</source>
-        <target state="translated">المعامل 'BinaryFile::id' غير صالح: '%id%' قيمة خاطئة، لا يمكن أن يبدأ معرف الملف الثنائي بـ '/'</target>
+        <target state="translated">المعامل 'BinaryFile::id' غير صالح: '%id%' قيمة خاطئة، لا يمكن أن يبدأ معرّف الملف الثنائي بـ '/'</target>
         <note>key: Argument 'BinaryFile::id' is invalid: '%id%' is wrong value, binary file ids can not begin with a '/'</note>
       </trans-unit>
       <trans-unit id="0afe736d44da00b87ed3fe777775661ddf10a455" resname="Argument 'BinaryFile::id' is invalid: '%id%' is wrong value, it does not contain prefix '%prefix%'. Is 'var_dir' config correct?">
@@ -93,7 +93,7 @@
       </trans-unit>
       <trans-unit id="9e1ffd3b1b0cb7ca0472aadaf71c3d5466eaf907" resname="Content with identifier %contentId% is not a valid relation target">
         <source>Content with identifier %contentId% is not a valid relation target</source>
-        <target state="translated">المحتوى ذو المعرف %contentId% ليس هدف علاقة صالح</target>
+        <target state="translated">المحتوى ذو المعرّف %contentId% ليس هدف علاقة صالح</target>
         <note>key: Content with identifier %contentId% is not a valid relation target</note>
       </trans-unit>
       <trans-unit id="dbf0b883e33a6e7c433ffa9a536fd214cda39b5c" resname="Could not find %classType% class '%className%'">
@@ -103,7 +103,7 @@
       </trans-unit>
       <trans-unit id="ff3e1dacaa764a0e94a86b173f9c93509fcaadeb" resname="Could not find '%what%' with identifier '%identifier%'">
         <source>Could not find '%what%' with identifier '%identifier%'</source>
-        <target state="translated">تعذر العثور على '%what%' بالمعرف '%identifier%'</target>
+        <target state="translated">تعذر العثور على '%what%' بالمعرّف '%identifier%'</target>
         <note>key: Could not find '%what%' with identifier '%identifier%'</note>
       </trans-unit>
       <trans-unit id="2b84fad03f5a98d0fa25c78b1d3717ba108835e6" resname="Could not find class '%className%'">

@@ -8,7 +8,7 @@
     <body>
       <trans-unit id="8b71654474e718dd23bc5cd4b8a82369c4352241" resname="attribute_definition.breadcrumb.list">
         <source>Attribute definitions</source>
-        <target state="translated">تعريفات السمة</target>
+        <target state="translated">تعريفات الخصائص</target>
         <note>key: attribute_definition.breadcrumb.list</note>
       </trans-unit>
       <trans-unit id="f2642a60b08f8f025cef73f626ddc8bb0ea0d8de" resname="attribute_definition.create.action_name">
@@ -18,27 +18,27 @@
       </trans-unit>
       <trans-unit id="a176cd086968179583a7c18d6e30056f3baba7b6" resname="attribute_definition.create.title">
         <source>New attribute definition</source>
-        <target state="translated">تعريف سمة جديد</target>
+        <target state="translated">تعريف خاصية جديد</target>
         <note>key: attribute_definition.create.title</note>
       </trans-unit>
       <trans-unit id="044efae053653ec1062c976624e43f5665ed2898" resname="attribute_definition.delete.bulk.confirm.message">
         <source>Delete the selected attribute definitions permanently?</source>
-        <target state="translated">هل تريد حذف تعريفات السمة المحددة نهائيًا؟</target>
+        <target state="translated">هل تريد حذف تعريفات الخصائص المحددة نهائيًا؟</target>
         <note>key: attribute_definition.delete.bulk.confirm.message</note>
       </trans-unit>
       <trans-unit id="dbcfc69413dd5517a839f97929d5fe395eac70b2" resname="attribute_definition.delete.confirm.message">
         <source>Delete the attribute definition?</source>
-        <target state="translated">هل تريد حذف تعريف السمة؟</target>
+        <target state="translated">هل تريد حذف تعريف الخاصية؟</target>
         <note>key: attribute_definition.delete.confirm.message</note>
       </trans-unit>
       <trans-unit id="9ddab215318bfa8f20971fdb3e066aadcaa25a89" resname="attribute_definition.delete.error">
         <source>Attribute definition '%identifier%' cannot be deleted.</source>
-        <target state="translated">تعذر حذف تعريف السمة '%identifier%'.</target>
+        <target state="translated">تعذر حذف تعريف الخاصية '%identifier%'.</target>
         <note>key: attribute_definition.delete.error</note>
       </trans-unit>
       <trans-unit id="d61f38a2f05358a6b6ae9a8575336fa35c9e9e44" resname="attribute_definition.delete.success">
         <source>{1}Attribute definition '%deletedIdentifiers%' deleted.|]1,Inf[ Attribute definitions '%deletedIdentifiers%' deleted.</source>
-        <target state="translated">{1}تم حذف تعريف السمة '%deletedIdentifiers%'.|]1,Inf[ تم حذف تعريفات السمة '%deletedIdentifiers%'.</target>
+        <target state="translated">{1}تم حذف تعريف الخاصية '%deletedIdentifiers%'.|]1,Inf[ تم حذف تعريفات الخصائص '%deletedIdentifiers%'.</target>
         <note>key: attribute_definition.delete.success</note>
       </trans-unit>
       <trans-unit id="7c9b5d83c5e2ae50eb0958fdea57805d3deca6c8" resname="attribute_definition.details.attribute_group">
@@ -53,7 +53,7 @@
       </trans-unit>
       <trans-unit id="29d508b6272ba950d3c9f0a5dc77554382d9e10f" resname="attribute_definition.details.headline">
         <source>Attribute definition information</source>
-        <target state="translated">معلومات تعريف السمة</target>
+        <target state="translated">معلومات تعريف الخاصية</target>
         <note>key: attribute_definition.details.headline</note>
       </trans-unit>
       <trans-unit id="992234613187e75dcf6428185ae62777e18afe49" resname="attribute_definition.details.identifier">
@@ -68,7 +68,7 @@
       </trans-unit>
       <trans-unit id="ac4c98d3883aa5330f797675942b7af040ff9216" resname="attribute_definition.details.options.choices">
         <source>Choices</source>
-        <target state="translated">خيارات</target>
+        <target state="translated">اختيارات</target>
         <note>key: attribute_definition.details.options.choices</note>
       </trans-unit>
       <trans-unit id="add85b67ca8c57d71d85b109478495d9d1916084" resname="attribute_definition.details.options.headline">
@@ -113,7 +113,7 @@
       </trans-unit>
       <trans-unit id="3958a161fc6e643954d3015893d5c4163bea8bdc" resname="attribute_definition.edit.action_name">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: attribute_definition.edit.action_name</note>
       </trans-unit>
       <trans-unit id="70c26447a0be20a43b0432bf53b10a0a7709a3e3" resname="attribute_definition.form.attribute_group">
@@ -218,12 +218,12 @@
       </trans-unit>
       <trans-unit id="f86aec073df655c47b8b58e02981b8288a9401e3" resname="attribute_definition.list.empty.info">
         <source>No attribute definitions found.</source>
-        <target state="translated">لم يتم العثور على تعريفات سمة.</target>
+        <target state="translated">لم يتم العثور على تعريفات خصائص.</target>
         <note>key: attribute_definition.list.empty.info</note>
       </trans-unit>
       <trans-unit id="2748c3e607a4ee0656295cb6c88fad797eef100b" resname="attribute_definition.list.title">
         <source>Attribute definitions</source>
-        <target state="translated">تعريفات السمة</target>
+        <target state="translated">تعريفات الخصائص</target>
         <note>key: attribute_definition.list.title</note>
       </trans-unit>
       <trans-unit id="2b05f04fa81faa15e355c35d3d0e65f350bd7f77" resname="attribute_definition.list.value.no">
@@ -248,7 +248,7 @@
       </trans-unit>
       <trans-unit id="70582197e33e2d1783a2130e746c6473a5d744b4" resname="attribute_definition.options.select.choices">
         <source>Choices</source>
-        <target state="translated">خيارات</target>
+        <target state="translated">اختيارات</target>
         <note>key: attribute_definition.options.select.choices</note>
       </trans-unit>
       <trans-unit id="d05e19e5cb2c6623c05e1c043f633f59716e2f96" resname="attribute_definition.options.select.choices.add">
@@ -268,7 +268,7 @@
       </trans-unit>
       <trans-unit id="603ac94ab76451d297c3afcd14879c6cf466d42c" resname="attribute_definition.options.select.choices.title">
         <source>List of choices</source>
-        <target state="translated">قائمة الخيارات</target>
+        <target state="translated">قائمة الاختيارات</target>
         <note>key: attribute_definition.options.select.choices.title</note>
       </trans-unit>
       <trans-unit id="1c01ff72df99ddbbce000aeb369ecd22ad4eb6ab" resname="attribute_definition.options.select.choices.value">
@@ -293,7 +293,7 @@
       </trans-unit>
       <trans-unit id="0dd637623f18e3b16faa51733735e5e35da99cd0" resname="attribute_definition.pre_create.title">
         <source>Create attribute definition</source>
-        <target state="translated">إنشاء تعريف سمة</target>
+        <target state="translated">إنشاء تعريف خاصية</target>
         <note>key: attribute_definition.pre_create.title</note>
       </trans-unit>
       <trans-unit id="f0aeb2b5636566267e8131690cca8971f0b37ad3" resname="attribute_definition.pre_create.type_identifier.required">
@@ -368,7 +368,7 @@
       </trans-unit>
       <trans-unit id="d710afc3f10e75a1a6473c8a93881453250eef67" resname="attribute_definition.translation.delete.success">
         <source>{1}Translation in '%languageCodes%' of attribute definition '%identifier%' deleted.|]1,Inf[ Translations in '%languageCodes%' of attribute definition '%identifier%' deleted.</source>
-        <target state="translated">{1}تم حذف الترجمة باللغة '%languageCodes%' لتعريف السمة '%identifier%'.|]1,Inf[ تم حذف الترجمات باللغات '%languageCodes%' لتعريف السمة '%identifier%'.</target>
+        <target state="translated">{1}تم حذف الترجمة باللغة '%languageCodes%' لتعريف الخاصية '%identifier%'.|]1,Inf[ تم حذف الترجمات باللغات '%languageCodes%' لتعريف الخاصية '%identifier%'.</target>
         <note>key: attribute_definition.translation.delete.success</note>
       </trans-unit>
       <trans-unit id="521a1902c64b4f5b20f9dfa7cb96d6a7e0929cc5" resname="attribute_definition.translation.description">
@@ -463,7 +463,7 @@
       </trans-unit>
       <trans-unit id="27b6abd5e76b68ca068f0910008d8b8940d221e5" resname="attribute_group.edit.action_name">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: attribute_group.edit.action_name</note>
       </trans-unit>
       <trans-unit id="9a9733a3e4106f35af844e919feac8eba777b98e" resname="attribute_group.form.identifier">
@@ -668,7 +668,7 @@
       </trans-unit>
       <trans-unit id="72e40a2178aa9c340e421b90de2ed79027b0496f" resname="brand_context.assignments.modal.taken_info">
         <source>Some sites are already assigned to another brand context. To assign them here, first remove them from their current brand context.</source>
-        <target state="translated">بعض المواقع معيّنة بالفعل إلى سياق علامة تجارية آخر. لإسنادها هنا، يجب أولاً إزالتها من سياق العلامة التجارية الحالي.</target>
+        <target state="translated">بعض المواقع معيّنة بالفعل إلى سياق علامة تجارية آخر. لتعيينها هنا، يجب أولًا إزالتها من سياق العلامة التجارية الحالي.</target>
         <note>key: brand_context.assignments.modal.taken_info</note>
       </trans-unit>
       <trans-unit id="4a9d8b86f6bde5ae0d5f981cac433be99e4b7a1a" resname="brand_context.assignments.modal.title">
@@ -718,7 +718,7 @@
       </trans-unit>
       <trans-unit id="2f835ae7b29086e6d23c7a45c5ff04df9c610522" resname="brand_context.breadcrumb.list">
         <source>Brand context</source>
-        <target state="translated">سياق العلامة التجارية</target>
+        <target state="translated">Brand Context</target>
         <note>key: brand_context.breadcrumb.list</note>
       </trans-unit>
       <trans-unit id="c0c78e8b2bb215d50a189b927e70e6a199184833" resname="brand_context.breadcrumb.site_management">
@@ -738,7 +738,7 @@
       </trans-unit>
       <trans-unit id="d1a700e5ef7f61bc040ccb42934202f40dc8fc02" resname="brand_context.create.title">
         <source>New Brand Context</source>
-        <target state="translated">سياق علامة تجارية جديد</target>
+        <target state="translated">Brand Context جديد</target>
         <note>key: brand_context.create.title</note>
       </trans-unit>
       <trans-unit id="d7161069485131575f0f538754d90ab1fc57769a" resname="brand_context.delete.confirm.assigned_sites">
@@ -758,7 +758,7 @@
       </trans-unit>
       <trans-unit id="f2e88c671129bcb9f0944a2e7b1fdb04ea228a14" resname="brand_context.edit.action_name">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: brand_context.edit.action_name</note>
       </trans-unit>
       <trans-unit id="66063c363536e8308cf65458a4f9147d68dcded1" resname="brand_context.form.color">
@@ -873,7 +873,7 @@
       </trans-unit>
       <trans-unit id="bde3022e6e9d173904ca425b7062cbb9cb73493c" resname="brand_context.list.empty.action">
         <source>Create your first Brand Context to get started.</source>
-        <target state="translated">أنشئ أول سياق علامة تجارية للبدء.</target>
+        <target state="translated">أنشئ أول Brand Context للبدء.</target>
         <note>key: brand_context.list.empty.action</note>
       </trans-unit>
       <trans-unit id="306a12bed657071a6f2c5271b338959384e2eb0d" resname="brand_context.list.empty.info">
@@ -893,7 +893,7 @@
       </trans-unit>
       <trans-unit id="b5c260e6cb2724079155bbdb59adf05d84e7fa5f" resname="brand_context.list.title">
         <source>Brand context</source>
-        <target state="translated">سياق العلامة التجارية</target>
+        <target state="translated">Brand Context</target>
         <note>key: brand_context.list.title</note>
       </trans-unit>
       <trans-unit id="daeb29074dbb2df09f7b8785013400d3041d022b" resname="brand_context.list.unassigned_sites.count">
@@ -1143,7 +1143,7 @@
       </trans-unit>
       <trans-unit id="825866277bd1e40048909a41576fc1c29a1132d4" resname="content_form.site_context_alert.description">
         <source>This site context has no brand context assigned, so no brand context settings will be applied to AI generated content.</source>
-        <target state="translated">هذا سياق موقع بدون سياق علامة تجارية معيّن، لذلك لن تُطبّق إعدادات سياق العلامة التجارية على المحتوى الذي ينشئه الذكاء الاصطناعي.</target>
+        <target state="translated">لا يوجد سياق علامة تجارية معيّن لسياق الموقع هذا، لذلك لن تُطبَّق أي إعدادات لسياق العلامة التجارية على المحتوى الذي ينشئه الذكاء الاصطناعي.</target>
         <note>key: content_form.site_context_alert.description</note>
       </trans-unit>
       <trans-unit id="f7acc541d696f07a8720db262a67fb8719a58029" resname="content_form.site_context_alert.title">
@@ -1183,7 +1183,7 @@
       </trans-unit>
       <trans-unit id="57de00051f4a2a6a127e112674742d6a9857fc36" resname="ibexa.site_context.settings.location_preview.value.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: ibexa.site_context.settings.location_preview.value.disabled</note>
       </trans-unit>
       <trans-unit id="aad8e146ee240fc4c63b864f63531d27c6317e67" resname="ibexa.site_context.settings.location_preview.value.enabled">
@@ -1213,7 +1213,7 @@
       </trans-unit>
       <trans-unit id="0063c689485300eb7c5b0af4adb3bb70179a7adb" resname="public_access_list.brand_context.column.label">
         <source>Brand context</source>
-        <target state="translated">سياق العلامة التجارية</target>
+        <target state="translated">Brand Context</target>
         <note>key: public_access_list.brand_context.column.label</note>
       </trans-unit>
       <trans-unit id="8c3550d55418e5d69f3213b2cfb190e6306fdb59" resname="site_context.dropdown.footer.view_all">
@@ -1258,12 +1258,12 @@
       </trans-unit>
       <trans-unit id="42884ef6718a9cac89ea55575ef29f2cfe432407" resname="site_list.brand_contexts.column.label">
         <source>Brand contexts</source>
-        <target state="translated">سياقات العلامة التجارية</target>
+        <target state="translated">Brand Contexts</target>
         <note>key: site_list.brand_contexts.column.label</note>
       </trans-unit>
       <trans-unit id="8cba1828a46c79385220804d3e0aae249fed10fb" resname="site_list.brand_contexts.label">
         <source>Brand Context</source>
-        <target state="translated">سياق العلامة التجارية</target>
+        <target state="translated">Brand Context</target>
         <note>key: site_list.brand_contexts.label</note>
       </trans-unit>
       <trans-unit id="0ea999ae07d7f0b23cc3b6c734a8e9e7bdbdf1d5" resname="tab.preview.name">

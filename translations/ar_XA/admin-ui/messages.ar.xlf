@@ -303,7 +303,7 @@
       </trans-unit>
       <trans-unit id="ffb6990d5e75fe6dc86e94166b77e40a79e4e2a3" resname="ezplatform.forgot_user_password.login">
         <source>This email is connected with several accounts. Enter your login instead.</source>
-        <target state="translated">هذا البريد الإلكتروني مرتبط بعدة حسابات. أدخل اسم الدخول بدلاً منه.</target>
+        <target state="translated">هذا البريد الإلكتروني مرتبط بعدة حسابات. أدخل اسم الدخول بدلًا منه.</target>
         <note>key: ezplatform.forgot_user_password.login</note>
       </trans-unit>
       <trans-unit id="264649149b7563144f9e2c462b13477dc7441302" resname="ezplatform.registration_confirmation.header">
@@ -408,7 +408,7 @@
       </trans-unit>
       <trans-unit id="3c14f3a86f3e09277eef236d4d4cf2e7eaa77675" resname="ibexa_object_relation_list.cta.select">
         <source>Select Item</source>
-        <target state="translated">اختر عنصراً</target>
+        <target state="translated">اختر عنصرًا</target>
         <note>key: ibexa_object_relation_list.cta.select</note>
       </trans-unit>
       <trans-unit id="2f9291ba83cfdb0c55ef1c69b705a9409feb46c8" resname="ibexa_object_relation_list.delete_selected_relations">
@@ -628,7 +628,7 @@
       </trans-unit>
       <trans-unit id="bd97a738137e75de44544db1104bab3a46222791" resname="trash_asset.modal.message_body">
         <source>If you wish to delete these assets too, first make sure they are not used by other content. To check, go to the asset preview and look at its content Relations in the Relations tab.</source>
-        <target state="translated">إذا كنت ترغب في حذف هذه الموارد أيضًا، تأكد أولاً من أنها غير مستخدمة في محتوى آخر. للتحقق، انتقل إلى معاينة المورد واطلع على علاقاته في علامة التبويب العلاقات.</target>
+        <target state="translated">إذا كنت ترغب في حذف هذه الموارد أيضًا، تأكد أولًا من أنها غير مستخدمة في محتوى آخر. للتحقق، انتقل إلى معاينة المورد واطلع على علاقاته في علامة التبويب العلاقات.</target>
         <note>key: trash_asset.modal.message_body</note>
       </trans-unit>
       <trans-unit id="17c7abad79d72d771a25b064e0de38b72fc6c926" resname="trash_asset.modal.message_header">

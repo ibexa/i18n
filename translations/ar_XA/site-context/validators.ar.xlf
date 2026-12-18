@@ -8,47 +8,47 @@
     <body>
       <trans-unit id="2afc157242347bc7610d463a6bfc51e66e068ee1" resname="attribute_definition.identifier.format">
         <source>Attribute definition identifier may only contain letters, numbers, and underscores.</source>
-        <target state="translated">معرّف تعريف السمة يجب أن يحتوي فقط على أحرف وأرقام وشرطة سفلية.</target>
+        <target state="translated">يمكن أن يحتوي معرّف تعريف الخاصية فقط على أحرف وأرقام وشرطات سفلية.</target>
         <note>key: attribute_definition.identifier.format</note>
       </trans-unit>
       <trans-unit id="d095881c7e03695fac7a09a16daf47431da1588c" resname="attribute_definition.identifier.max_length">
         <source>Attribute definition identifier cannot be longer than {{ limit }} characters.</source>
-        <target state="translated">لا يمكن أن يزيد طول معرّف تعريف السمة عن {{ limit }} حرفًا.</target>
+        <target state="translated">لا يمكن أن يتجاوز معرّف تعريف الخاصية {{ limit }} حرفًا.</target>
         <note>key: attribute_definition.identifier.max_length</note>
       </trans-unit>
       <trans-unit id="2a48df707e11b330357166e439f47e71ec54fb7b" resname="attribute_definition.identifier.not_blank">
         <source>Attribute definition identifier is required.</source>
-        <target state="translated">معرّف تعريف السمة مطلوب.</target>
+        <target state="translated">معرّف تعريف الخاصية مطلوب.</target>
         <note>key: attribute_definition.identifier.not_blank</note>
       </trans-unit>
       <trans-unit id="b5a3c00f43f8d18ef58f512ad3d3bb60797f841a" resname="attribute_definition.identifier.not_unique">
         <source>Attribute definition identifier must be unique.</source>
-        <target state="translated">يجب أن يكون معرّف تعريف السمة فريدًا.</target>
+        <target state="translated">يجب أن يكون معرّف تعريف الخاصية فريدًا.</target>
         <note>key: attribute_definition.identifier.not_unique</note>
       </trans-unit>
       <trans-unit id="62d596ea68735ea7a0c1c216c69054bdd8491876" resname="attribute_definition.options.invalid">
         <source>Attribute definition options are invalid.</source>
-        <target state="translated">خيارات تعريف السمة غير صالحة.</target>
+        <target state="translated">خيارات تعريف الخاصية غير صالحة.</target>
         <note>key: attribute_definition.options.invalid</note>
       </trans-unit>
       <trans-unit id="468fdcbc5a98b637259ab5aee3ac20158991712c" resname="attribute_group.identifier.format">
         <source>Attribute group identifier may only contain letters, numbers, and underscores.</source>
-        <target state="translated">معرّف مجموعة من السمات يجب أن يحتوي فقط على أحرف وأرقام وشرطة سفلية.</target>
+        <target state="translated">يمكن أن يحتوي معرّف مجموعة الخصائص فقط على أحرف وأرقام وشرطات سفلية.</target>
         <note>key: attribute_group.identifier.format</note>
       </trans-unit>
       <trans-unit id="385a228b438e87e02f4e809b833859bce8b80bcf" resname="attribute_group.identifier.max_length">
         <source>Attribute group identifier cannot be longer than {{ limit }} characters.</source>
-        <target state="translated">لا يمكن أن يزيد طول معرّف مجموعة من السمات عن {{ limit }} حرفًا.</target>
+        <target state="translated">لا يمكن أن يتجاوز معرّف مجموعة الخصائص {{ limit }} حرفًا.</target>
         <note>key: attribute_group.identifier.max_length</note>
       </trans-unit>
       <trans-unit id="75a4d814b02cffecb4e179f3d29f42321ae9f431" resname="attribute_group.identifier.not_blank">
         <source>Attribute group identifier is required.</source>
-        <target state="translated">معرّف مجموعة من السمات مطلوب.</target>
+        <target state="translated">معرّف مجموعة الخصائص مطلوب.</target>
         <note>key: attribute_group.identifier.not_blank</note>
       </trans-unit>
       <trans-unit id="13781d89ccae44c7eb6f9eb256d121cb8a181203" resname="attribute_group.identifier.not_unique">
         <source>Attribute group identifier must be unique.</source>
-        <target state="translated">يجب أن يكون معرّف مجموعة من السمات فريدًا.</target>
+        <target state="translated">يجب أن يكون معرّف مجموعة الخصائص فريدًا.</target>
         <note>key: attribute_group.identifier.not_unique</note>
       </trans-unit>
       <trans-unit id="d70d8c4852212dcc498e9bfd286d1d7dbfe8358b" resname="brand_context.identifier.not_unique">
@@ -58,7 +58,7 @@
       </trans-unit>
       <trans-unit id="3c3e6e3c231f70b7a078f748765468141dd982eb" resname="ibexa.brand_context.assignment.site_access.conflict">
         <source>SiteAccess "%site_access%" is already assigned to Brand Context ID %context_id%.</source>
-        <target state="translated">SiteAccess "%site_access%" تم تعيينه بالفعل إلى معرف Brand Context %context_id%.</target>
+        <target state="translated">SiteAccess "%site_access%" تم تعيينه بالفعل إلى معرّف Brand Context %context_id%.</target>
         <note>key: ibexa.brand_context.assignment.site_access.conflict</note>
       </trans-unit>
       <trans-unit id="aa1fa79faaab210264e1b886d9f35040d65e8e5d" resname="ibexa.brand_context.assignment.site_access.not_assignable">
@@ -73,17 +73,17 @@
       </trans-unit>
       <trans-unit id="b72095704c0c5f9034570b99c1b52a683e27452f" resname="ibexa.brand_context.assignment.tree_root.mismatched">
         <source>All assigned SiteAccesses must use the same content tree root location ID.</source>
-        <target state="translated">يجب أن تستخدم جميع SiteAccesses المعيّنة نفس معرف موقع جذر شجرة المحتوى.</target>
+        <target state="translated">يجب أن تستخدم جميع SiteAccesses المعيّنة نفس معرّف موقع جذر شجرة المحتوى.</target>
         <note>key: ibexa.brand_context.assignment.tree_root.mismatched</note>
       </trans-unit>
       <trans-unit id="294ab92df61a7fd7f7edda6c2795a06b2b078168" resname="ibexa.brand_context.attribute.required">
         <source>Required Brand Context attribute "%identifier%" is missing.</source>
-        <target state="translated">سمة Brand Context المطلوبة "%identifier%" مفقودة.</target>
+        <target state="translated">خاصية Brand Context المطلوبة "%identifier%" مفقودة.</target>
         <note>key: ibexa.brand_context.attribute.required</note>
       </trans-unit>
       <trans-unit id="e72074a80f39be28dfbd32c0a8188eca4535e3c6" resname="ibexa.brand_context.attribute_definition.type_identifier.invalid">
         <source>Unknown Brand Context attribute type identifier "%identifier%".</source>
-        <target state="translated">معرّف نوع سمة Brand Context غير معروف "%identifier%".</target>
+        <target state="translated">معرّف نوع خاصية Brand Context غير معروف "%identifier%".</target>
         <note>key: ibexa.brand_context.attribute_definition.type_identifier.invalid</note>
       </trans-unit>
       <trans-unit id="ea01fa98ac09cedc23a0cc1347fbe10103ecbed5" resname="ibexa.brand_context.attribute_type.content_id.invalid">
@@ -153,7 +153,7 @@
       </trans-unit>
       <trans-unit id="13231c5b1b664ed783972b8fefc7d852d2c9cddd" resname="ibexa.brand_context.name.max_length">
         <source>Brand Context name cannot be longer than {{ limit }} characters.</source>
-        <target state="needs-translation">Brand Context name cannot be longer than {{ limit }} characters.</target>
+        <target state="translated">لا يمكن أن يزيد طول اسم Brand Context عن {{ limit }} حرفًا.</target>
         <note>key: ibexa.brand_context.name.max_length</note>
       </trans-unit>
       <trans-unit id="415c1718d08c91f84bd690e706c959a71702d1ea" resname="ibexa.brand_context.name.not_blank">

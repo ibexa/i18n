@@ -23,7 +23,7 @@
       </trans-unit>
       <trans-unit id="583522bb071ce23484b1c524ff17260f52641df5" resname="webhooks.deliveries.auto_disabled.title">
         <source>Webhook automatically disabled</source>
-        <target state="translated">تم تعطيل التنبيه تلقائيًا</target>
+        <target state="translated">تم تعطيل Webhook تلقائيًا</target>
         <note>key: webhooks.deliveries.auto_disabled.title</note>
       </trans-unit>
       <trans-unit id="c291791e545cb2b01c210c93c2da366cd6121a3c" resname="webhooks.deliveries.breadcrumb">
@@ -43,7 +43,7 @@
       </trans-unit>
       <trans-unit id="9da41b9647a06b054b75f4427507998f9ce966c2" resname="webhooks.deliveries.edit_webhook">
         <source>Edit webhook</source>
-        <target state="translated">تحرير التنبيه</target>
+        <target state="translated">تحرير Webhook</target>
         <note>key: webhooks.deliveries.edit_webhook</note>
       </trans-unit>
       <trans-unit id="8c0e6db8dac7906898dd3cbe45577c001471f4de" resname="webhooks.deliveries.empty">
@@ -153,12 +153,12 @@
       </trans-unit>
       <trans-unit id="c7caf50a6644e57c0c0bfd5ff1b4a66d39334c10" resname="webhooks.edit.action.create">
         <source>Creating Webhook</source>
-        <target state="translated">إنشاء تنبيه</target>
+        <target state="translated">إنشاء Webhook</target>
         <note>key: webhooks.edit.action.create</note>
       </trans-unit>
       <trans-unit id="198c5ef1ff4c48a10f7df18493a945cc0c822193" resname="webhooks.edit.action.edit">
         <source>Editing Webhook</source>
-        <target state="translated">تحرير التنبيه</target>
+        <target state="translated">تحرير Webhook</target>
         <note>key: webhooks.edit.action.edit</note>
       </trans-unit>
       <trans-unit id="d3e27f3ad596dd2178348ea9a5a7021660ec87a9" resname="webhooks.edit.cancel">
@@ -238,12 +238,12 @@
       </trans-unit>
       <trans-unit id="dfcea0c4bf300c36c9125462ad0f8c473adde8b0" resname="webhooks.edit.title.create">
         <source>Create webhook</source>
-        <target state="translated">إنشاء تنبيه</target>
+        <target state="translated">إنشاء Webhook</target>
         <note>key: webhooks.edit.title.create</note>
       </trans-unit>
       <trans-unit id="8c5cdc8817ae4770070c02277ce2bec1ae5daf05" resname="webhooks.form.create.success">
         <source>Webhook '%name%' created.</source>
-        <target state="translated">تم إنشاء التنبيه '%name%'.</target>
+        <target state="translated">تم إنشاء Webhook '%name%'.</target>
         <note>key: webhooks.form.create.success</note>
       </trans-unit>
       <trans-unit id="2f98268e103ce7c3fcb9fdb32d1ef8196e72de2c" resname="webhooks.form.enabled">
@@ -293,7 +293,7 @@
       </trans-unit>
       <trans-unit id="f95be98422100fe8a2049e2d5af1707b3a7e6885" resname="webhooks.form.update.success">
         <source>Webhook '%name%' updated.</source>
-        <target state="translated">تم تحديث التنبيه '%name%'.</target>
+        <target state="translated">تم تحديث Webhook '%name%'.</target>
         <note>key: webhooks.form.update.success</note>
       </trans-unit>
       <trans-unit id="9b64ed8536a2f06de1f5cd855c2a5c2361ae31e9" resname="webhooks.form.url">
@@ -318,12 +318,12 @@
       </trans-unit>
       <trans-unit id="6b73e928be501ff69f5311d4599c579b41709d5a" resname="webhooks.list.delete.confirm">
         <source>Remove webhook "%name%"? This cannot be undone.</source>
-        <target state="translated">هل تريد إزالة التنبيه "%name%"؟ لا يمكن التراجع عن هذا الإجراء.</target>
+        <target state="translated">هل تريد إزالة Webhook "%name%"؟ لا يمكن التراجع عن هذا الإجراء.</target>
         <note>key: webhooks.list.delete.confirm</note>
       </trans-unit>
       <trans-unit id="78894afcdc2cfa2fb7cb715eac71a59122bfa02c" resname="webhooks.list.delete.success">
         <source>Webhook '%name%' removed.</source>
-        <target state="translated">تمت إزالة التنبيه '%name%'.</target>
+        <target state="translated">تمت إزالة Webhook '%name%'.</target>
         <note>key: webhooks.list.delete.success</note>
       </trans-unit>
       <trans-unit id="f207665cf9aec2fbb0c0c2e6f13c6d86de3b4a07" resname="webhooks.list.deliveries">
@@ -338,12 +338,12 @@
       </trans-unit>
       <trans-unit id="80a6941184f90b8e7c46a4f096dba41b4209839f" resname="webhooks.list.disable.success">
         <source>Webhook '%name%' disabled.</source>
-        <target state="translated">تم تعطيل التنبيه '%name%'.</target>
+        <target state="translated">تم تعطيل Webhook '%name%'.</target>
         <note>key: webhooks.list.disable.success</note>
       </trans-unit>
       <trans-unit id="8e5cce148908e699721d8ae50ce9d5bbbb97ffde" resname="webhooks.list.disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: webhooks.list.disabled</note>
       </trans-unit>
       <trans-unit id="b874d2f69ba524ef0c9fb1a0d4b784ac6aefeae2" resname="webhooks.list.edit">
@@ -353,7 +353,7 @@
       </trans-unit>
       <trans-unit id="a7e7404c142e9e84e09b59e179b9826f62c91322" resname="webhooks.list.empty">
         <source>No webhooks configured.</source>
-        <target state="translated">لم يتم تكوين أي تنبيهات.</target>
+        <target state="translated">لم يتم تكوين أي Webhook.</target>
         <note>key: webhooks.list.empty</note>
       </trans-unit>
       <trans-unit id="489ccb7370e96e70fb239ef7311610ded98254bf" resname="webhooks.list.enable">
@@ -363,7 +363,7 @@
       </trans-unit>
       <trans-unit id="1acb8695b9ed7d77d22176ac78b9786bb259542f" resname="webhooks.list.enable.success">
         <source>Webhook '%name%' enabled.</source>
-        <target state="translated">تم تفعيل التنبيه '%name%'.</target>
+        <target state="translated">تم تفعيل Webhook '%name%'.</target>
         <note>key: webhooks.list.enable.success</note>
       </trans-unit>
       <trans-unit id="069b898116479678b9515261adc9c2e20c8f174a" resname="webhooks.list.enabled">
@@ -383,7 +383,7 @@
       </trans-unit>
       <trans-unit id="8ecf40f5348e8e23e460d4c3c73bb7e7075811a9" resname="webhooks.list.last_status_disabled">
         <source>Disabled</source>
-        <target state="translated">معطلة</target>
+        <target state="translated">معطل</target>
         <note>key: webhooks.list.last_status_disabled</note>
       </trans-unit>
       <trans-unit id="a11d77f1652f9bc062b11668483ff0a74fee7ef6" resname="webhooks.list.name">
@@ -418,7 +418,7 @@
       </trans-unit>
       <trans-unit id="9e5ed08771e090657d402dd055b8b3a462062fd8" resname="webhooks.list.title">
         <source>Webhooks</source>
-        <target state="translated">التنبيهات</target>
+        <target state="translated">Webhooks</target>
         <note>key: webhooks.list.title</note>
       </trans-unit>
       <trans-unit id="45dd48eba0d1cd216109d47d786cf6983de455a8" resname="webhooks.list.url">
@@ -433,12 +433,12 @@
       </trans-unit>
       <trans-unit id="5b43cfc05227cc33257cbe5537f2db530e7d634c" resname="webhooks.notification.auto_disabled.label">
         <source>Webhook automatically disabled</source>
-        <target state="translated">تم تعطيل التنبيه تلقائيًا</target>
+        <target state="translated">تم تعطيل Webhook تلقائيًا</target>
         <note>key: webhooks.notification.auto_disabled.label</note>
       </trans-unit>
       <trans-unit id="1adce66b90b95852baeb17ea98f07b3a0e80cbd5" resname="webhooks.notification.auto_disabled.message">
         <source>Webhook "%name%" was disabled automatically after repeated delivery failures.</source>
-        <target state="translated">تم تعطيل التنبيه "%name%" تلقائيًا بعد تكرار فشل عمليات التسليم.</target>
+        <target state="translated">تم تعطيل Webhook "%name%" تلقائيًا بعد تكرار فشل عمليات التسليم.</target>
         <note>key: webhooks.notification.auto_disabled.message</note>
       </trans-unit>
       <trans-unit id="a3f538cf2f275af371c81c52d3311d48fcca6626" resname="webhooks.notification.auto_disabled.type">
