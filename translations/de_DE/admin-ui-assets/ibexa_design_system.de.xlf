@@ -59,7 +59,7 @@
       </trans-unit>
       <trans-unit id="content_edit.autosave.status_saved.message.full" resname="content_edit.autosave.status_saved.message.full">
         <source>Autosave is on, draft saved %time%</source>
-        <target state="translated">Die automatische Speicherfunktion ist eingeschaltet, der Entwurf wird gespeichert %time%</target>
+        <target state="translated">Die automatische Speicherfunktion ist eingeschaltet, der Entwurf wurde gespeichert %time%</target>
       </trans-unit>
       <trans-unit id="content_edit.autosave.status_error.message" resname="content_edit.autosave.status_error.message">
         <source>Saving error</source>

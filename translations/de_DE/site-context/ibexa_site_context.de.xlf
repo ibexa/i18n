@@ -348,7 +348,7 @@
       </trans-unit>
       <trans-unit id="913883724dbe03be8eef061aa6f39604ba50fdd8" resname="attribute_definition.translation.base_language">
         <source>Base translation</source>
-        <target state="translated">Basistranslation</target>
+        <target state="translated">Basisübersetzung</target>
         <note>key: attribute_definition.translation.base_language</note>
       </trans-unit>
       <trans-unit id="a7d492fc9e04aeacd5946a558480ad6649c060c3" resname="attribute_definition.translation.base_language.none">
@@ -563,7 +563,7 @@
       </trans-unit>
       <trans-unit id="2dab3eaf2ae1cdca836203f5ec4e8875648c9835" resname="attribute_group.translation.base_language">
         <source>Base translation</source>
-        <target state="translated">Basistranslation</target>
+        <target state="translated">Basisübersetzung</target>
         <note>key: attribute_group.translation.base_language</note>
       </trans-unit>
       <trans-unit id="ddbf06c23bf61612f4f71546fa47a55571950e46" resname="attribute_group.translation.base_language.none">
@@ -983,7 +983,7 @@
       </trans-unit>
       <trans-unit id="8e890c7fe23b3761ceb2c83d91d83559c36d9c33" resname="brand_context.translation.base_language">
         <source>Base translation</source>
-        <target state="translated">Basistranslation</target>
+        <target state="translated">Basisübersetzung</target>
         <note>key: brand_context.translation.base_language</note>
       </trans-unit>
       <trans-unit id="a619685b6b4b2e43eacc953243cf2c185afe5e00" resname="brand_context.translation.base_language.none">
@@ -1033,12 +1033,12 @@
       </trans-unit>
       <trans-unit id="b7125c6a5a04ebf49a3108feedb3d14b62009f34" resname="brand_context.view.ai_group.banner">
         <source>Provide brand AI context to get accurate and tailored responses that reflect your company identity. AI settings specified for selected brand context will have an impact on AI generated content.</source>
-        <target state="translated">Geben Sie den Marken-AI-Kontext an, um genaue und maßgeschneiderte Antworten zu erhalten, die Ihre Unternehmensidentität widerspiegeln. Die für den ausgewählten Markenkontext festgelegten AI-Einstellungen wirken sich auf AI-generierte Inhalte aus.</target>
+        <target state="translated">Geben Sie den Marken-KI-Kontext an, um genaue und maßgeschneiderte Antworten zu erhalten, die Ihre Unternehmensidentität widerspiegeln. Die für den ausgewählten Markenkontext festgelegten KI-Einstellungen wirken sich auf KI-generierte Inhalte aus.</target>
         <note>key: brand_context.view.ai_group.banner</note>
       </trans-unit>
       <trans-unit id="b966cc6ac088d5298284231a1a5233041a79c4f0" resname="brand_context.view.ai_ready">
         <source>AI ready %percent%%</source>
-        <target state="translated">AI bereit %percent%%</target>
+        <target state="translated">KI bereit %percent%%</target>
         <note>key: brand_context.view.ai_ready</note>
       </trans-unit>
       <trans-unit id="981704821284e03d2fda5f1b204424954828e41b" resname="brand_context.view.assignments.empty">
@@ -1113,7 +1113,7 @@
       </trans-unit>
       <trans-unit id="c803e67048605130210d246dc3537442c405c775" resname="change_sa.dropdown.selected_item.all_label">
         <source>Context: All</source>
-        <target state="translated">Kontext: Gesamter Kontext</target>
+        <target state="translated">Kontext: Alle</target>
         <note>key: change_sa.dropdown.selected_item.all_label</note>
       </trans-unit>
       <trans-unit id="0224bbc48522e8bf2474730a78b4b58fafd1b896" resname="change_sa.dropdown.selected_item.label">
@@ -1123,7 +1123,7 @@
       </trans-unit>
       <trans-unit id="e05542769dac35ab0add5f686684580658fb53a5" resname="content_form.brand_context_alert.description">
         <source>AI settings specified for selected brand context will have an impact on AI generated content.</source>
-        <target state="translated">Die für den ausgewählten Markenkontext festgelegten AI-Einstellungen wirken sich auf AI-generierte Inhalte aus.</target>
+        <target state="translated">Die für den ausgewählten Markenkontext festgelegten KI-Einstellungen wirken sich auf KI-generierte Inhalte aus.</target>
         <note>key: content_form.brand_context_alert.description</note>
       </trans-unit>
       <trans-unit id="6ad28a43a3fc3b5ea84c71b29ae15d96d2a208ae" resname="content_form.brand_context_alert.title">
@@ -1133,7 +1133,7 @@
       </trans-unit>
       <trans-unit id="3c540f1c2d22fe75f7774acfdf8be7dd19fae414" resname="content_form.no_brand_context_alert.description">
         <source>If you want to work with AI assistant in brand context, choose brand context.</source>
-        <target state="translated">Wenn Sie mit dem AI-Assistenten im Markenkontext arbeiten möchten, wählen Sie einen Markenkontext.</target>
+        <target state="translated">Wenn Sie mit dem KI-Assistenten im Markenkontext arbeiten möchten, wählen Sie einen Markenkontext.</target>
         <note>key: content_form.no_brand_context_alert.description</note>
       </trans-unit>
       <trans-unit id="db99ebfdbb8d493db4045407a0be719e350992d0" resname="content_form.no_brand_context_alert.title">
@@ -1143,7 +1143,7 @@
       </trans-unit>
       <trans-unit id="825866277bd1e40048909a41576fc1c29a1132d4" resname="content_form.site_context_alert.description">
         <source>This site context has no brand context assigned, so no brand context settings will be applied to AI generated content.</source>
-        <target state="translated">Für diesen Site-Kontext ist kein Markenkontext zugewiesen, daher werden keine Markenkontext-Einstellungen auf AI-generierte Inhalte angewendet.</target>
+        <target state="translated">Für diesen Site-Kontext ist kein Markenkontext zugewiesen, daher werden keine Markenkontext-Einstellungen auf KI-generierte Inhalte angewendet.</target>
         <note>key: content_form.site_context_alert.description</note>
       </trans-unit>
       <trans-unit id="f7acc541d696f07a8720db262a67fb8719a58029" resname="content_form.site_context_alert.title">

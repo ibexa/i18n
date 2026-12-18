@@ -118,7 +118,7 @@
       </trans-unit>
       <trans-unit id="948f53888b5bcd21b19362882e9f8f3eb3d651f0" resname="analytics.language_coverage.column.actions">
         <source>Actions</source>
-        <target state="translated">Maßnahmen</target>
+        <target state="translated">Aktionen</target>
         <note>key: analytics.language_coverage.column.actions</note>
       </trans-unit>
       <trans-unit id="b6d713b7a794fdaa871ad33f0f2f73266ddc0c93" resname="analytics.language_coverage.column.items">
@@ -663,7 +663,7 @@
       </trans-unit>
       <trans-unit id="0070eacea9a03d2145f0885d199cc1fdd0026b92" resname="bulk_translation.breadcrumb.hub">
         <source>Translations Hub</source>
-        <target state="translated">Übersetzungen Hub</target>
+        <target state="translated">Übersetzungs-Hub</target>
         <note>key: bulk_translation.breadcrumb.hub</note>
       </trans-unit>
       <trans-unit id="435feff149d13df8b8c5d99e7add4f64cda0bc4e" resname="bulk_translation.creator.deleted_user">
@@ -778,22 +778,22 @@
       </trans-unit>
       <trans-unit id="452096730a586f21bece0147b8de598d7539bb24" resname="bulk_translation.history.delete.modal.message.finished">
         <source>The job will be removed together with all the drafts it created. Published translations stay as they are.</source>
-        <target state="translated">Der Auftrag wird zusammen mit allen von ihm erstellten Entwürfen entfernt. Veröffentlicht Übersetzungen bleiben erhalten.</target>
+        <target state="translated">Der Auftrag wird zusammen mit allen von ihm erstellten Entwürfen entfernt. Veröffentlichte Übersetzungen bleiben erhalten.</target>
         <note>key: bulk_translation.history.delete.modal.message.finished</note>
       </trans-unit>
       <trans-unit id="6c3ef51e8382b271097928b8770ee73cf06974f9" resname="bulk_translation.history.delete.modal.message.finished_drafts_choice">
         <source>The job will be removed. Published translations stay as they are.</source>
-        <target state="translated">Der Auftrag wird entfernt. Veröffentlicht Übersetzungen bleiben erhalten.</target>
+        <target state="translated">Der Auftrag wird entfernt. Veröffentlichte Übersetzungen bleiben erhalten.</target>
         <note>key: bulk_translation.history.delete.modal.message.finished_drafts_choice</note>
       </trans-unit>
       <trans-unit id="a377dc0a9782543ac9d15c95e105220871791e9a" resname="bulk_translation.history.delete.modal.message.running">
         <source>The job will be stopped and removed together with all the drafts it created. Published translations stay as they are.</source>
-        <target state="translated">Der Auftrag wird gestoppt und zusammen mit allen von ihm erstellten Entwürfen entfernt. Veröffentlicht Übersetzungen bleiben erhalten.</target>
+        <target state="translated">Der Auftrag wird gestoppt und zusammen mit allen von ihm erstellten Entwürfen entfernt. Veröffentlichte Übersetzungen bleiben erhalten.</target>
         <note>key: bulk_translation.history.delete.modal.message.running</note>
       </trans-unit>
       <trans-unit id="2455f6c8904ddf2a175c5b466ae3bc1ddbab2d88" resname="bulk_translation.history.delete.modal.message.running_drafts_choice">
         <source>The job will be stopped and removed. Published translations stay as they are.</source>
-        <target state="translated">Der Auftrag wird gestoppt und entfernt. Veröffentlicht Übersetzungen bleiben erhalten.</target>
+        <target state="translated">Der Auftrag wird gestoppt und entfernt. Veröffentlichte Übersetzungen bleiben erhalten.</target>
         <note>key: bulk_translation.history.delete.modal.message.running_drafts_choice</note>
       </trans-unit>
       <trans-unit id="d07e2a240865eb815d8f9ae844d5fdf2dff9a9d2" resname="bulk_translation.history.delete.modal.partially_created">
@@ -953,7 +953,7 @@
       </trans-unit>
       <trans-unit id="5abb093a8ab96989c1c1dfe60c106d6b5f3af130" resname="bulk_translation.history.job_items.table.column.actions">
         <source>Actions</source>
-        <target state="translated">Maßnahmen</target>
+        <target state="translated">Aktionen</target>
         <note>key: bulk_translation.history.job_items.table.column.actions</note>
       </trans-unit>
       <trans-unit id="adbf785e052ae90a51ee9c204a4c392c5f4dc100" resname="bulk_translation.history.job_items.table.column.creator">
@@ -1278,7 +1278,7 @@
       </trans-unit>
       <trans-unit id="850e881ec4269f3788a680e4c832ea76ebdd1c40" resname="bulk_translation.notification.job_removed.content_with_published_kept">
         <source>The job %job% was removed. Published translations were kept.</source>
-        <target state="translated">Der Auftrag %job% wurde entfernt. Veröffentliche Übersetzungen wurden behalten.</target>
+        <target state="translated">Der Auftrag %job% wurde entfernt. Veröffentlichte Übersetzungen wurden behalten.</target>
         <note>key: bulk_translation.notification.job_removed.content_with_published_kept</note>
       </trans-unit>
       <trans-unit id="376d5671c6f6711860b834bc87360fd1a57007b0" resname="bulk_translation.notification.job_removed.content_with_remaining">
@@ -1768,7 +1768,7 @@
       </trans-unit>
       <trans-unit id="21598d902f05f51ff15cf95c4dc251cea944f52f" resname="side_by_side.draft_creation.reason.nothing_to_translate">
         <source>There is no text to translate in the selected source language.</source>
-        <target state="translated">Im gewählten Ausgangssprache gibt es keinen zu übersetzenden Text.</target>
+        <target state="translated">In der gewählten Ausgangssprache gibt es keinen zu übersetzenden Text.</target>
         <note>key: side_by_side.draft_creation.reason.nothing_to_translate</note>
       </trans-unit>
       <trans-unit id="034ac73d7f7f9720657115fed0a3849c60b675aa" resname="side_by_side.draft_creation.reason.permission_denied">
