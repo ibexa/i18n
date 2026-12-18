@@ -83,7 +83,7 @@
       </trans-unit>
       <trans-unit id="dc44f05d8dba6efbc88a0ff6a6969ec8b7006468" resname="analytics.jobs_translation.jobs_count">
         <source>%count% job|%count% jobs</source>
-        <target state="translated">%count% tarea|%count% tareas</target>
+        <target state="translated">%count% trabajo|%count% trabajos</target>
         <note>key: analytics.jobs_translation.jobs_count</note>
       </trans-unit>
       <trans-unit id="92a4d5dd40f1b82867cece49c9856b047dbb84a3" resname="analytics.jobs_translation.percentage">
@@ -93,7 +93,7 @@
       </trans-unit>
       <trans-unit id="ce269eb61de85f9e4a773a3572be15648e5f218f" resname="analytics.jobs_translation.title">
         <source>Jobs translation</source>
-        <target state="translated">Traducción de tareas</target>
+        <target state="translated">Traducción de trabajos</target>
         <note>key: analytics.jobs_translation.title</note>
       </trans-unit>
       <trans-unit id="c0236a015549e820e83d3699ba488fc4184c126d" resname="analytics.jobs_translation.total">
@@ -168,7 +168,7 @@
       </trans-unit>
       <trans-unit id="b3fc6bddd7065c66c1162fb3060848e440cdc4f2" resname="analytics.latest_jobs.column.job">
         <source>Translation job</source>
-        <target state="translated">Tarea de traducción</target>
+        <target state="translated">Trabajo de traducción</target>
         <note>key: analytics.latest_jobs.column.job</note>
       </trans-unit>
       <trans-unit id="9ecd4243e9911a7546d3e686aa686a7602f39e38" resname="analytics.latest_jobs.column.status">
@@ -178,12 +178,12 @@
       </trans-unit>
       <trans-unit id="47ef3d009638e0e58e288afe189467095180fc15" resname="analytics.latest_jobs.empty">
         <source>No recent translation jobs available yet</source>
-        <target state="translated">Aún no hay tareas de traducción recientes disponibles</target>
+        <target state="translated">Aún no hay trabajos de traducción recientes disponibles</target>
         <note>key: analytics.latest_jobs.empty</note>
       </trans-unit>
       <trans-unit id="2ff9cee828d10c1b0f93d7ec217d1fa242197671" resname="analytics.latest_jobs.empty_filtered">
         <source>No translation jobs for the selected languages.</source>
-        <target state="translated">No hay tareas de traducción para los idiomas seleccionados.</target>
+        <target state="translated">No hay trabajos de traducción para los idiomas seleccionados.</target>
         <note>key: analytics.latest_jobs.empty_filtered</note>
       </trans-unit>
       <trans-unit id="f7dbca2e6f9d56cc46ab881f1a75df82a06359ed" resname="analytics.latest_jobs.job_title">
@@ -358,12 +358,12 @@
       </trans-unit>
       <trans-unit id="0990dd5eb51a155d3d9ce8112d1ba4799b6fcd3d" resname="analytics.translation_overview.jobs_in_progress.description">
         <source>Translation jobs currently running</source>
-        <target state="translated">Tareas de traducción en curso</target>
+        <target state="translated">Trabajos de traducción en curso</target>
         <note>key: analytics.translation_overview.jobs_in_progress.description</note>
       </trans-unit>
       <trans-unit id="e90c4d4c8b724303668444e6dbec00f7d631f942" resname="analytics.translation_overview.jobs_in_progress.empty">
         <source>There aren't any jobs running right now</source>
-        <target state="translated">Ahora mismo no hay tareas en curso</target>
+        <target state="translated">Ahora mismo no hay trabajos en curso</target>
         <note>key: analytics.translation_overview.jobs_in_progress.empty</note>
       </trans-unit>
       <trans-unit id="58415d9ac31f00782540673e28bb303d0920e9ad" resname="analytics.translation_overview.jobs_in_progress.label">
@@ -373,7 +373,7 @@
       </trans-unit>
       <trans-unit id="e51ee2a1a0e50516c81b7b22562fc8c181d7d221" resname="analytics.translation_overview.jobs_in_progress.link">
         <source>View jobs</source>
-        <target state="translated">Ver tareas</target>
+        <target state="translated">Ver trabajos</target>
         <note>key: analytics.translation_overview.jobs_in_progress.link</note>
       </trans-unit>
       <trans-unit id="9c92af9a7694645d7a21195385c7d3fca98933e6" resname="analytics.translation_overview.outdated.description">
@@ -1548,7 +1548,7 @@
       </trans-unit>
       <trans-unit id="71e48cae9fb68875ab15d68dd9c50fae077ab0c5" resname="dashboard.block.translation_overview.title">
         <source>Translation overview</source>
-        <target state="translated">Resumen de traducción</target>
+        <target state="translated">Resumen de traducciones</target>
         <note>key: dashboard.block.translation_overview.title</note>
       </trans-unit>
       <trans-unit id="bb931a851731b35b4b9ce6f0a97669acaede0be0" resname="dashboard.block.translation_provider_statistics.title">
