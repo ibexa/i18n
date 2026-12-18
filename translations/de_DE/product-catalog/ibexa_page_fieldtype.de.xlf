@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="2e3f6b083e3257884fc1bbbc893f2682f73651b8" resname="ibexa.product_catalog.fieldtype_page.block.catalog.name">
+        <source>Product catalog</source>
+        <target state="translated">Produktkatalog</target>
+        <note>key: ibexa.product_catalog.fieldtype_page.block.catalog.name</note>
+      </trans-unit>
+      <trans-unit id="2a135cd5f028321c9b3c56f4cf940469e64d7f89" resname="ibexa.product_catalog.fieldtype_page.block.product_collection.tooltip">
+        <source>Hand-picked products</source>
+        <target state="translated">Ausgewählte Produkte</target>
+        <note>key: ibexa.product_catalog.fieldtype_page.block.product_collection.tooltip</note>
+      </trans-unit>
+      <trans-unit id="e4be2086760c88b759e102c2243a48f4fd837462" resname="ibexa.product_catalog.fieldtype_page.block.product_embed.tooltip">
+        <source>One product</source>
+        <target state="translated">Ein Produkt</target>
+        <note>key: ibexa.product_catalog.fieldtype_page.block.product_embed.tooltip</note>
+      </trans-unit>
+      <trans-unit id="ec0183687a0af264154b05a0e02c35339ab62aeb" resname="ibexa.product_catalog.fieldtype_page.block_category.products">
+        <source>Products</source>
+        <target state="translated">Produkte</target>
+        <note>key: ibexa.product_catalog.fieldtype_page.block_category.products</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -63,7 +63,7 @@
       </trans-unit>
       <trans-unit id="1141888f8212e6140ea4bac1a5fba11c02e94d13" resname="dashboard.table.relation.unauthorized">
         <source>You do not have the '%function%' '%module%' permission for content ID: %contentId%</source>
-        <target state="translated">ليس لديك إذن '%function%' '%module%' لعنصر المحتوى ذي المعرف: %contentId%</target>
+        <target state="translated">ليس لديك إذن '%function%' '%module%' لعنصر المحتوى ذي المعرّف: %contentId%</target>
         <note>key: dashboard.table.relation.unauthorized</note>
       </trans-unit>
       <trans-unit id="833bd91b4779ab4c463ae659e839438a3d6231ea" resname="edit.languages.discard">
@@ -87,13 +87,13 @@
         <note>key: instant.filter.languages.select_language.desc</note>
       </trans-unit>
       <trans-unit id="eeb49235f0e3b40e651725430b85a2885174bd2b" resname="location.bookmark.add">
-        <source>Add to bookmarks</source>
-        <target state="translated">إضافة إلى العلامات المرجعية</target>
+        <source>Add to favourites</source>
+        <target state="translated">إضافة إلى المفضلة</target>
         <note>key: location.bookmark.add</note>
       </trans-unit>
       <trans-unit id="0b2f22acb619fcc5672a7dd0ccf2a39316a07274" resname="location.bookmark.remove">
-        <source>Remove from bookmarks</source>
-        <target state="translated">إزالة من العلامات المرجعية</target>
+        <source>Remove from favourites</source>
+        <target state="translated">إزالة من المفضلة</target>
         <note>key: location.bookmark.remove</note>
       </trans-unit>
       <trans-unit id="0ac5837ba570c72c15eae58ab98735697a790528" resname="modal.email_address">

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="es-ES" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="5cbeb355a52b120dcee67456cdb125cf8ada0d0c" resname="role.policy.webhook">
+        <source>Webhook</source>
+        <target state="translated">Webhook</target>
+        <note>key: role.policy.webhook</note>
+      </trans-unit>
+      <trans-unit id="beaec49f326753a3b2b22ac2927f5eebfa5d3926" resname="role.policy.webhook.all_functions">
+        <source>Webhook / All functions</source>
+        <target state="translated">Webhook / Todas las funciones</target>
+        <note>key: role.policy.webhook.all_functions</note>
+      </trans-unit>
+      <trans-unit id="299a7d2f19cca25263e8dc111433849cde6aa943" resname="role.policy.webhook.create">
+        <source>Webhook / Create</source>
+        <target state="translated">Webhook / Crear</target>
+        <note>key: role.policy.webhook.create</note>
+      </trans-unit>
+      <trans-unit id="623a47c948c83ae83276d9bc75ef79b197adb224" resname="role.policy.webhook.delete">
+        <source>Webhook / Delete</source>
+        <target state="translated">Webhook / Eliminar</target>
+        <note>key: role.policy.webhook.delete</note>
+      </trans-unit>
+      <trans-unit id="b9aa660c6189357adfd748c33732ac5326498cfb" resname="role.policy.webhook.read">
+        <source>Webhook / Read</source>
+        <target state="translated">Webhook / Leer</target>
+        <note>key: role.policy.webhook.read</note>
+      </trans-unit>
+      <trans-unit id="f8c004a07b5ccb9ac53186d53b09627e1a0a67d3" resname="role.policy.webhook.test">
+        <source>Webhook / Test</source>
+        <target state="translated">Webhook / Probar</target>
+        <note>key: role.policy.webhook.test</note>
+      </trans-unit>
+      <trans-unit id="83e5ddec3a3ca35896b330fcb267b90530d119f3" resname="role.policy.webhook.update">
+        <source>Webhook / Update</source>
+        <target state="translated">Webhook / Actualizar</target>
+        <note>key: role.policy.webhook.update</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -161,6 +161,16 @@
         <target state="translated">مسودات للمراجعة</target>
         <note>key: tab.name.my_drafts_under_review</note>
       </trans-unit>
+      <trans-unit id="49ad0fe004b069ca649df14af87ee7c9def08c48" resname="transition.apply.not_allowed">
+        <source>'%transition%' is not available in the '%stage%' stage.</source>
+        <target state="translated">الانتقال "%transition%" غير متاح في مرحلة "%stage%".</target>
+        <note>key: transition.apply.not_allowed</note>
+      </trans-unit>
+      <trans-unit id="6c865258d26be1b0f1aeb9eca9f21bf4bf1bc286" resname="transition.apply.success">
+        <source>Content moved to the '%stage%' stage.</source>
+        <target state="translated">تم نقل المحتوى إلى مرحلة "%stage%".</target>
+        <note>key: transition.apply.success</note>
+      </trans-unit>
       <trans-unit id="ada0fcebefac344a2447069bba0039e73865b67d" resname="transition.list.entry.author">
         <source>by %name%</source>
         <target state="translated">بواسطة %name%</target>
@@ -180,6 +190,11 @@
         <source>Stage changed to %stageNames%</source>
         <target state="translated">تم تغيير المرحلة إلى %stageNames%</target>
         <note>key: transition.list.entry.title</note>
+      </trans-unit>
+      <trans-unit id="d562bc4ad6aeb2c5a4e2f1f9273f3e4a82ca387a" resname="widget.close">
+        <source>Close</source>
+        <target state="translated">إغلاق</target>
+        <note>key: widget.close</note>
       </trans-unit>
       <trans-unit id="b68f65d4e6b1cef42c9c47203c4d64505b5e6e33" resname="widget.message">
         <source>Message (optional):</source>

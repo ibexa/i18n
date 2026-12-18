@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="83df754f72f9b14f314bbc0ffca336fd74160599" resname="connection_failure.forbidden">
+        <source>Quable denied the configured API token access to some of its data. Check the token's permissions in Quable or contact your administrator.</source>
+        <target state="translated">Quable a refusé l’accès du jeton API configuré à certaines de ses données. Vérifiez les autorisations du jeton dans Quable ou contactez votre administrateur.</target>
+        <note>key: connection_failure.forbidden</note>
+      </trans-unit>
+      <trans-unit id="e60bd93146d60a85845f254f7adee3b6880f2523" resname="connection_failure.not_configured">
+        <source>The Quable connection is not configured. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">La connexion Quable n’est pas configurée. Vérifiez les paramètres de connexion Quable ou contactez votre administrateur.</target>
+        <note>key: connection_failure.not_configured</note>
+      </trans-unit>
+      <trans-unit id="88d7dd1f8cca65cf07c4c57ad28c5f10768da050" resname="connection_failure.unauthorized">
+        <source>Quable rejected the configured API token. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">Quable a rejeté le jeton API configuré. Vérifiez les paramètres de connexion Quable ou contactez votre administrateur.</target>
+        <note>key: connection_failure.unauthorized</note>
+      </trans-unit>
+      <trans-unit id="ab756d56ef2cdcbe504ffcb1425b62ed98918c02" resname="connection_failure.unexpected_response">
+        <source>The configured instance URL does not answer like the Quable API. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">L’URL d’instance configurée ne répond pas comme l’API Quable. Vérifiez les paramètres de connexion Quable ou contactez votre administrateur.</target>
+        <note>key: connection_failure.unexpected_response</note>
+      </trans-unit>
+      <trans-unit id="351d99d4f7a01a12904ad4070ef10397c82736d8" resname="connection_failure.unknown_channel">
+        <source>Quable has no catalog with the configured channel code. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">Quable ne possède aucun catalogue avec le code canal configuré. Vérifiez les paramètres de connexion Quable ou contactez votre administrateur.</target>
+        <note>key: connection_failure.unknown_channel</note>
+      </trans-unit>
+      <trans-unit id="f0146df990ea6093b14441af19f7d67094628323" resname="connection_failure.unreachable">
+        <source>Quable could not be reached at the configured instance URL. Check the Quable connection settings or contact your administrator.</source>
+        <target state="translated">Quable est inaccessible à l’URL d’instance configurée. Vérifiez les paramètres de connexion Quable ou contactez votre administrateur.</target>
+        <note>key: connection_failure.unreachable</note>
+      </trans-unit>
+      <trans-unit id="3e29412b1f92eb01baa3831be1435f8152c173a4" resname="ibexa.quable.product.cell_edit.edit_in_quable">
+        <source>Edit in Quable</source>
+        <target state="translated">Modifier dans Quable</target>
+        <note>key: ibexa.quable.product.cell_edit.edit_in_quable</note>
+      </trans-unit>
+      <trans-unit id="9637bbf5db67a05a270780fc0024f6a33da95a17" resname="list.action.manage_in_quable">
+        <source>Manage in Quable</source>
+        <target state="translated">Gérer dans Quable</target>
+        <note>key: list.action.manage_in_quable</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

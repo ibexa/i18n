@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="2bb689cdda351eac006e7660e2ab303389f38d62" resname="webhooks.breadcrumb.admin">
+        <source>Admin</source>
+        <target state="translated">Admin</target>
+        <note>key: webhooks.breadcrumb.admin</note>
+      </trans-unit>
+      <trans-unit id="a3fabf216de9a03a7e0cbe0958bbf815950dbfee" resname="webhooks.deliveries.attempt">
+        <source>Attempt</source>
+        <target state="translated">Tentative</target>
+        <note>key: webhooks.deliveries.attempt</note>
+      </trans-unit>
+      <trans-unit id="220da82aceb7941061264686e05c7ef3a003356a" resname="webhooks.deliveries.auto_disabled.at">
+        <source>Disabled on %date%.</source>
+        <target state="translated">Désactivé le %date%.</target>
+        <note>key: webhooks.deliveries.auto_disabled.at</note>
+      </trans-unit>
+      <trans-unit id="583522bb071ce23484b1c524ff17260f52641df5" resname="webhooks.deliveries.auto_disabled.title">
+        <source>Webhook automatically disabled</source>
+        <target state="translated">Webhook désactivé automatiquement</target>
+        <note>key: webhooks.deliveries.auto_disabled.title</note>
+      </trans-unit>
+      <trans-unit id="c291791e545cb2b01c210c93c2da366cd6121a3c" resname="webhooks.deliveries.breadcrumb">
+        <source>Deliveries</source>
+        <target state="translated">Livraisons</target>
+        <note>key: webhooks.deliveries.breadcrumb</note>
+      </trans-unit>
+      <trans-unit id="82ec1d1ba57649736adf6d3eab2734218a1b8758" resname="webhooks.deliveries.created">
+        <source>Created</source>
+        <target state="translated">Créée</target>
+        <note>key: webhooks.deliveries.created</note>
+      </trans-unit>
+      <trans-unit id="bec1f1ba19b47b303db6d80db61f080038c43aa6" resname="webhooks.deliveries.duration">
+        <source>Duration</source>
+        <target state="translated">Durée</target>
+        <note>key: webhooks.deliveries.duration</note>
+      </trans-unit>
+      <trans-unit id="9da41b9647a06b054b75f4427507998f9ce966c2" resname="webhooks.deliveries.edit_webhook">
+        <source>Edit webhook</source>
+        <target state="translated">Modifier le webhook</target>
+        <note>key: webhooks.deliveries.edit_webhook</note>
+      </trans-unit>
+      <trans-unit id="8c0e6db8dac7906898dd3cbe45577c001471f4de" resname="webhooks.deliveries.empty">
+        <source>No deliveries recorded.</source>
+        <target state="translated">Aucune livraison enregistrée.</target>
+        <note>key: webhooks.deliveries.empty</note>
+      </trans-unit>
+      <trans-unit id="c5321cf9d944c607dfd82dcb4b67089fd2ae57b5" resname="webhooks.deliveries.event_type">
+        <source>Event type</source>
+        <target state="translated">Type d’événement</target>
+        <note>key: webhooks.deliveries.event_type</note>
+      </trans-unit>
+      <trans-unit id="e7cf7eb1996991837b7437aa5ba99b413fdd3591" resname="webhooks.deliveries.filter.all">
+        <source>All</source>
+        <target state="translated">Tous</target>
+        <note>key: webhooks.deliveries.filter.all</note>
+      </trans-unit>
+      <trans-unit id="883a75232b3902736993ee3cb2219a0e3edbf071" resname="webhooks.deliveries.filter.apply">
+        <source>Apply</source>
+        <target state="translated">Appliquer</target>
+        <note>key: webhooks.deliveries.filter.apply</note>
+      </trans-unit>
+      <trans-unit id="66cdaea2dfa988424d92c537f47939708ac6d652" resname="webhooks.deliveries.filter.status">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: webhooks.deliveries.filter.status</note>
+      </trans-unit>
+      <trans-unit id="059a5e4d93fa0048507ca2e3cb458d3ef04a2cc1" resname="webhooks.deliveries.payload.error">
+        <source>Error</source>
+        <target state="translated">Erreur</target>
+        <note>key: webhooks.deliveries.payload.error</note>
+      </trans-unit>
+      <trans-unit id="b2976020082ad008bc6ff13436b4174d59e34499" resname="webhooks.deliveries.payload.title">
+        <source>Request payload</source>
+        <target state="translated">Charge utile de la requête</target>
+        <note>key: webhooks.deliveries.payload.title</note>
+      </trans-unit>
+      <trans-unit id="e2ae671e1abf1e76b2ed4cb9b15525df4c12885a" resname="webhooks.deliveries.resend">
+        <source>Re-send</source>
+        <target state="translated">Renvoyer</target>
+        <note>key: webhooks.deliveries.resend</note>
+      </trans-unit>
+      <trans-unit id="f48732e3ae0491cb3deba670d11ea6d2e7d88b6e" resname="webhooks.deliveries.resend.success">
+        <source>Delivery re-sent.</source>
+        <target state="translated">Livraison renvoyée.</target>
+        <note>key: webhooks.deliveries.resend.success</note>
+      </trans-unit>
+      <trans-unit id="a6e5ab5e9b9e4dd44eb1ea231d5f779e3f0b5d4e" resname="webhooks.deliveries.response_code">
+        <source>Response code</source>
+        <target state="translated">Code de réponse</target>
+        <note>key: webhooks.deliveries.response_code</note>
+      </trans-unit>
+      <trans-unit id="81f84ae5a010460c7cd7fba062ba8e1b1c31bbef" resname="webhooks.deliveries.status">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: webhooks.deliveries.status</note>
+      </trans-unit>
+      <trans-unit id="158e158419c184317011ced40e96d67170bbc9ca" resname="webhooks.deliveries.status.failed">
+        <source>Failed</source>
+        <target state="translated">Échec</target>
+        <note>key: webhooks.deliveries.status.failed</note>
+      </trans-unit>
+      <trans-unit id="111ba116defa65de382808d299bdd6ce79bc97d0" resname="webhooks.deliveries.status.pending">
+        <source>Pending</source>
+        <target state="translated">En attente</target>
+        <note>key: webhooks.deliveries.status.pending</note>
+      </trans-unit>
+      <trans-unit id="6ee242f1e2884926e92266f5cd7ce5b514c84a2c" resname="webhooks.deliveries.status.skipped">
+        <source>Skipped</source>
+        <target state="translated">Ignoré</target>
+        <note>key: webhooks.deliveries.status.skipped</note>
+      </trans-unit>
+      <trans-unit id="1870b5c9dd542b55b33da6911baef9e423ac292c" resname="webhooks.deliveries.status.success">
+        <source>Success</source>
+        <target state="translated">Succès</target>
+        <note>key: webhooks.deliveries.status.success</note>
+      </trans-unit>
+      <trans-unit id="5dcaaa7fda9a4f11a4f70262b09d3a56f4313a48" resname="webhooks.deliveries.test">
+        <source>Send test</source>
+        <target state="translated">Envoyer un test</target>
+        <note>key: webhooks.deliveries.test</note>
+      </trans-unit>
+      <trans-unit id="1c06d1f1fbe78cd20752f3a3b1887cb2bd6ff126" resname="webhooks.deliveries.test.success">
+        <source>Test delivery sent.</source>
+        <target state="translated">Livraison test envoyée.</target>
+        <note>key: webhooks.deliveries.test.success</note>
+      </trans-unit>
+      <trans-unit id="a303b5eccafba908e2826b72e9a577a56245c170" resname="webhooks.deliveries.test_flag">
+        <source>Test</source>
+        <target state="translated">Test</target>
+        <note>key: webhooks.deliveries.test_flag</note>
+      </trans-unit>
+      <trans-unit id="991c4e57cc6ebe17b0c63438bd7e94b9039bafe9" resname="webhooks.deliveries.title">
+        <source>Deliveries: %name%</source>
+        <target state="translated">Livraisons : %name%</target>
+        <note>key: webhooks.deliveries.title</note>
+      </trans-unit>
+      <trans-unit id="c5e6fedcdbcfcaea64f82074d236f690c5541173" resname="webhooks.deliveries.view_payload">
+        <source>View payload</source>
+        <target state="translated">Voir la charge utile</target>
+        <note>key: webhooks.deliveries.view_payload</note>
+      </trans-unit>
+      <trans-unit id="1763a3b698e0bbebad5260937e1a7c2cf2058ce9" resname="webhooks.deliveries.viewing">
+        <source><![CDATA[Viewing <strong>%viewing%</strong> out of <strong>%total%</strong> items]]></source>
+        <target state="translated"><![CDATA[Affichage de <strong>%viewing%</strong> élément(s) sur <strong>%total%</strong>]]></target>
+        <note>key: webhooks.deliveries.viewing</note>
+      </trans-unit>
+      <trans-unit id="c7caf50a6644e57c0c0bfd5ff1b4a66d39334c10" resname="webhooks.edit.action.create">
+        <source>Creating Webhook</source>
+        <target state="translated">Création du webhook</target>
+        <note>key: webhooks.edit.action.create</note>
+      </trans-unit>
+      <trans-unit id="198c5ef1ff4c48a10f7df18493a945cc0c822193" resname="webhooks.edit.action.edit">
+        <source>Editing Webhook</source>
+        <target state="translated">Modification du webhook</target>
+        <note>key: webhooks.edit.action.edit</note>
+      </trans-unit>
+      <trans-unit id="d3e27f3ad596dd2178348ea9a5a7021660ec87a9" resname="webhooks.edit.cancel">
+        <source>Discard</source>
+        <target state="translated">Abandonner</target>
+        <note>key: webhooks.edit.cancel</note>
+      </trans-unit>
+      <trans-unit id="56170b37a712d710509a8671f99de47bf88c18ae" resname="webhooks.edit.deliveries">
+        <source>View deliveries</source>
+        <target state="translated">Voir les livraisons</target>
+        <note>key: webhooks.edit.deliveries</note>
+      </trans-unit>
+      <trans-unit id="290e45103e8b88ef737cffd6200a6deb2ec032a8" resname="webhooks.edit.event_types">
+        <source>Event types</source>
+        <target state="translated">Types d’événements</target>
+        <note>key: webhooks.edit.event_types</note>
+      </trans-unit>
+      <trans-unit id="e10cb76ea700af231d2e03c244a862f81a931c34" resname="webhooks.edit.filters">
+        <source>Filters</source>
+        <target state="translated">Filtres</target>
+        <note>key: webhooks.edit.filters</note>
+      </trans-unit>
+      <trans-unit id="a8207ed8864a83b7fadadd82db25afcbdbe1cb11" resname="webhooks.edit.filters.help">
+        <source>Optional. Leave a filter empty to match all.</source>
+        <target state="translated">Optionnel. Laissez un filtre vide pour tout inclure.</target>
+        <note>key: webhooks.edit.filters.help</note>
+      </trans-unit>
+      <trans-unit id="10833d412c6817e10bcee99280ae37cd175581fe" resname="webhooks.edit.filters.subtrees.clear">
+        <source>Clear</source>
+        <target state="translated">Effacer</target>
+        <note>key: webhooks.edit.filters.subtrees.clear</note>
+      </trans-unit>
+      <trans-unit id="a30692819cee6a092781ab7c2c35effe13493b09" resname="webhooks.edit.filters.subtrees.none">
+        <source>No subtrees selected.</source>
+        <target state="translated">Aucune sous-arborescence sélectionnée.</target>
+        <note>key: webhooks.edit.filters.subtrees.none</note>
+      </trans-unit>
+      <trans-unit id="ee385e2f1368a7a71264f0abb494b5be6e0c9174" resname="webhooks.edit.filters.subtrees.select">
+        <source>Select subtrees</source>
+        <target state="translated">Sélectionner des sous-arborescences</target>
+        <note>key: webhooks.edit.filters.subtrees.select</note>
+      </trans-unit>
+      <trans-unit id="b6fbe58703daa23dde9656ba7c127dd88e6077a5" resname="webhooks.edit.regenerate_secret">
+        <source>Regenerate signing secret</source>
+        <target state="translated">Régénérer la clé secrète de signature</target>
+        <note>key: webhooks.edit.regenerate_secret</note>
+      </trans-unit>
+      <trans-unit id="9752a6a6357fde331ba3291e2bf8f69f22916a21" resname="webhooks.edit.save.create">
+        <source>Create</source>
+        <target state="translated">Créer</target>
+        <note>key: webhooks.edit.save.create</note>
+      </trans-unit>
+      <trans-unit id="41f081be51a7d0f0df827681c6892b63fee70a19" resname="webhooks.edit.save.update">
+        <source>Save and close</source>
+        <target state="translated">Enregistrer et fermer</target>
+        <note>key: webhooks.edit.save.update</note>
+      </trans-unit>
+      <trans-unit id="cfa015bd374cdc1b8c581c1a5f6adfb5d6942767" resname="webhooks.edit.secret.copy">
+        <source>Copy</source>
+        <target state="translated">Copier</target>
+        <note>key: webhooks.edit.secret.copy</note>
+      </trans-unit>
+      <trans-unit id="a8df363042a0112d12c41f3011d7dd3d34f47af6" resname="webhooks.edit.secret.help">
+        <source>Copy this signing secret now. For security reasons it is shown only once and cannot be retrieved later.</source>
+        <target state="translated">Copiez cette clé secrète de signature maintenant. Pour des raisons de sécurité, elle n’est affichée qu’une seule fois et ne peut pas être récupérée plus tard.</target>
+        <note>key: webhooks.edit.secret.help</note>
+      </trans-unit>
+      <trans-unit id="5a18857b0f10eff5b72a328725edf69b0dc698f4" resname="webhooks.edit.secret.title">
+        <source>Signing secret</source>
+        <target state="translated">Clé secrète de signature</target>
+        <note>key: webhooks.edit.secret.title</note>
+      </trans-unit>
+      <trans-unit id="ac4737d882149cbdb237b87cb63e03dc6b073935" resname="webhooks.edit.section.general">
+        <source>General</source>
+        <target state="translated">Général</target>
+        <note>key: webhooks.edit.section.general</note>
+      </trans-unit>
+      <trans-unit id="dfcea0c4bf300c36c9125462ad0f8c473adde8b0" resname="webhooks.edit.title.create">
+        <source>Create webhook</source>
+        <target state="translated">Créer un webhook</target>
+        <note>key: webhooks.edit.title.create</note>
+      </trans-unit>
+      <trans-unit id="8c5cdc8817ae4770070c02277ce2bec1ae5daf05" resname="webhooks.form.create.success">
+        <source>Webhook '%name%' created.</source>
+        <target state="translated">Webhook « %name% » créé.</target>
+        <note>key: webhooks.form.create.success</note>
+      </trans-unit>
+      <trans-unit id="2f98268e103ce7c3fcb9fdb32d1ef8196e72de2c" resname="webhooks.form.enabled">
+        <source>Enabled</source>
+        <target state="translated">Activé</target>
+        <note>key: webhooks.form.enabled</note>
+      </trans-unit>
+      <trans-unit id="382b6a3fd6a2765cdd4c3dae3b143c724b767d4a" resname="webhooks.form.enabled.off">
+        <source>Off</source>
+        <target state="translated">Désactivé</target>
+        <note>key: webhooks.form.enabled.off</note>
+      </trans-unit>
+      <trans-unit id="4b2af12089f10990a7a07652f28ec89eb26472c0" resname="webhooks.form.enabled.on">
+        <source>On</source>
+        <target state="translated">Activé</target>
+        <note>key: webhooks.form.enabled.on</note>
+      </trans-unit>
+      <trans-unit id="e310f38fc9b6a316c2f30d0274839ec91e036845" resname="webhooks.form.event_types">
+        <source>Event types</source>
+        <target state="translated">Types d’événements</target>
+        <note>key: webhooks.form.event_types</note>
+      </trans-unit>
+      <trans-unit id="d05fd35a1379f865559092523260ccb62817bd3f" resname="webhooks.form.filters.content_type_identifiers">
+        <source>Content types</source>
+        <target state="translated">Types de contenu</target>
+        <note>key: webhooks.form.filters.content_type_identifiers</note>
+      </trans-unit>
+      <trans-unit id="41662eb9f56cb3b4df522a3b9dbfdef3f28b6533" resname="webhooks.form.filters.section_ids">
+        <source>Sections</source>
+        <target state="translated">Sections</target>
+        <note>key: webhooks.form.filters.section_ids</note>
+      </trans-unit>
+      <trans-unit id="c7bf0e357a2baf51fcbd69b852475935e796e08f" resname="webhooks.form.filters.subtree_path_strings">
+        <source>Subtrees</source>
+        <target state="translated">Sous-arborescences</target>
+        <note>key: webhooks.form.filters.subtree_path_strings</note>
+      </trans-unit>
+      <trans-unit id="87c701e599afd2c1f84cff7924c7472778ae820a" resname="webhooks.form.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: webhooks.form.name</note>
+      </trans-unit>
+      <trans-unit id="720ab7c421ef5d3e5e79f58e9eb960d0f864284d" resname="webhooks.form.regenerate_secret.success">
+        <source>Signing secret regenerated.</source>
+        <target state="translated">Clé secrète de signature régénérée.</target>
+        <note>key: webhooks.form.regenerate_secret.success</note>
+      </trans-unit>
+      <trans-unit id="f95be98422100fe8a2049e2d5af1707b3a7e6885" resname="webhooks.form.update.success">
+        <source>Webhook '%name%' updated.</source>
+        <target state="translated">Webhook « %name% » mis à jour.</target>
+        <note>key: webhooks.form.update.success</note>
+      </trans-unit>
+      <trans-unit id="9b64ed8536a2f06de1f5cd855c2a5c2361ae31e9" resname="webhooks.form.url">
+        <source>Payload URL</source>
+        <target state="translated">URL de la charge utile</target>
+        <note>key: webhooks.form.url</note>
+      </trans-unit>
+      <trans-unit id="a9d2013745faecc2ce8909d0684f736962f1d931" resname="webhooks.list.consecutive_failures">
+        <source>%count% recent failure(s)</source>
+        <target state="translated">%count% échec(s) récent(s)</target>
+        <note>key: webhooks.list.consecutive_failures</note>
+      </trans-unit>
+      <trans-unit id="81081d17a24da4592c39e75d297167a3d79dd33c" resname="webhooks.list.create">
+        <source>Create</source>
+        <target state="translated">Créer</target>
+        <note>key: webhooks.list.create</note>
+      </trans-unit>
+      <trans-unit id="c3fb11a3513a0f4b1acadbf01b22c67f056a1f74" resname="webhooks.list.delete">
+        <source>Remove</source>
+        <target state="translated">Supprimer</target>
+        <note>key: webhooks.list.delete</note>
+      </trans-unit>
+      <trans-unit id="6b73e928be501ff69f5311d4599c579b41709d5a" resname="webhooks.list.delete.confirm">
+        <source>Remove webhook "%name%"? This cannot be undone.</source>
+        <target state="translated">Supprimer le webhook « %name% » ? Cette action est irréversible.</target>
+        <note>key: webhooks.list.delete.confirm</note>
+      </trans-unit>
+      <trans-unit id="78894afcdc2cfa2fb7cb715eac71a59122bfa02c" resname="webhooks.list.delete.success">
+        <source>Webhook '%name%' removed.</source>
+        <target state="translated">Webhook « %name% » supprimé.</target>
+        <note>key: webhooks.list.delete.success</note>
+      </trans-unit>
+      <trans-unit id="f207665cf9aec2fbb0c0c2e6f13c6d86de3b4a07" resname="webhooks.list.deliveries">
+        <source>Deliveries</source>
+        <target state="translated">Livraisons</target>
+        <note>key: webhooks.list.deliveries</note>
+      </trans-unit>
+      <trans-unit id="73950f5f01dbbf72612058e0d80ce6b2c118d3f6" resname="webhooks.list.disable">
+        <source>Disable</source>
+        <target state="translated">Désactiver</target>
+        <note>key: webhooks.list.disable</note>
+      </trans-unit>
+      <trans-unit id="80a6941184f90b8e7c46a4f096dba41b4209839f" resname="webhooks.list.disable.success">
+        <source>Webhook '%name%' disabled.</source>
+        <target state="translated">Webhook « %name% » désactivé.</target>
+        <note>key: webhooks.list.disable.success</note>
+      </trans-unit>
+      <trans-unit id="8e5cce148908e699721d8ae50ce9d5bbbb97ffde" resname="webhooks.list.disabled">
+        <source>Disabled</source>
+        <target state="translated">Désactivé</target>
+        <note>key: webhooks.list.disabled</note>
+      </trans-unit>
+      <trans-unit id="b874d2f69ba524ef0c9fb1a0d4b784ac6aefeae2" resname="webhooks.list.edit">
+        <source>Edit</source>
+        <target state="translated">Modifier</target>
+        <note>key: webhooks.list.edit</note>
+      </trans-unit>
+      <trans-unit id="a7e7404c142e9e84e09b59e179b9826f62c91322" resname="webhooks.list.empty">
+        <source>No webhooks configured.</source>
+        <target state="translated">Aucun webhook configuré.</target>
+        <note>key: webhooks.list.empty</note>
+      </trans-unit>
+      <trans-unit id="489ccb7370e96e70fb239ef7311610ded98254bf" resname="webhooks.list.enable">
+        <source>Enable</source>
+        <target state="translated">Activer</target>
+        <note>key: webhooks.list.enable</note>
+      </trans-unit>
+      <trans-unit id="1acb8695b9ed7d77d22176ac78b9786bb259542f" resname="webhooks.list.enable.success">
+        <source>Webhook '%name%' enabled.</source>
+        <target state="translated">Webhook « %name% » activé.</target>
+        <note>key: webhooks.list.enable.success</note>
+      </trans-unit>
+      <trans-unit id="069b898116479678b9515261adc9c2e20c8f174a" resname="webhooks.list.enabled">
+        <source>Enabled</source>
+        <target state="translated">Activé</target>
+        <note>key: webhooks.list.enabled</note>
+      </trans-unit>
+      <trans-unit id="f2702db408f02aeb6d764c9a5221bdb366065aba" resname="webhooks.list.event_count">
+        <source>Subscribed events</source>
+        <target state="translated">Événements abonnés</target>
+        <note>key: webhooks.list.event_count</note>
+      </trans-unit>
+      <trans-unit id="63582c8fe4ed3104999f98bc8300fdb89feda94a" resname="webhooks.list.last_status">
+        <source>Last status</source>
+        <target state="translated">Dernier statut</target>
+        <note>key: webhooks.list.last_status</note>
+      </trans-unit>
+      <trans-unit id="8ecf40f5348e8e23e460d4c3c73bb7e7075811a9" resname="webhooks.list.last_status_disabled">
+        <source>Disabled</source>
+        <target state="translated">Désactivé</target>
+        <note>key: webhooks.list.last_status_disabled</note>
+      </trans-unit>
+      <trans-unit id="a11d77f1652f9bc062b11668483ff0a74fee7ef6" resname="webhooks.list.name">
+        <source>Name</source>
+        <target state="translated">Nom</target>
+        <note>key: webhooks.list.name</note>
+      </trans-unit>
+      <trans-unit id="cdf3e4737ee0d25afda9f5c1f66e6addeb0cf91b" resname="webhooks.list.owner">
+        <source>Owner</source>
+        <target state="translated">Propriétaire</target>
+        <note>key: webhooks.list.owner</note>
+      </trans-unit>
+      <trans-unit id="1379df3e31b418637463b6889f4a99db7d0cf393" resname="webhooks.list.owner_unknown">
+        <source>User #%id%</source>
+        <target state="translated">Utilisateur n°%id%</target>
+        <note>key: webhooks.list.owner_unknown</note>
+      </trans-unit>
+      <trans-unit id="bab715e0908bd04bf0ef34e888d164b2d2890da2" resname="webhooks.list.status_header">
+        <source>Status</source>
+        <target state="translated">Statut</target>
+        <note>key: webhooks.list.status_header</note>
+      </trans-unit>
+      <trans-unit id="bc2bc7a25398439ad32ea2279a1294c09249bc4e" resname="webhooks.list.status_ok">
+        <source>OK</source>
+        <target state="translated">OK</target>
+        <note>key: webhooks.list.status_ok</note>
+      </trans-unit>
+      <trans-unit id="3093e473d7840440ccbb661a6049be4e0dc448be" resname="webhooks.list.test">
+        <source>Send test</source>
+        <target state="translated">Envoyer un test</target>
+        <note>key: webhooks.list.test</note>
+      </trans-unit>
+      <trans-unit id="9e5ed08771e090657d402dd055b8b3a462062fd8" resname="webhooks.list.title">
+        <source>Webhooks</source>
+        <target state="translated">Webhooks</target>
+        <note>key: webhooks.list.title</note>
+      </trans-unit>
+      <trans-unit id="45dd48eba0d1cd216109d47d786cf6983de455a8" resname="webhooks.list.url">
+        <source>URL</source>
+        <target state="translated">URL</target>
+        <note>key: webhooks.list.url</note>
+      </trans-unit>
+      <trans-unit id="030126594b7159c0d0194fe70d8192fb3d4f2c44" resname="webhooks.list.viewing">
+        <source><![CDATA[Viewing <strong>%viewing%</strong> out of <strong>%total%</strong> items]]></source>
+        <target state="translated"><![CDATA[Affichage de <strong>%viewing%</strong> élément(s) sur <strong>%total%</strong>]]></target>
+        <note>key: webhooks.list.viewing</note>
+      </trans-unit>
+      <trans-unit id="5b43cfc05227cc33257cbe5537f2db530e7d634c" resname="webhooks.notification.auto_disabled.label">
+        <source>Webhook automatically disabled</source>
+        <target state="translated">Webhook désactivé automatiquement</target>
+        <note>key: webhooks.notification.auto_disabled.label</note>
+      </trans-unit>
+      <trans-unit id="1adce66b90b95852baeb17ea98f07b3a0e80cbd5" resname="webhooks.notification.auto_disabled.message">
+        <source>Webhook "%name%" was disabled automatically after repeated delivery failures.</source>
+        <target state="translated">Le webhook « %name% » a été désactivé automatiquement après plusieurs échecs de livraison.</target>
+        <note>key: webhooks.notification.auto_disabled.message</note>
+      </trans-unit>
+      <trans-unit id="a3f538cf2f275af371c81c52d3311d48fcca6626" resname="webhooks.notification.auto_disabled.type">
+        <source>Webhook disabled</source>
+        <target state="translated">Webhook désactivé</target>
+        <note>key: webhooks.notification.auto_disabled.type</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

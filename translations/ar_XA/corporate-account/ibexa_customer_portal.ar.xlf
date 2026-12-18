@@ -96,6 +96,11 @@
         <target state="translated">مرحبًا،</target>
         <note>key: account.forgot_user_password.mail.message_title</note>
       </trans-unit>
+      <trans-unit id="0ec9598977f51d150a3dcd4bba1f30d2fd09b593" resname="account.forgot_user_password.mail.message_title_with_name">
+        <source>Hi %name%,</source>
+        <target state="translated">مرحبًا %name%،</target>
+        <note>key: account.forgot_user_password.mail.message_title_with_name</note>
+      </trans-unit>
       <trans-unit id="1830bdcbfd073c07465ea62402c5c95b36af71ce" resname="account.forgot_user_password.mail.reset_password">
         <source>Reset password</source>
         <target state="translated">إعادة تعيين كلمة المرور</target>
@@ -123,7 +128,7 @@
       </trans-unit>
       <trans-unit id="a53a24c317e798e64aa132a4b4326383c3faa2af" resname="account.forgot_user_password.with_login.login">
         <source>This email is connected with several accounts. Enter your login instead.</source>
-        <target state="translated">هذا البريد الإلكتروني مرتبط بعدة حسابات. أدخل اسم الدخول بدلاً منه.</target>
+        <target state="translated">هذا البريد الإلكتروني مرتبط بعدة حسابات. أدخل اسم الدخول بدلًا منه.</target>
         <note>key: account.forgot_user_password.with_login.login</note>
       </trans-unit>
       <trans-unit id="6f0a4c250de854fc0b90a60f1b4545aeec376def" resname="account.forgot_user_password.with_login.reset_your_password">
@@ -403,7 +408,7 @@
       </trans-unit>
       <trans-unit id="945d00e18c642e69669bf719a50a98c9364e2c7b" resname="profile.edit.editing">
         <source>Editing</source>
-        <target state="translated">تعديل</target>
+        <target state="translated">تحرير</target>
         <note>key: profile.edit.editing</note>
       </trans-unit>
       <trans-unit id="c9897e2d162257cca6fef6195b7fc3b004063017" resname="profile.edit.save_btn.label">

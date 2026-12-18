@@ -7,18 +7,28 @@
     </header>
     <body>
       <trans-unit id="234ba5df9aaec2de51a299dfe9413ae5a25e39d0" resname="ibexa.segmentation.fieldtype_page.block.targeting.name">
-        <source>Targeting</source>
-        <target state="translated">Segmentación</target>
+        <source>Audience targeting</source>
+        <target state="translated">Segmentación de audiencia</target>
         <note>key: ibexa.segmentation.fieldtype_page.block.targeting.name</note>
       </trans-unit>
+      <trans-unit id="f454f4844e80fde3f3b11a5c024a0f66fa8dab2d" resname="ibexa.segmentation.fieldtype_page.block.targeting.tooltip">
+        <source>Different content per audience</source>
+        <target state="translated">Contenido diferente por audiencia</target>
+        <note>key: ibexa.segmentation.fieldtype_page.block.targeting.tooltip</note>
+      </trans-unit>
+      <trans-unit id="6d2b4d8e49f3dce058aa95948131231bdc79fcf4" resname="ibexa.segmentation.fieldtype_page.block.targeting.tooltip_content">
+        <source>You can target specific audiences for the content you select.</source>
+        <target state="translated">Puedes segmentar el contenido para audiencias específicas que selecciones.</target>
+        <note>key: ibexa.segmentation.fieldtype_page.block.targeting.tooltip_content</note>
+      </trans-unit>
       <trans-unit id="1b59fa6a0dd1da848e3bece89df5b1061ecb2cb6" resname="ibexa.segmentation.fieldtype_page.targeting.attribute.content_map.name">
-        <source>Setup segment and content matching priority rules</source>
-        <target state="translated">Configurar reglas de prioridad para la coincidencia de segmento y contenido</target>
+        <source>Content matching priority rules</source>
+        <target state="translated">Reglas de prioridad de coincidencia de contenido</target>
         <note>key: ibexa.segmentation.fieldtype_page.targeting.attribute.content_map.name</note>
       </trans-unit>
       <trans-unit id="6ead757e95119b2327fabc610945a6c1e60483ae" resname="ibexa.segmentation.fieldtype_page.targeting.attribute.default_content_id.name">
-        <source>Select default content</source>
-        <target state="translated">Seleccionar contenido predeterminado</target>
+        <source>Fallback content</source>
+        <target state="translated">Contenido alternativo</target>
         <note>key: ibexa.segmentation.fieldtype_page.targeting.attribute.default_content_id.name</note>
       </trans-unit>
     </body>

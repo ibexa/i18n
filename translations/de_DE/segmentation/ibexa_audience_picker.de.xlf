@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="571aa99ed9223d0f88cb737b512bb19925c9c037" resname="audience_picker.change.audience">
+        <source>Change</source>
+        <target state="translated">Ändern</target>
+        <note>key: audience_picker.change.audience</note>
+      </trans-unit>
+      <trans-unit id="d33a3638b0ae3c0c1b0426221f535a4394000d78" resname="audience_picker.select_audience">
+        <source>Select audience</source>
+        <target state="translated">Zielgruppe wählen</target>
+        <note>key: audience_picker.select_audience</note>
+      </trans-unit>
+      <trans-unit id="e890249fc1c7f0c21e9d90d1eb1a613c70fe31b7" resname="audience_picker.snackbar.add">
+        <source>Add</source>
+        <target state="translated">Hinzufügen</target>
+        <note>key: audience_picker.snackbar.add</note>
+      </trans-unit>
+      <trans-unit id="79261b0bb9dca3464f67376690964914b078c9ec" resname="audience_picker.snackbar.remove">
+        <source>Remove</source>
+        <target state="translated">Entfernen</target>
+        <note>key: audience_picker.snackbar.remove</note>
+      </trans-unit>
+      <trans-unit id="50bf33cb54a4910e8ad93ef16201dc3ccf815d0d" resname="audience_picker.snackbar.selected">
+        <source>Selected</source>
+        <target state="translated">Ausgewählt</target>
+        <note>key: audience_picker.snackbar.selected</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

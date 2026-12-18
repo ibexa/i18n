@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="e9857ac1b91acf4ae878fbdb6dce50977a2543a7" resname="ai_assistant.delete_confirmation_modal.confirm">
+        <source>Delete</source>
+        <target state="translated">Supprimer</target>
+        <note>key: ai_assistant.delete_confirmation_modal.confirm</note>
+      </trans-unit>
+      <trans-unit id="e4985019e478fe3bdf9f0d5bf2e8cc5791fbf922" resname="ai_assistant.input_action.add_content">
+        <source>Attach content</source>
+        <target state="translated">Joindre du contenu</target>
+        <note>key: ai_assistant.input_action.add_content</note>
+      </trans-unit>
+      <trans-unit id="aec2fda3814e9209aa9c8db8011aa08d70814e16" resname="ai_assistant.input_action.add_image">
+        <source>Attach image</source>
+        <target state="translated">Joindre une image</target>
+        <note>key: ai_assistant.input_action.add_image</note>
+      </trans-unit>
+      <trans-unit id="85a89ffd076ab7f380fdb4db1fc45e0edd659e5c" resname="ai_assistant.input_action.add_product">
+        <source>Attach product</source>
+        <target state="translated">Joindre un produit</target>
+        <note>key: ai_assistant.input_action.add_product</note>
+      </trans-unit>
+      <trans-unit id="d94e0e2bb50fc12392c70a06a9b15a495ef1034d" resname="ai_assistant.input_action.attach_taxonomy">
+        <source>Attach taxonomy</source>
+        <target state="translated">Joindre une taxonomie</target>
+        <note>key: ai_assistant.input_action.attach_taxonomy</note>
+      </trans-unit>
+      <trans-unit id="f82399ee9365d7f8027aae50ba73c79165249afe" resname="ai_assistant.input_action.untitled">
+        <source>untitled</source>
+        <target state="translated">sans titre</target>
+        <note>key: ai_assistant.input_action.untitled</note>
+      </trans-unit>
+      <trans-unit id="7df8e35fb580e79967bbf1680b4aac746626db79" resname="ai_assistant.name">
+        <source>AI Assistant</source>
+        <target state="translated">Assistant IA</target>
+        <note>key: ai_assistant.name</note>
+      </trans-unit>
+      <trans-unit id="55df2b1edfd633a2253ae001ba9562ded37b451e" resname="ai_assistant.taxonomy_picker.confirm">
+        <source>Select</source>
+        <target state="translated">Sélectionner</target>
+        <note>key: ai_assistant.taxonomy_picker.confirm</note>
+      </trans-unit>
+      <trans-unit id="f33d5c061a7dca10c5398c3f55f6f103f9f0c07c" resname="ai_assistant.taxonomy_picker.title">
+        <source>Select taxonomy</source>
+        <target state="translated">Sélectionner une taxonomie</target>
+        <note>key: ai_assistant.taxonomy_picker.title</note>
+      </trans-unit>
+      <trans-unit id="391419cfc145e68a083a997d63a77fafc3312744" resname="ai_assistant.welcome_suggestion.analyze_seo">
+        <source>Analyze the SEO of the selected page</source>
+        <target state="translated">Analyser le SEO de la page sélectionnée</target>
+        <note>key: ai_assistant.welcome_suggestion.analyze_seo</note>
+      </trans-unit>
+      <trans-unit id="91db6f0e2d2f158fd30c055c05e5045eb38e609f" resname="ai_assistant.welcome_suggestion.what_can_we_do">
+        <source>What can we do?</source>
+        <target state="translated">Que pouvons-nous faire ?</target>
+        <note>key: ai_assistant.welcome_suggestion.what_can_we_do</note>
+      </trans-unit>
+      <trans-unit id="694272ccc476f651ac8ab863b9d7ea2fcd4a9d38" resname="ai_assistant.welcome_suggestion.write_new.prompt">
+        <source>Help me write a new</source>
+        <target state="translated">Aidez-moi à rédiger un nouveau</target>
+        <note>key: ai_assistant.welcome_suggestion.write_new.prompt</note>
+      </trans-unit>
+      <trans-unit id="e4c87c0dc5760ca05831ce92d9b876138909c1f3" resname="ai_assistant.welcome_suggestion.write_new.title">
+        <source>Help me write a new...</source>
+        <target state="translated">Aidez-moi à rédiger un nouveau...</target>
+        <note>key: ai_assistant.welcome_suggestion.write_new.title</note>
+      </trans-unit>
+      <trans-unit id="412d8b6804cda53173c7b7b5a7608da27c1e9a21" resname="assistant.toggle.label">
+        <source>Ask AI</source>
+        <target state="translated">Demander à l’IA</target>
+        <note>key: assistant.toggle.label</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
